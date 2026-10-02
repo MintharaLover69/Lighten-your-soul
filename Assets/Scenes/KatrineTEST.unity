@@ -3100,8 +3100,8 @@ Tilemap:
     m_Data: {fileID: 0}
   m_AnimationFrameRate: 1
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Origin: {x: -21, y: -10, z: 0}
-  m_Size: {x: 40, y: 31, z: 1}
+  m_Origin: {x: -21, y: -13, z: 0}
+  m_Size: {x: 40, y: 34, z: 1}
   m_TileAnchor: {x: 0.5, y: 0.5, z: 0}
   m_TileOrientation: 0
   m_TileOrientationMatrix:
@@ -3188,6 +3188,12 @@ CompositeCollider2D:
         Y: -40000000
       - X: 130000000
         Y: -39375000
+      - X: 130000000
+        Y: -10000000
+      - X: 127500000
+        Y: -10000000
+      - X: 130000000
+        Y: -6875000
       - X: 130000000
         Y: 0
       - X: 120000000
@@ -3352,6 +3358,9 @@ CompositeCollider2D:
       - {x: 11.00003, y: -4}
       - {x: 12.937508, y: -3.9999924}
       - {x: 13, y: -3.9374893}
+      - {x: 12.99997, y: -1}
+      - {x: 12.750046, y: -0.9999432}
+      - {x: 13, y: -0.687491}
       - {x: 12.99997, y: 0}
       - {x: 12, y: 0.0000294}
       - {x: 12.00003, y: 3}
