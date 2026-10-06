@@ -30,7 +30,6 @@ public class Shield : MonoBehaviour
         Instantiate(shield, transform.position, Quaternion.identity);
         Placement(transform.localScale.x > 0);
 
-        Debug.Log("Shield activated");
         shielded = true;
         shieldCooldown = shieldCounter;
         Invoke("DisableShield", shieldedTime);
@@ -50,7 +49,6 @@ public class Shield : MonoBehaviour
 
     private void DisableShield()
     {
-        Debug.Log("Shield deactivated");
         shielded = false;
         Invoke("ResetShieldCooldown", shieldCooldown);
     }
@@ -58,6 +56,5 @@ public class Shield : MonoBehaviour
     void ResetShieldCooldown()
     {
         shieldCooldown = 0f;
-        Debug.Log("Shield cooldown reset");
     }
 }
