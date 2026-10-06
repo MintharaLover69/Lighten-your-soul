@@ -8,15 +8,12 @@ public class Shield : MonoBehaviour
     private float shieldedTime = 3f;
     [SerializeField] private float shieldCooldown = 30f;
     private float shieldCounter;
-    [SerializeField] private GameObject rightShield;
-    [SerializeField] private GameObject leftShield;
+    [SerializeField] private GameObject shield;
 
     private void Awake()
     {
         shieldCounter = shieldCooldown;
         shielded = false;
-        rightShield.SetActive(false);
-        leftShield.SetActive(false);
         shieldCooldown = 0f;
     }
 
@@ -30,26 +27,30 @@ public class Shield : MonoBehaviour
 
     public void CheckShield()
     {
-        // check if the player is facing right or left
-        if (transform.localScale.x > 0)
-        {
-            rightShield.SetActive(true);
-        }
-        else
-        {
-            leftShield.SetActive(true);
-        }
+        Instantiate(shield, transform.position, Quaternion.identity);
+        Placement(transform.localScale.x > 0);
+
         Debug.Log("Shield activated");
         shielded = true;
         shieldCooldown = shieldCounter;
         Invoke("DisableShield", shieldedTime);
     }
 
+    public void Placement(bool facingRight)
+    {
+        if (facingRight)
+        {
+            shield.transform.localPosition = new Vector3(0.5f, 0f, 0f);
+        }
+        else
+        {
+            shield.transform.localPosition = new Vector3(-0.5f, 0f, 0f);
+        }
+    }
+
     private void DisableShield()
     {
         Debug.Log("Shield deactivated");
-        rightShield.SetActive(false);
-        leftShield.SetActive(false);
         shielded = false;
         Invoke("ResetShieldCooldown", shieldCooldown);
     }
