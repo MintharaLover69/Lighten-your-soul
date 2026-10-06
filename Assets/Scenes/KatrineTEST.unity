@@ -131,6 +131,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PF_Player
       objectReference: {fileID: 0}
+    - target: {fileID: 1677632947802038615, guid: dea99837eb879924bbb446a077183493, type: 3}
+      propertyPath: m_TagString
+      value: Player
+      objectReference: {fileID: 0}
     - target: {fileID: 2887564637347823189, guid: dea99837eb879924bbb446a077183493, type: 3}
       propertyPath: m_LocalPosition.x
       value: -3.6844
@@ -170,18 +174,6 @@ PrefabInstance:
     - target: {fileID: 2887564637347823189, guid: dea99837eb879924bbb446a077183493, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5599339307951401047, guid: dea99837eb879924bbb446a077183493, type: 3}
-      propertyPath: m_FlipX
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5599339307951401047, guid: dea99837eb879924bbb446a077183493, type: 3}
-      propertyPath: m_FlipY
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8001039634939749015, guid: dea99837eb879924bbb446a077183493, type: 3}
-      propertyPath: m_Interpolate
-      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
