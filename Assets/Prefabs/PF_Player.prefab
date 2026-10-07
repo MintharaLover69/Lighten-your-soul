@@ -116,7 +116,7 @@ MonoBehaviour:
   airMovement: 10
   maxSpeed: 10
   gravity: 10
-  jumpPower: 10
+  jumpPower: 15
   windScale: 10
   horizontalScale: 10
   activeDrag: 10
@@ -217,7 +217,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 3
   m_Material: {fileID: 6200000, guid: b30c03e3fe05eb74fb8a15780d45cc8c, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
