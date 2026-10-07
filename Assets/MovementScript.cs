@@ -117,8 +117,8 @@ public class MovementScript : MonoBehaviour
         if (hangTime > 0 && jumpBuffer > 0)
         {
             //Cancel vertical movement, then jump
-            rb.linearVelocity = new(rb.linearVelocity.x, 0);
-            rb.AddForce(new(0,jumpPower), ForceMode2D.Impulse);
+            rb.linearVelocity = new(rb.linearVelocity.x, jumpPower);
+
             playerAnimation.JumpAnimation();
             jumpBuffer = 0;
         }
@@ -126,7 +126,7 @@ public class MovementScript : MonoBehaviour
         if (jumpAction.WasReleasedThisFrame() && !jumped && jumpReductionForce > 0)
         {
             //Subtract reduction force on release
-            rb.AddForce(new(0,-(jumpReductionForce * (jumpPower * 0.33f))), ForceMode2D.Impulse);
+            //rb.AddForce(new(0,-(jumpReductionForce * (jumpPower * 0.33f))), ForceMode2D.Impulse);
             jumped = true;
         }
 
@@ -149,11 +149,9 @@ public class MovementScript : MonoBehaviour
         //TODO make variable rather than boolean
         inputVector = new(moveAction.ReadValue<Vector2>().x, 0);
 
-        if (rb.linearVelocity.magnitude < maxSpeed && inputVector.magnitude > 0.01f)
-        {
-            rb.AddForce(inputVector * (groundCheck? moveSpeed:airMovement));
-            lastMovement = inputVector.normalized.x;
-        }
+
+        rb.linearVelocityX = inputVector.x * moveSpeed;
+        //rb.AddForce(inputVector * (groundCheck? moveSpeed:airMovement));
     }
     private IEnumerator FrictionDelay()
     {
