@@ -1,7 +1,9 @@
 using System.Collections;
+using System.Runtime.CompilerServices;
 using Unity.Mathematics;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.UIElements;
 
 public class MovementScript : MonoBehaviour
 {
@@ -37,20 +39,20 @@ public class MovementScript : MonoBehaviour
     private Vector3 inputVector;
 
     public bool canAttack;
-    private bool jumped;
+    public bool jumped;
     [HideInInspector] public float lastMovement;
-    private bool groundCheck;
-    private string[] schemes = {"Scheme 1", "Scheme 2"};
+    public bool groundCheck;
+    private string[] schemes = { "Scheme 1", "Scheme 2" };
 
     private bool frozen;
     public bool Frozen
     {
-        get{return frozen;}
+        get { return frozen; }
         set
         {
             frozen = value;
             //Set constraints to all if frozen
-            GetComponent<Rigidbody>().constraints = (RigidbodyConstraints)(value? 126 : 120);
+            GetComponent<Rigidbody>().constraints = (RigidbodyConstraints)(value ? 126 : 120);
         }
     }
 
@@ -94,7 +96,7 @@ public class MovementScript : MonoBehaviour
             hangTime = coyoteTime;
             jumped = false;
 
-            if(myCollider.sharedMaterial.friction <= 0)
+            if (myCollider.sharedMaterial.friction <= 0)
             {
                 StartCoroutine(FrictionDelay());
             }
@@ -166,7 +168,7 @@ public class MovementScript : MonoBehaviour
     /// <returns></returns>
     float MaxMagnitude(float a, float b)
     {
-        if(math.abs(a) > math.abs(b))
+        if (math.abs(a) > math.abs(b))
         {
             return a;
         }

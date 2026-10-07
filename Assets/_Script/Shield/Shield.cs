@@ -19,7 +19,7 @@ public class Shield : MonoBehaviour
 
     void Update()
     {
-        if (Keyboard.current[Key.E].wasPressedThisFrame && !shielded && shieldCooldown == 0f)
+        if (Keyboard.current[Key.Q].wasPressedThisFrame && !shielded && shieldCooldown == 0f)
         {
             CheckShield();
         }
