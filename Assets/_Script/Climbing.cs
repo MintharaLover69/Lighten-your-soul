@@ -75,7 +75,7 @@ public class Climbing : MonoBehaviour
 
             rb.gravityScale = defaultGravityScale;
 
-            tree.layer = LayerMask.NameToLayer("Default");
+            if (tree != null) tree.layer = LayerMask.NameToLayer("Default");
         }
 
     }
