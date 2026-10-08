@@ -47,7 +47,6 @@ public class Climbing : MonoBehaviour
         {
             movement.canMove = false;
 
-            Debug.Log("player is climbing");
             rb.gravityScale = 0f;
             rb.linearVelocity = new Vector3(rb.linearVelocity.x, vertical * speed);
 

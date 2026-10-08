@@ -17,7 +17,6 @@ public class AnimTrigger : MonoBehaviour
             if (animator != null)
             {
                 animator.SetTrigger("Trigger");
-                Debug.Log("Animation triggered by player collision.");
             }
         }
     }
