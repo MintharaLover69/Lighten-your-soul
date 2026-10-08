@@ -171,14 +171,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 4527811162548615391, guid: dea99837eb879924bbb446a077183493, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 1677632947802038615, guid: dea99837eb879924bbb446a077183493, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1740500893}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: dea99837eb879924bbb446a077183493, type: 3}
 --- !u!1 &1233487316
 GameObject:
@@ -336,45 +332,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2887564637347823189, guid: dea99837eb879924bbb446a077183493, type: 3}
   m_PrefabInstance: {fileID: 134291424}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &1740500879 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1677632947802038615, guid: dea99837eb879924bbb446a077183493, type: 3}
-  m_PrefabInstance: {fileID: 134291424}
-  m_PrefabAsset: {fileID: 0}
---- !u!50 &1740500880 stripped
-Rigidbody2D:
-  m_CorrespondingSourceObject: {fileID: 8001039634939749015, guid: dea99837eb879924bbb446a077183493, type: 3}
-  m_PrefabInstance: {fileID: 134291424}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1740500885 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 2772498664005635156, guid: dea99837eb879924bbb446a077183493, type: 3}
-  m_PrefabInstance: {fileID: 134291424}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1740500879}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: aa956196043c2a2498d3440a19c88f41, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MovementScript
---- !u!114 &1740500893
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1740500879}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c3242008e4a865446b04ffd71902d3b6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Climing
-  isTree: 0
-  isClimbing: 0
-  rb: {fileID: 1740500880}
-  movement: {fileID: 1740500885}
-  treeBoxCollider: {fileID: 0}
-  tree: {fileID: 0}
 --- !u!1 &1812471429
 GameObject:
   m_ObjectHideFlags: 0
@@ -4638,11 +4595,20 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6460947712982503536, guid: 7717c65f03a177b449b0b45df38f9a87, type: 3}
+      propertyPath: animator
+      value: 
+      objectReference: {fileID: 7278555478525912575}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7717c65f03a177b449b0b45df38f9a87, type: 3}
+--- !u!95 &7278555478525912575 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 1319214086916561595, guid: 7717c65f03a177b449b0b45df38f9a87, type: 3}
+  m_PrefabInstance: {fileID: 7278555478525912574}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

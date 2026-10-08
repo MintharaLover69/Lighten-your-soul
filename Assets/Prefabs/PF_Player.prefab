@@ -16,7 +16,9 @@ GameObject:
   - component: {fileID: 2351252303982601537}
   - component: {fileID: 3867262581212438015}
   - component: {fileID: 8001039634939749015}
-  - component: {fileID: 4527811162548615391}
+  - component: {fileID: 4962668403263498189}
+  - component: {fileID: 8451800724340089943}
+  - component: {fileID: 2109772718800095862}
   m_Layer: 0
   m_Name: PF_Player
   m_TagString: Player
@@ -114,15 +116,9 @@ MonoBehaviour:
   uiManager: {fileID: 8717904529468926749}
   playerAnimation: {fileID: 1394389185523768895}
   moveSpeed: 6
-  airMovement: 10
-  maxSpeed: 10
-  gravity: 10
   jumpPower: 15
-  windScale: 10
-  horizontalScale: 10
-  activeDrag: 10
-  passiveDrag: 10
   coyoteTime: 0.1
+  canMove: 0
   canAttack: 0
   jumped: 0
   lastMovement: 0
@@ -232,7 +228,7 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
---- !u!114 &4527811162548615391
+--- !u!114 &4962668403263498189
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -248,3 +244,42 @@ MonoBehaviour:
   isClimbing: 0
   rb: {fileID: 8001039634939749015}
   movement: {fileID: 2772498664005635156}
+  treeBoxCollider: {fileID: 0}
+  tree: {fileID: 0}
+--- !u!114 &8451800724340089943
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1677632947802038615}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db7802a57d9991346a105c5a3caa1f8b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerAnim
+  anim: {fileID: 2109772718800095862}
+  movementScript: {fileID: 2772498664005635156}
+  climbingScript: {fileID: 4962668403263498189}
+--- !u!95 &2109772718800095862
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1677632947802038615}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 71556820b25766145b035e7d811fad65, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0

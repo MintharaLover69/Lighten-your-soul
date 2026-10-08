@@ -4,7 +4,7 @@ using UnityEngine.InputSystem;
 public class Climbing : MonoBehaviour
 {
     [SerializeField] private bool isTree;
-    [SerializeField] private bool isClimbing;
+    public bool isClimbing;
     [SerializeField] private Rigidbody2D rb;
     [SerializeField] private MovementScript movement;
     [SerializeField] private BoxCollider2D treeBoxCollider;

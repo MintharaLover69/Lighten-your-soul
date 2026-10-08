@@ -11,7 +11,7 @@ public class MovementScript : MonoBehaviour
     [SerializeField] PlayerAnimation playerAnimation;
     //Movement parameters
     [Header("Movement parameters")]
-    [SerializeField] private float moveSpeed;
+    public float moveSpeed;
     [SerializeField] private float jumpPower;
     [SerializeField] private float coyoteTime;
     public bool canMove;
