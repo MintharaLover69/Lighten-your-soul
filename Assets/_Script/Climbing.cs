@@ -1,13 +1,15 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-public class Climing : MonoBehaviour
+public class Climbing : MonoBehaviour
 {
     [SerializeField] private bool isTree;
     [SerializeField] private bool isClimbing;
     [SerializeField] private Rigidbody2D rb;
     [SerializeField] private MovementScript movement;
-
+    [SerializeField] private BoxCollider2D treeBoxCollider;
+    [SerializeField] private GameObject tree;
+    
     private float vertical;
     private float speed = 8f;
     private float defaultGravityScale;
@@ -43,16 +45,38 @@ public class Climing : MonoBehaviour
     {
         if (pressedE && isClimbing) 
         {
+            movement.canMove = false;
+
             Debug.Log("player is climbing");
             rb.gravityScale = 0f;
             rb.linearVelocity = new Vector3(rb.linearVelocity.x, vertical * speed);
+
+            rb.linearVelocity = new Vector2(0, vertical * speed);
+
+            transform.position = new Vector3(
+            treeBoxCollider.bounds.center.x,
+            transform.position.y,
+            transform.position.z);
+
+            // change the layer of the tree.
+            if (treeBoxCollider != null)
+            {
+                tree.layer = LayerMask.NameToLayer("Ground");
+            }
         }
 
         if (Keyboard.current[Key.Space].wasPressedThisFrame)
         {
+            movement.canMove = true;
+
             pressedE = false;
             isClimbing = false;
-            movement.jumped = true;
+
+            rb.linearVelocity = new Vector2(0f, 12f);
+
+            rb.gravityScale = defaultGravityScale;
+
+            tree.layer = LayerMask.NameToLayer("Default");
         }
 
     }
@@ -62,6 +86,9 @@ public class Climing : MonoBehaviour
         if (collision.CompareTag("Tree"))
         {
             isTree = true;
+            treeBoxCollider = collision.GetComponent<BoxCollider2D>();
+            // get the game object that we collided with
+            tree = collision.gameObject;
         }
     }
 
@@ -69,10 +96,14 @@ public class Climing : MonoBehaviour
     {
         if (collision.CompareTag("Tree"))
         {
+            movement.canMove = true;
+
             rb.gravityScale = defaultGravityScale;
             isTree = false;
             isClimbing = false;
             pressedE = false;
+            rb.linearVelocity = Vector3.zero;
+            tree.layer = LayerMask.NameToLayer("Default");
         }
     }
 }
