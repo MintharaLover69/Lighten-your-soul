@@ -1,9 +1,7 @@
 using System.Collections;
-using System.Runtime.CompilerServices;
 using Unity.Mathematics;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.UIElements;
 
 public class MovementScript : MonoBehaviour
 {
@@ -14,17 +12,9 @@ public class MovementScript : MonoBehaviour
     //Movement parameters
     [Header("Movement parameters")]
     [SerializeField] private float moveSpeed;
-    [SerializeField] private float airMovement;
-    [SerializeField] private float maxSpeed;
-    [SerializeField] private float gravity;
     [SerializeField] private float jumpPower;
-    [SerializeField] private float windScale;
-    [SerializeField] private float horizontalScale;
-    [SerializeField] float activeDrag;
-    [SerializeField] float passiveDrag;
     [SerializeField] private float coyoteTime;
 
-    private Vector3 currentWind;
     private Collider2D myCollider;
     private Rigidbody2D rb;
     private float jumpBuffer;
@@ -34,7 +24,6 @@ public class MovementScript : MonoBehaviour
     //Input
     private InputAction moveAction;
     private InputAction jumpAction;
-    private InputAction glideAction;
     private InputAction escapeAction;
     private Vector3 inputVector;
 
