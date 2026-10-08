@@ -14,6 +14,7 @@ public class MovementScript : MonoBehaviour
     [SerializeField] private float moveSpeed;
     [SerializeField] private float jumpPower;
     [SerializeField] private float coyoteTime;
+    public bool canMove;
 
     private Collider2D myCollider;
     private Rigidbody2D rb;
@@ -47,6 +48,7 @@ public class MovementScript : MonoBehaviour
 
     void Start()
     {
+        canMove = true;
         //Get the current control scheme, and bind actions
         moveAction = InputSystem.actions.FindActionMap("Player").FindAction("Move");
         jumpAction = InputSystem.actions.FindActionMap("Player").FindAction("Jump");
@@ -134,6 +136,12 @@ public class MovementScript : MonoBehaviour
         if (frozen)
         {
             inputVector = Vector2.zero;
+            return;
+        }
+
+        if (!canMove)
+        {
+            rb.linearVelocityX = 0;
             return;
         }
 
