@@ -16,6 +16,7 @@ GameObject:
   - component: {fileID: 2351252303982601537}
   - component: {fileID: 3867262581212438015}
   - component: {fileID: 8001039634939749015}
+  - component: {fileID: 4527811162548615391}
   m_Layer: 0
   m_Name: PF_Player
   m_TagString: Player
@@ -85,7 +86,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 3427114271967980436, guid: 1f27d5a2631e6514fa505b170582bec4, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -123,7 +124,9 @@ MonoBehaviour:
   passiveDrag: 10
   coyoteTime: 0.1
   canAttack: 0
+  jumped: 0
   lastMovement: 0
+  groundCheck: 0
 --- !u!114 &1394389185523768895
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -229,3 +232,19 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
+--- !u!114 &4527811162548615391
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1677632947802038615}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3242008e4a865446b04ffd71902d3b6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Climing
+  isTree: 0
+  isClimbing: 0
+  rb: {fileID: 8001039634939749015}
+  movement: {fileID: 2772498664005635156}
