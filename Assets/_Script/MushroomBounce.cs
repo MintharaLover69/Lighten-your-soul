@@ -1,8 +1,9 @@
 using UnityEngine;
 
-public class MushroomBounce : MonoBehaviour
+public class MushroomBounce : MonoBehaviour 
 {
-    [SerializeField] private float bounceBoostMultiplayer = 5f;
+    [SerializeField] private float bounceBoostMultiplier = 5f;
+    [SerializeField] private float maxHeight = 30f;
     
     private float bounceBack;
 
@@ -21,13 +22,13 @@ public class MushroomBounce : MonoBehaviour
             if (fallSpeed != 0)
             {
                 // As long as fall sleep is more than 0 this will play, making it so the bounce back may be more or less, depending on what we want.
-                bounceBack = Mathf.Abs(fallSpeed) * bounceBoostMultiplayer;
+                bounceBack = Mathf.Abs(fallSpeed) * bounceBoostMultiplier;
             }
 
-            // makes it so the player wont bounce more than 30f over the ground.
-            if (bounceBack > 30f)
+            // makes it so the player wont bounce more than maxHeight over the ground.
+            if (bounceBack > maxHeight)
             {
-                bounceBack = 30f;
+                bounceBack = maxHeight;
             }
 
             // Makes the player bounce back using the Rigidbody

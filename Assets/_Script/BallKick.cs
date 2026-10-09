@@ -5,7 +5,7 @@ using UnityEngine.InputSystem;
 public class BallKick : MonoBehaviour
 {
     [SerializeField] float kickPower = 5f;
-    [SerializeField] float kickHight = 5f;
+    [SerializeField] float kickHeight = 5f;
     [SerializeField] float kickCoolDown = 15f;
     [SerializeField] private bool coolDownComplete;
 
