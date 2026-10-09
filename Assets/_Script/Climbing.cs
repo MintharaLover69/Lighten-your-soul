@@ -9,9 +9,9 @@ public class Climbing : MonoBehaviour
     [SerializeField] private MovementScript movement;
     [SerializeField] private BoxCollider2D treeBoxCollider;
     [SerializeField] private GameObject tree;
-    
+    [SerializeField] private float climbingSpeed = 8f;
+
     private float vertical;
-    private float speed = 8f;
     private float defaultGravityScale;
     private bool pressedE = false;
 
@@ -48,9 +48,9 @@ public class Climbing : MonoBehaviour
             movement.canMove = false;
 
             rb.gravityScale = 0f;
-            rb.linearVelocity = new Vector3(rb.linearVelocity.x, vertical * speed);
+            rb.linearVelocity = new Vector3(rb.linearVelocity.x, vertical * climbingSpeed);
 
-            rb.linearVelocity = new Vector2(0, vertical * speed);
+            rb.linearVelocity = new Vector2(0, vertical * climbingSpeed);
 
             transform.position = new Vector3(
             treeBoxCollider.bounds.center.x,
