@@ -65,7 +65,6 @@ public class BallKick : MonoBehaviour
     {
         yield return new WaitForSeconds(waitSeconds);
         coolDownComplete = true;
-        Debug.Log("CoolDown done");
     }
 
     
