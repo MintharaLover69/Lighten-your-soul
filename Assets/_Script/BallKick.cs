@@ -5,6 +5,7 @@ using UnityEngine.InputSystem;
 public class BallKick : MonoBehaviour
 {
     [SerializeField] float kickPower = 5f;
+    [SerializeField] float kickHight = 5f;
     [SerializeField] float kickCoolDown = 15f;
     [SerializeField] private bool coolDownComplete;
 
@@ -32,7 +33,7 @@ public class BallKick : MonoBehaviour
         {
             LeftOrRight();
 
-            ballRB.AddForce(Vector2.up * kickPower, ForceMode2D.Impulse);
+            ballRB.AddForce(Vector2.up * kickHight, ForceMode2D.Impulse);
             
             if (playerRight)
             {
