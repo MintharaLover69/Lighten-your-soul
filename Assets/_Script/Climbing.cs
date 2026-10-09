@@ -48,14 +48,16 @@ public class Climbing : MonoBehaviour
             movement.canMove = false;
 
             rb.gravityScale = 0f;
-            rb.linearVelocity = new Vector3(rb.linearVelocity.x, vertical * climbingSpeed);
 
+            //Get the vertical component of move
             rb.linearVelocity = new Vector2(0, vertical * climbingSpeed);
 
+            //Set the player's position to the center of the tree
             transform.position = new Vector3(
-            treeBoxCollider.bounds.center.x,
-            transform.position.y,
-            transform.position.z);
+                treeBoxCollider.bounds.center.x,
+                transform.position.y,
+                transform.position.z
+            );
 
             // change the layer of the tree.
             if (treeBoxCollider != null)
@@ -64,6 +66,7 @@ public class Climbing : MonoBehaviour
             }
         }
 
+        //Jumping off the tree
         if (Keyboard.current[Key.Space].wasPressedThisFrame)
         {
             movement.canMove = true;
@@ -106,4 +109,3 @@ public class Climbing : MonoBehaviour
         }
     }
 }
-
