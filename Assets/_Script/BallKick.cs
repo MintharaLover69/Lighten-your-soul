@@ -33,7 +33,7 @@ public class BallKick : MonoBehaviour
         {
             LeftOrRight();
 
-            ballRB.AddForce(Vector2.up * kickHight, ForceMode2D.Impulse);
+            ballRB.AddForce(Vector2.up * kickHeight, ForceMode2D.Impulse);
             
             if (playerRight)
             {
