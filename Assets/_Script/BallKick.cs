@@ -1,9 +1,11 @@
 using System.Collections;
+using System.Data;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class BallKick : MonoBehaviour
 {
+
     [SerializeField] float kickPower = 5f;
     [SerializeField] float kickHeight = 5f;
     [SerializeField] float kickCoolDown = 15f;
@@ -74,11 +76,12 @@ public class BallKick : MonoBehaviour
         if (collision.CompareTag("Player"))
         {
             playerInRaduis = true;
-            
-            if (playerTransfrom == null)
-            {
-                playerTransfrom = collision.transform;
-            }
+            playerTransfrom = collision.transform;
+        }
+
+        if (collision.CompareTag("Killer"))
+        {
+            GameObject.Destroy(gameObject);
         }
     }
 
