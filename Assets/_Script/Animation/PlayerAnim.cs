@@ -22,7 +22,7 @@ public class PlayerAnim : MonoBehaviour
         sprite.flipX = !movementScript.isFacingRight;
 
         // Makes the climbing animation play
-        if (climbingScript.isClimbing == true)
+        if (movementScript.IsClimbing)
         {
             anim.SetBool("isClimbing", true);
         }

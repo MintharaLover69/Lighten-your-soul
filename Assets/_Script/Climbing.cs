@@ -45,7 +45,7 @@ public class Climbing : MonoBehaviour
     {
         if (pressedE && isClimbing) 
         {
-            movement.canMove = false;
+            movement.canMoveHorizontally = false;
 
             rb.gravityScale = 0f;
 
@@ -69,7 +69,7 @@ public class Climbing : MonoBehaviour
         //Jumping off the tree
         if (Keyboard.current[Key.Space].wasPressedThisFrame)
         {
-            movement.canMove = true;
+            movement.canMoveHorizontally = true;
 
             pressedE = false;
             isClimbing = false;
@@ -98,7 +98,7 @@ public class Climbing : MonoBehaviour
     {
         if (collision.CompareTag("Tree"))
         {
-            movement.canMove = true;
+            movement.canMoveHorizontally = true;
 
             rb.gravityScale = defaultGravityScale;
             isTree = false;
