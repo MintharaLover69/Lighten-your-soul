@@ -6,6 +6,7 @@ using UnityEngine.InputSystem;
 public class MovementScript : MonoBehaviour
 {
     private static readonly WaitForSeconds landingDelay = new(0.05f);
+    public bool isFacingRight;
     [SerializeField] private float normalFriction;
     [SerializeField] UImanager uiManager;
     [SerializeField] PlayerAnimation playerAnimation;
@@ -72,7 +73,6 @@ public class MovementScript : MonoBehaviour
 
         if (frozen)
         {
-            canAttack = false;
             return;
         }
 
@@ -147,6 +147,11 @@ public class MovementScript : MonoBehaviour
 
         //TODO make variable rather than boolean
         inputVector = new(moveAction.ReadValue<Vector2>().x, 0);
+
+        if(math.abs(inputVector.x) > 0.01f)
+        {
+            isFacingRight = inputVector.x > 0;
+        }
 
 
         rb.linearVelocityX = inputVector.x * moveSpeed;

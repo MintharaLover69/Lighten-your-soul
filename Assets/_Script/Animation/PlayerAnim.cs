@@ -7,16 +7,20 @@ public class PlayerAnim : MonoBehaviour
     [SerializeField] Animator anim;
     [SerializeField] MovementScript movementScript;
     [SerializeField] Climbing climbingScript;
+    [SerializeField] SpriteRenderer sprite;
 
     private Rigidbody2D rb;
 
     private void Start()
     {
         rb = GetComponent<Rigidbody2D>();
+        sprite = GetComponent<SpriteRenderer>();
     }
 
     private void Update()
     {
+        sprite.flipX = !movementScript.isFacingRight;
+
         // Makes the climbing animation play
         if (climbingScript.isClimbing == true)
         {
@@ -26,6 +30,8 @@ public class PlayerAnim : MonoBehaviour
         {
             anim.SetBool("isClimbing", false);
         }
+
+        anim.SetFloat("ClimbIdle", Mathf.Abs(rb.linearVelocityY) < 0.01f? 0 : 1);
 
         // plays the jump animation
         if (movementScript.jumped == true)
@@ -46,6 +52,5 @@ public class PlayerAnim : MonoBehaviour
         {
             anim.SetFloat("isWalking", 0);
         }
-
     }
 }

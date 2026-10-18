@@ -5,7 +5,7 @@ public class Shield : MonoBehaviour
 {
     [Header("Shield Settings")]
     [SerializeField] private bool shielded;
-    private float shieldedTime = 3f;
+    [SerializeField] private float shieldedTime = 3f;
     [SerializeField] private float shieldCooldown = 30f;
     private float shieldCounter;
     [SerializeField] private GameObject shield;
@@ -32,7 +32,7 @@ public class Shield : MonoBehaviour
 
         shielded = true;
         shieldCooldown = shieldCounter;
-        Invoke("DisableShield", shieldedTime);
+        Invoke(nameof(DisableShield), shieldedTime);
     }
 
     public void Placement(bool facingRight)
@@ -50,7 +50,7 @@ public class Shield : MonoBehaviour
     private void DisableShield()
     {
         shielded = false;
-        Invoke("ResetShieldCooldown", shieldCooldown);
+        Invoke(nameof(ResetShieldCooldown), shieldCooldown);
     }
 
     void ResetShieldCooldown()
