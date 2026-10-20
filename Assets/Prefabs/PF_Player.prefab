@@ -19,6 +19,7 @@ GameObject:
   - component: {fileID: 8451800724340089943}
   - component: {fileID: 2109772718800095862}
   - component: {fileID: 4204108786095470125}
+  - component: {fileID: 8307778109233375310}
   m_Layer: 0
   m_Name: PF_Player
   m_TagString: Player
@@ -328,6 +329,25 @@ MonoBehaviour:
     - rid: 6171067495001882693
       type: {class: ShadowShape2DProvider_SpriteRenderer, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data: 
+--- !u!251 &8307778109233375310
+PlatformEffector2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1677632947802038615}
+  m_Enabled: 1
+  m_UseColliderMask: 0
+  m_ColliderMask:
+    serializedVersion: 2
+    m_Bits: 63
+  m_RotationalOffset: 0
+  m_UseOneWay: 0
+  m_UseOneWayGrouping: 0
+  m_SurfaceArc: 180
+  m_UseSideFriction: 0
+  m_UseSideBounce: 0
+  m_SideArc: 1
 --- !u!1 &5803869938273389421
 GameObject:
   m_ObjectHideFlags: 0
