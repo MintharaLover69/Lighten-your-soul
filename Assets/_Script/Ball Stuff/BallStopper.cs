@@ -6,10 +6,13 @@ public class BallStopper : MonoBehaviour
 
     [SerializeField] private GameObject bridge;
 
+    [SerializeField] private GameObject littleGuy;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     private void Start()
     {
         bridge.SetActive(false);
+        littleGuy.SetActive(true);
     }
     private void OnTriggerEnter2D(Collider2D collision)
     {
@@ -21,7 +24,14 @@ public class BallStopper : MonoBehaviour
             {
                 rbBall.bodyType = RigidbodyType2D.Static;
                 bridge.SetActive(true);
+                
+                if (littleGuy != null ) { Invoke("TeleportLittleGuy", 5f); }
             }
         }
+    }
+
+    void TeleportLittleGuy()
+    {
+        littleGuy.SetActive(false);
     }
 }
