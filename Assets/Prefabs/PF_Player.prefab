@@ -16,7 +16,6 @@ GameObject:
   - component: {fileID: 2351252303982601537}
   - component: {fileID: 3867262581212438015}
   - component: {fileID: 8001039634939749015}
-  - component: {fileID: 4962668403263498189}
   - component: {fileID: 8451800724340089943}
   - component: {fileID: 2109772718800095862}
   - component: {fileID: 4204108786095470125}
@@ -114,17 +113,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aa956196043c2a2498d3440a19c88f41, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovementScript
+  isFacingRight: 0
   normalFriction: 2
   uiManager: {fileID: 8717904529468926749}
   playerAnimation: {fileID: 1394389185523768895}
   moveSpeed: 6
   jumpPower: 15
-  coyoteTime: 0.1
-  canMove: 0
+  canMoveHorizontally: 0
+  _timeSinceJumpInput: 1
+  _timeSinceGroundCheck: 1
+  _jumpBufferTime: 0.25
+  _coyoteTime: 0.25
   canAttack: 0
   jumped: 0
-  lastMovement: 0
+  lastMovement: {x: 0, y: 0}
   groundCheck: 0
+  treeCheck: 0
+  _isClimbing: 0
+  _climbingSpeed: 8
 --- !u!114 &1394389185523768895
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -164,6 +170,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Shield
   shielded: 0
+  shieldedTime: 3
   shieldCooldown: 30
   shield: {fileID: 753832574538202511, guid: a354661148c13dc42966078e95ee437a, type: 3}
 --- !u!70 &3867262581212438015
@@ -230,25 +237,6 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
---- !u!114 &4962668403263498189
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1677632947802038615}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c3242008e4a865446b04ffd71902d3b6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Climing
-  isTree: 0
-  isClimbing: 0
-  rb: {fileID: 8001039634939749015}
-  movement: {fileID: 2772498664005635156}
-  treeBoxCollider: {fileID: 0}
-  tree: {fileID: 0}
-  climbingSpeed: 8
 --- !u!114 &8451800724340089943
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -263,7 +251,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerAnim
   anim: {fileID: 2109772718800095862}
   movementScript: {fileID: 2772498664005635156}
-  climbingScript: {fileID: 4962668403263498189}
+  climbingScript: {fileID: 0}
+  sprite: {fileID: 0}
 --- !u!95 &2109772718800095862
 Animator:
   serializedVersion: 7
