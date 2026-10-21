@@ -50,7 +50,7 @@ public class MovementScript : MonoBehaviour
         {
             frozen = value;
             //Set constraints to all if frozen
-            GetComponent<Rigidbody>().constraints = (RigidbodyConstraints)(value ? 126 : 120);
+            GetComponent<Rigidbody2D>().constraints = (RigidbodyConstraints2D)(value ? 7 : 4);
         }
     }
     public bool IsClimbing
