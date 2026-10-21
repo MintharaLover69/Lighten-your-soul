@@ -2,6 +2,10 @@ using UnityEngine;
 
 public class PlayerAnim : MonoBehaviour
 {
+    private static readonly int ClimbIdle = Animator.StringToHash("ClimbIdle");
+    private static readonly int Jumping = Animator.StringToHash("Jumping");
+    private static readonly int IsClimbing = Animator.StringToHash("isClimbing");
+
     // idle, walking, jump, climb
 
     [SerializeField] Animator anim;
@@ -22,26 +26,12 @@ public class PlayerAnim : MonoBehaviour
         sprite.flipX = !movementScript.isFacingRight;
 
         // Makes the climbing animation play
-        if (movementScript.IsClimbing)
-        {
-            anim.SetBool("isClimbing", true);
-        }
-        else 
-        {
-            anim.SetBool("isClimbing", false);
-        }
+        anim.SetBool(IsClimbing, movementScript.IsClimbing);
 
-        anim.SetFloat("ClimbIdle", Mathf.Abs(rb.linearVelocityY) < 0.01f? 0 : 1);
+        anim.SetFloat(ClimbIdle, Mathf.Abs(rb.linearVelocityY) < 0.01f? 0 : 1);
 
         // plays the jump animation
-        if (movementScript.jumped == true)
-        {
-            anim.SetBool("Jumping", true);
-        }
-        else
-        {
-            anim.SetBool("Jumping", false);
-        }
+        anim.SetBool(Jumping, movementScript.jumped);
 
         // plays the walk animation
         if (Mathf.Abs(rb.linearVelocity.x) > 0.01f)
