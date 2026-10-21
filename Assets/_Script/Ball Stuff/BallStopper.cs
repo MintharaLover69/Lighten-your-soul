@@ -6,13 +6,14 @@ public class BallStopper : MonoBehaviour
 
     [SerializeField] private GameObject bridge;
 
-    [SerializeField] private GameObject littleGuy;
+    [SerializeField] private GameObject littleGuy, textLittleGuy;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     private void Start()
     {
         bridge.SetActive(false);
         littleGuy.SetActive(true);
+        textLittleGuy.SetActive(true);
     }
     private void OnTriggerEnter2D(Collider2D collision)
     {
@@ -24,8 +25,9 @@ public class BallStopper : MonoBehaviour
             {
                 rbBall.bodyType = RigidbodyType2D.Static;
                 bridge.SetActive(true);
-                
-                if (littleGuy != null ) { Invoke("TeleportLittleGuy", 5f); }
+                textLittleGuy.SetActive(false);
+
+                if (littleGuy != null ) { Invoke("TeleportLittleGuy", 8f); }
             }
         }
     }
@@ -33,5 +35,7 @@ public class BallStopper : MonoBehaviour
     void TeleportLittleGuy()
     {
         littleGuy.SetActive(false);
+        rbBall.bodyType = RigidbodyType2D.Dynamic;
+        Destroy(gameObject);
     }
 }

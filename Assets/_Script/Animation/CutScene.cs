@@ -1,27 +1,23 @@
-using Unity.Cinemachine;
 using UnityEngine;
-using System.Collections;
-using System.Xml.Serialization;
 
-public class CutScene : MonoBehaviour
+public class CutSceneTrigger : MonoBehaviour
 {
-    [SerializeField] private CinemachineCamera vcCamera;
-    [SerializeField] private GameObject player, bridge;
+    public bool playerInTrigger;
 
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        StartCoroutine(CutSceneCorutine());
+        if (collision.CompareTag("Player"))
+        {
+            playerInTrigger = true;
+            Invoke("DestrySelf", 5f);
+        }
     }
 
-    IEnumerator CutSceneCorutine()
+    private void DestrySelf()
     {
-        vcCamera.Follow = bridge.transform;
-        Time.timeScale = 0;
-
-        yield return new WaitForSeconds(3);
-
-        Time.timeScale = 1;
-        vcCamera.Follow = player.transform;
+        Destroy(gameObject);
+        playerInTrigger = false;
     }
+
 }

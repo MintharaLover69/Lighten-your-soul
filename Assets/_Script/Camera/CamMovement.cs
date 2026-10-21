@@ -1,4 +1,6 @@
 using UnityEngine;
+using System.Collections;
+using Unity.Cinemachine;
 
 public class CamMovement : MonoBehaviour
 {
@@ -8,9 +10,10 @@ public class CamMovement : MonoBehaviour
 
     [SerializeField] private Transform target;
 
+
     private void Update()
     {
-        Vector3 desiredPosition = target.position + offset;
-        transform.position = Vector3.SmoothDamp(transform.position, desiredPosition, ref velocity, smoothSpeed);
+        Vector3 desiredPos = target.position + offset;
+        transform.position = Vector3.SmoothDamp(transform.position, desiredPos, ref velocity, smoothSpeed);
     }
 }
