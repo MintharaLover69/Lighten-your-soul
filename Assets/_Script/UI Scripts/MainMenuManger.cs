@@ -6,9 +6,6 @@ public class MainMenuManger : MonoBehaviour
 {
     [SerializeField] private EventSystem eventsystem;
 
-    [Header("Buttons")]
-    [SerializeField] private GameObject startBTN, optionsBTN, controlsBTN;
-
     [Header("Panels")]
     [SerializeField] private GameObject startPanel, optionsPanel, controlsPanel, levelsPanel;
 
@@ -42,7 +39,7 @@ public class MainMenuManger : MonoBehaviour
 
     public void startPage()
     {
-        eventsystem.SetSelectedGameObject(startBTN);
+        eventsystem.SetSelectedGameObject(startFirstBTN);
 
         startPanel.SetActive(true);
         optionsPanel.SetActive(false);
