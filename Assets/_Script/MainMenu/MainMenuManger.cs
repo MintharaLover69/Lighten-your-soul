@@ -7,23 +7,15 @@ public class MainMenuManger : MonoBehaviour
     [SerializeField] private EventSystem eventsystem;
 
     [Header("Buttons")]
-    [SerializeField] private GameObject startBTN;
-    [SerializeField] private GameObject optionsBTN;
-    [SerializeField] private GameObject controlsBTN;
-
+    [SerializeField] private GameObject startBTN, optionsBTN, controlsBTN;
 
     [Header("Panels")]
-    [SerializeField] private GameObject startPanel;
-    [SerializeField] private GameObject optionsPanel;
-    [SerializeField] private GameObject controlsPanel;
+    [SerializeField] private GameObject startPanel, optionsPanel, controlsPanel, levelsPanel;
 
     [Header("Eventsystem Buttons")]
-    [SerializeField] private GameObject startFirstBTN;
-    [SerializeField] private GameObject optionsFirstBTN;
-    [SerializeField] private GameObject controlsFirstBTN;
+    [SerializeField] private GameObject startFirstBTN, optionsFirstBTN, controlsFirstBTN, levelsFirstBTN;
 
-    [SerializeField] private GameObject optionsCloseBTN;
-    [SerializeField] private GameObject controlsCloseBTN;
+    [SerializeField] private GameObject optionsCloseBTN, controlsCloseBTN;
 
     private string _sceneToLoad;
 
@@ -55,6 +47,7 @@ public class MainMenuManger : MonoBehaviour
         startPanel.SetActive(true);
         optionsPanel.SetActive(false);
         controlsPanel.SetActive(false);
+        levelsPanel.SetActive(false);
     }
 
     public void optionsPage()
@@ -64,6 +57,7 @@ public class MainMenuManger : MonoBehaviour
         startPanel.SetActive(false);
         optionsPanel.SetActive(true);
         controlsPanel.SetActive(false);
+        levelsPanel.SetActive(false);
     }
 
     public void quitOptionsPage()
@@ -73,6 +67,7 @@ public class MainMenuManger : MonoBehaviour
         startPanel.SetActive(true);
         optionsPanel.SetActive(false);
         controlsPanel.SetActive(false);
+        levelsPanel.SetActive(false);
     }
 
     public void controlsPage()
@@ -82,6 +77,7 @@ public class MainMenuManger : MonoBehaviour
         startPanel.SetActive(false);
         optionsPanel.SetActive(false);
         controlsPanel.SetActive(true);
+        levelsPanel.SetActive(false);
     }
 
     public void quitControlsPage()
@@ -91,6 +87,17 @@ public class MainMenuManger : MonoBehaviour
         startPanel.SetActive(true);
         optionsPanel.SetActive(false);
         controlsPanel.SetActive(false);
+        levelsPanel.SetActive(false);
+    }
+
+    public void LevelsPage()
+    {
+        eventsystem.SetSelectedGameObject(levelsFirstBTN);
+
+        startPanel.SetActive(false);
+        optionsPanel.SetActive(false);
+        controlsPanel.SetActive(false);
+        levelsPanel.SetActive(true);
     }
 
     public void QuitGame()

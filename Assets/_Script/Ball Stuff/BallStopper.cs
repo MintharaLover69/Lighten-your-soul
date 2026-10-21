@@ -4,7 +4,7 @@ public class BallStopper : MonoBehaviour
 {
     [SerializeField] private Rigidbody2D rbBall;
 
-    [SerializeField] private GameObject bridge;
+    [SerializeField] private GameObject bridge, ball;
 
     [SerializeField] private GameObject littleGuy, textLittleGuy;
 
@@ -20,6 +20,7 @@ public class BallStopper : MonoBehaviour
         if (collision.CompareTag("Ball"))
         {
             rbBall = collision.GetComponent<Rigidbody2D>();
+            ball = collision.gameObject;
             
             if (rbBall != null )
             {
@@ -35,7 +36,7 @@ public class BallStopper : MonoBehaviour
     void TeleportLittleGuy()
     {
         littleGuy.SetActive(false);
-        rbBall.bodyType = RigidbodyType2D.Dynamic;
+        ball.SetActive(false);
         Destroy(gameObject);
     }
 }
