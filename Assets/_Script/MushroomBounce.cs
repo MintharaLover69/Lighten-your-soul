@@ -11,6 +11,11 @@ public class MushroomBounce : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
+        if (other.CompareTag("Rock"))
+        {
+            Destroy(other);
+        }
+
         if (other.CompareTag("Player"))
         {
             // Gets the player's Rigidbody
