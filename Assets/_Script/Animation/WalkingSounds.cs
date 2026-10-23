@@ -39,7 +39,7 @@ public class WalkingSounds : MonoBehaviour
     {
         int random = Random.Range(0, footStepsSound.Length);
         var clip = footStepsSound[random];
-        audioSource.pitch = Random.Range(0.90f, 1.50f);
+        audioSource.pitch = Random.Range(0.90f, 1.10f);
         audioSource.PlayOneShot(clip);
         
         yield return new WaitForSeconds(wait);
