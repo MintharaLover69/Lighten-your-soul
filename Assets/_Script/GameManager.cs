@@ -1,20 +1,19 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class GameManager : MonoBehaviour
 {
-    [SerializeField] private int playerHealth = 3;
-
-    [Header("Pause Menu")]
-    [SerializeField] private GameObject UIPanel;
+    [SerializeField] RealUIManager Uimanager;
 
     [Header("Collectiong Fire Wood")]
+    [SerializeField] private int maxFireWood = 6;
     public int fireWoodCounter = 0;
     [SerializeField] TMP_Text fireWoodText;
 
     [Header("DeathUI & Damage")]
-    [SerializeField] DeathMenuUI deathUI;
     [SerializeField] TMP_Text healthText;
+    [SerializeField] private int playerHealth = 3;
 
     private void Awake()
     {
@@ -22,27 +21,50 @@ public class GameManager : MonoBehaviour
         playerHealth = 3;
         fireWoodCounter = 0;
         Unpause();
-        deathUI.Alive();
+    }
+
+    private void Update()
+    {
+        if (!Uimanager.pausePanel.activeSelf)
+        {
+            if (Keyboard.current[Key.Escape].wasPressedThisFrame)
+            {
+                Pause();
+            }
+        }
+        else
+        {
+            if (Keyboard.current[Key.Escape].wasPressedThisFrame)
+            {
+                Unpause();
+            }
+        }
     }
 
     public void Pause()
     {
         Time.timeScale = 0;
-        UIPanel.SetActive(false);
+        Uimanager.PauseGame();
     }
 
     public void Unpause()
     {
         Time.timeScale = 1;
-        UIPanel.SetActive(true);
+        Uimanager.UnpauseGame();
     }
 
     public void FireWood()
     {
         fireWoodCounter++;
-        // Update the UI
+
         string UItext = fireWoodCounter.ToString();
         fireWoodText.text = "Fire Wood: " + UItext;
+
+        if (fireWoodCounter == maxFireWood)
+        {
+            Uimanager.WinScreen();
+        }
+
     }
 
     public void TakeDamage()
@@ -54,7 +76,6 @@ public class GameManager : MonoBehaviour
         if (playerHealth <= 0)
         {
             Dead();
-            UIPanel.SetActive(false);
         }
     }
 
@@ -62,6 +83,6 @@ public class GameManager : MonoBehaviour
     {
         Debug.Log("Player is dead. Health: " + playerHealth);
         Time.timeScale = 0;
-        deathUI.Dead();
+        Uimanager.Death();
     }
 }
