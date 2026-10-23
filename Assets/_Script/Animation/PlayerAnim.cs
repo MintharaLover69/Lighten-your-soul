@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class PlayerAnim : MonoBehaviour
 {
@@ -15,10 +16,12 @@ public class PlayerAnim : MonoBehaviour
     [SerializeField] Climbing climbingScript;
     [SerializeField] SpriteRenderer sprite;
 
+    InputAction move;
     private Rigidbody2D rb;
 
     private void Start()
     {
+        move = InputSystem.actions.FindAction("Move");
         rb = GetComponent<Rigidbody2D>();
         sprite = GetComponent<SpriteRenderer>();
     }
@@ -36,7 +39,7 @@ public class PlayerAnim : MonoBehaviour
         anim.SetBool(Jumping, movementScript.jumped);
 
         // plays the walk animation
-        if (Mathf.Abs(rb.linearVelocity.x) > 0.01f)
+        if (move.ReadValue<Vector2>().magnitude > 0.01f)
         {
             anim.SetFloat("isWalking", 1);
             walkingAudio.isWalking = true;
