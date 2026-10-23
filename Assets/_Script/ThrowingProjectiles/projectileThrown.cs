@@ -3,6 +3,9 @@ using UnityEngine.InputSystem;
 
 public class projectileThrown : MonoBehaviour
 {
+    [SerializeField] private GameManager gameManager;
+    private GameObject gameMangerGetter;
+
     private GameObject player;
     private Transform playerTransform;
     private Rigidbody2D projectileRB;
@@ -15,6 +18,8 @@ public class projectileThrown : MonoBehaviour
 
     private void Awake()
     {
+        gameMangerGetter = GameObject.FindGameObjectWithTag("GameManager");
+        gameManager = gameMangerGetter.GetComponent<GameManager>();
         player = GameObject.FindGameObjectWithTag("Player");
         playerTransform = player.transform;
 
@@ -59,10 +64,10 @@ public class projectileThrown : MonoBehaviour
     {
         if (collision.CompareTag("Player"))
         {
-            Debug.Log("Player Takes damage");
+            gameManager.TakeDamage();
         }
 
-        if (!collision.CompareTag("Teenager"))
+        if (!collision.CompareTag("Thrower"))
         {
             Destroy(gameObject);
         }

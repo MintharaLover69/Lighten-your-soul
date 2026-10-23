@@ -4,6 +4,8 @@ using UnityEngine.InputSystem;
 
 public class PauseMenuManager : MonoBehaviour
 {
+    [Header("Game Manager")]
+    [SerializeField] private GameManager gameManager;
 
     [Header("Panels")]
     [SerializeField] private GameObject pausePanel, optionsPanel;
@@ -40,14 +42,14 @@ public class PauseMenuManager : MonoBehaviour
 
     public void PauseGame()
     {
-        Time.timeScale = 0;
+        gameManager.Pause();
         pausePanel.SetActive(true);
         eventsystem.SetSelectedGameObject(pauseMenuFirstButton);
     }
 
     public void UnpauseGame()
     {
-        Time.timeScale = 1;
+        gameManager.Unpause();
         pausePanel.SetActive(false);
         eventsystem.SetSelectedGameObject(null);
     }

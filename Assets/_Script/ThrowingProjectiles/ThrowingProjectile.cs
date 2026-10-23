@@ -10,8 +10,6 @@ public class ThrowingRocks : MonoBehaviour
     [SerializeField] private float coolDown;
 
     [SerializeField] private bool hasThrown;
-
-    [SerializeField] private bool inRange;
     private int randomNum;
     private int randomCoolDown;
 
@@ -32,7 +30,6 @@ public class ThrowingRocks : MonoBehaviour
     {
         if (collision.CompareTag("Player"))
         {
-            inRange = true;
             StartCoroutine(RageAwaken());
         }
 
@@ -50,8 +47,7 @@ public class ThrowingRocks : MonoBehaviour
     {
         if (collision.CompareTag("Player"))
         {
-            inRange = false;
-            StopAllCoroutines();
+            //StopAllCoroutines();
         }
     }
 

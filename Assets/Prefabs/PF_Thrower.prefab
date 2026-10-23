@@ -45,7 +45,7 @@ GameObject:
   - component: {fileID: 4047645383087166394}
   m_Layer: 0
   m_Name: PF_Thrower
-  m_TagString: Teenager
+  m_TagString: Thrower
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -144,7 +144,6 @@ MonoBehaviour:
   spawnPoints: []
   coolDown: 10
   hasThrown: 0
-  inRange: 0
 --- !u!70 &4047645383087166394
 CapsuleCollider2D:
   m_ObjectHideFlags: 0
@@ -180,7 +179,7 @@ CapsuleCollider2D:
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: -0.6694215}
-  m_Size: {x: 48.05, y: 0.661157}
+  m_Size: {x: 35.63, y: 0.661157}
   m_Direction: 0
 --- !u!1 &7671825683094022916
 GameObject:
