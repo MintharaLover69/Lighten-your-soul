@@ -8,7 +8,6 @@ public class MovementScript : MonoBehaviour
     private static readonly WaitForSeconds landingDelay = new(0.05f);
     public bool isFacingRight;
     [SerializeField] private float normalFriction;
-    [SerializeField] UImanager uiManager;
     [SerializeField] PlayerAnimation playerAnimation;
     //Movement parameters
     [Header("Movement parameters")]
@@ -86,11 +85,6 @@ public class MovementScript : MonoBehaviour
 
     void Update()
     {
-        if (escapeAction.WasPressedThisFrame())
-        {
-            uiManager.PauseMenuVisible = !uiManager.PauseMenuVisible;
-        }
-
         if (frozen)
         {
             return;
@@ -115,7 +109,8 @@ public class MovementScript : MonoBehaviour
         }
 
         //Do a ground check
-        bool probe = Physics2D.Raycast(transform.position, Vector2.down, 1.1f, 1 << 6);
+        bool probe = Physics2D.BoxCast(transform.position, size: new(1,1), 0, Vector2.down, distance: 0.6f, layerMask: 1 << 6);
+
         groundCheck = probe;
 
         playerAnimation.IsFloating = groundCheck;
@@ -144,7 +139,6 @@ public class MovementScript : MonoBehaviour
             //set to maximum
             jumpReductionForce = 1f;
         }
-
         if ((_timeSinceGroundCheck < _coyoteTime) && (_timeSinceJumpInput < _jumpBufferTime))
         {
             rb.linearVelocity = new(rb.linearVelocity.x, jumpPower);
