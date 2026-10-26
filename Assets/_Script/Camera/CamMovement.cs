@@ -4,8 +4,9 @@ using Unity.Cinemachine;
 
 public class CamMovement : MonoBehaviour
 {
-    private Vector3 offset = new Vector3(0, 0, -5);
-    private float smoothSpeed = 0.125f;
+    
+    [SerializeField] private Vector3 offset = new Vector3(0, 0, -5);
+    [SerializeField] private float smoothSpeed = 0.125f;
     private Vector3 velocity = Vector3.zero;
 
     [SerializeField] private Transform target;
