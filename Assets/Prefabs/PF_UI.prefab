@@ -1193,10 +1193,10 @@ RectTransform:
   - {fileID: 4147431743423314643}
   m_Father: {fileID: 6812081030382653214}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 522.5, y: -330}
-  m_SizeDelta: {x: 300, y: 100}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 519, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6019240146399988784
 CanvasRenderer:
@@ -1280,8 +1280,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: UImanager, Assembly-CSharp
+      - m_Target: {fileID: 6415370256188050292}
+        m_TargetAssemblyTypeName: RealUIManager, Assembly-CSharp
         m_MethodName: QuitGame
         m_Mode: 1
         m_Arguments:
@@ -1413,8 +1413,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: UImanager, Assembly-CSharp
+      - m_Target: {fileID: 6415370256188050292}
+        m_TargetAssemblyTypeName: RealUIManager, Assembly-CSharp
         m_MethodName: LoadScene
         m_Mode: 5
         m_Arguments:
@@ -1538,10 +1538,10 @@ RectTransform:
   - {fileID: 2552105644389204984}
   m_Father: {fileID: 6812081030382653214}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 522.5, y: -70}
-  m_SizeDelta: {x: 300, y: 100}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 519, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3057702156891020527
 CanvasRenderer:
@@ -1625,8 +1625,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: UImanager, Assembly-CSharp
+      - m_Target: {fileID: 6415370256188050292}
+        m_TargetAssemblyTypeName: RealUIManager, Assembly-CSharp
         m_MethodName: LoadScene
         m_Mode: 5
         m_Arguments:
@@ -1634,7 +1634,7 @@ MonoBehaviour:
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
-          m_StringArgument: 
+          m_StringArgument: Level 2
           m_BoolArgument: 0
         m_CallState: 2
 --- !u!1 &3989695189617975973
@@ -2111,8 +2111,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: UImanager, Assembly-CSharp
+      - m_Target: {fileID: 6415370256188050292}
+        m_TargetAssemblyTypeName: RealUIManager, Assembly-CSharp
         m_MethodName: LoadScene
         m_Mode: 5
         m_Arguments:
@@ -2120,7 +2120,7 @@ MonoBehaviour:
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
-          m_StringArgument: 
+          m_StringArgument: MainMenu
           m_BoolArgument: 0
         m_CallState: 2
 --- !u!1 &4864591773690260473
@@ -2244,8 +2244,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: UImanager, Assembly-CSharp
+      - m_Target: {fileID: 6415370256188050292}
+        m_TargetAssemblyTypeName: RealUIManager, Assembly-CSharp
         m_MethodName: QuitGame
         m_Mode: 1
         m_Arguments:
@@ -2577,8 +2577,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: UImanager, Assembly-CSharp
+      - m_Target: {fileID: 6415370256188050292}
+        m_TargetAssemblyTypeName: RealUIManager, Assembly-CSharp
         m_MethodName: RestartGame
         m_Mode: 1
         m_Arguments:
@@ -2626,7 +2626,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 945, y: 447}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7477527198045093767
 CanvasRenderer:
@@ -3201,8 +3201,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: UImanager, Assembly-CSharp
+      - m_Target: {fileID: 6415370256188050292}
+        m_TargetAssemblyTypeName: RealUIManager, Assembly-CSharp
         m_MethodName: QuitGame
         m_Mode: 1
         m_Arguments:
@@ -3259,7 +3259,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
   Uimanager: {fileID: 6415370256188050292}
-  maxFireWood: 6
+  maxFireWood: 8
   fireWoodCounter: 0
   fireWoodText: {fileID: 3048070462848960114}
   healthText: {fileID: 5216817901324724636}
@@ -3281,8 +3281,8 @@ MonoBehaviour:
   deathFirstBTN: {fileID: 5919616768496584008}
   pauseFirstBTN: {fileID: 5024506076311586947}
   winFirstBTN: {fileID: 3266712862172021441}
-  optionsCloseBTN: {fileID: 8494692797775185960}
-  optionsPauseFirstButton: {fileID: 408705287190707821}
+  optionsCloseBTN: {fileID: 408705287190707821}
+  optionsPauseFirstButton: {fileID: 8494692797775185960}
   deathPanel: {fileID: 7290456609655206662}
   pausePanel: {fileID: 2470617940060213897}
   optionPanel: {fileID: 2069949341389349572}
@@ -3322,10 +3322,10 @@ RectTransform:
   - {fileID: 8082234960917061317}
   m_Father: {fileID: 6812081030382653214}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 522.5, y: -200}
-  m_SizeDelta: {x: 300, y: 100}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 519, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &161270923881885344
 CanvasRenderer:
@@ -3409,8 +3409,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: UImanager, Assembly-CSharp
+      - m_Target: {fileID: 6415370256188050292}
+        m_TargetAssemblyTypeName: RealUIManager, Assembly-CSharp
         m_MethodName: LoadScene
         m_Mode: 5
         m_Arguments:
@@ -3542,8 +3542,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: UImanager, Assembly-CSharp
+      - m_Target: {fileID: 6415370256188050292}
+        m_TargetAssemblyTypeName: RealUIManager, Assembly-CSharp
         m_MethodName: LoadScene
         m_Mode: 5
         m_Arguments:
@@ -3807,14 +3807,14 @@ PrefabInstance:
     - target: {fileID: 1692429952989888768, guid: 2296682c7ef92ce46a406b665737379c, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 6415370256188050292}
     - target: {fileID: 1692429952989888768, guid: 2296682c7ef92ce46a406b665737379c, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: QuitGame
       objectReference: {fileID: 0}
     - target: {fileID: 1692429952989888768, guid: 2296682c7ef92ce46a406b665737379c, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: UImanager, Assembly-CSharp
+      value: RealUIManager, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 2604761398786802011, guid: 2296682c7ef92ce46a406b665737379c, type: 3}
       propertyPath: eventsystem
@@ -3883,31 +3883,31 @@ PrefabInstance:
     - target: {fileID: 5679550430594738045, guid: 2296682c7ef92ce46a406b665737379c, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 6415370256188050292}
     - target: {fileID: 5679550430594738045, guid: 2296682c7ef92ce46a406b665737379c, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: CloseOptions
       objectReference: {fileID: 0}
     - target: {fileID: 5679550430594738045, guid: 2296682c7ef92ce46a406b665737379c, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: UImanager, Assembly-CSharp
+      value: RealUIManager, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 8045587033802138236, guid: 2296682c7ef92ce46a406b665737379c, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 6415370256188050292}
     - target: {fileID: 8045587033802138236, guid: 2296682c7ef92ce46a406b665737379c, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: OpenOptions
       objectReference: {fileID: 0}
     - target: {fileID: 8045587033802138236, guid: 2296682c7ef92ce46a406b665737379c, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: UImanager, Assembly-CSharp
+      value: RealUIManager, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 8781838404014329559, guid: 2296682c7ef92ce46a406b665737379c, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 5256263325575681075}
     - target: {fileID: 8781838404014329559, guid: 2296682c7ef92ce46a406b665737379c, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: Unpause
