@@ -22,15 +22,15 @@ AnimationClip:
     curve:
     - time: 0
       value: {fileID: 21300000, guid: 3d2c79e0fa50e4639965455e24629caa, type: 2}
-    - time: 0.1
+    - time: 0.083333336
       value: {fileID: 21300000, guid: c95aa52ba565e4ea6b2e85236ab43cfe, type: 2}
-    - time: 0.21666667
+    - time: 0.16666667
       value: {fileID: 21300000, guid: 2fe35e96cac89486bb3b4e23b9feac2c, type: 2}
-    - time: 0.31666666
+    - time: 0.33333334
       value: {fileID: 21300000, guid: 855a1d071f363417dbbefb2f51fb2330, type: 2}
-    - time: 0.36666667
+    - time: 0.5
       value: {fileID: 21300000, guid: 6189a149e2c0d4525806ea58e5b655ba, type: 2}
-    - time: 0.41666666
+    - time: 0.65
       value: {fileID: 21300000, guid: 6189a149e2c0d4525806ea58e5b655ba, type: 2}
     attribute: m_Sprite
     path: 
@@ -65,7 +65,7 @@ AnimationClip:
     m_AdditiveReferencePoseClip: {fileID: 0}
     m_AdditiveReferencePoseTime: 0
     m_StartTime: 0
-    m_StopTime: 0.43333334
+    m_StopTime: 0.6666666
     m_OrientationOffsetY: 0
     m_Level: 0
     m_CycleOffset: 0
@@ -84,4 +84,18 @@ AnimationClip:
   m_EulerEditorCurves: []
   m_HasGenericRootTransform: 0
   m_HasMotionFloatCurves: 0
-  m_Events: []
+  m_Events:
+  - time: 0
+    functionName: FootStep
+    data: 
+    objectReferenceParameter: {fileID: 0}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0
+  - time: 0.33333334
+    functionName: FootStep
+    data: 
+    objectReferenceParameter: {fileID: 0}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0
