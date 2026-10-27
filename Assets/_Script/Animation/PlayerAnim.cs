@@ -42,12 +42,10 @@ public class PlayerAnim : MonoBehaviour
         if (move.ReadValue<Vector2>().magnitude > 0.01f)
         {
             anim.SetFloat("isWalking", 1);
-            walkingAudio.isWalking = true;
         }
         else
         {
             anim.SetFloat("isWalking", 0);
-            walkingAudio.isWalking = false;
         }
     }
 }

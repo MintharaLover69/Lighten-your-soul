@@ -119,184 +119,6 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!43 &40969334
-Mesh:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: 
-  serializedVersion: 12
-  m_SubMeshes:
-  - serializedVersion: 2
-    firstByte: 0
-    indexCount: 0
-    topology: 0
-    baseVertex: 0
-    firstVertex: 0
-    vertexCount: 0
-    localAABB:
-      m_Center: {x: 0, y: 0, z: 0}
-      m_Extent: {x: 0, y: 0, z: 0}
-  m_Shapes:
-    vertices: []
-    shapes: []
-    channels: []
-    fullWeights: []
-  m_BindPose: []
-  m_BoneNameHashes: 
-  m_RootBoneNameHash: 0
-  m_BonesAABB: []
-  m_VariableBoneCountWeights:
-    m_Data: 
-  m_MeshCompression: 0
-  m_IsReadable: 1
-  m_KeepVertices: 1
-  m_KeepIndices: 1
-  m_IndexFormat: 0
-  m_IndexBuffer: 
-  m_VertexData:
-    serializedVersion: 3
-    m_VertexCount: 0
-    m_Channels:
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 3
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    m_DataSize: 0
-    _typelessdata: 
-  m_CompressedMesh:
-    m_Vertices:
-      m_NumItems: 0
-      m_Range: 0
-      m_Start: 0
-      m_Data: 
-      m_BitSize: 0
-    m_UV:
-      m_NumItems: 0
-      m_Range: 0
-      m_Start: 0
-      m_Data: 
-      m_BitSize: 0
-    m_Normals:
-      m_NumItems: 0
-      m_Range: 0
-      m_Start: 0
-      m_Data: 
-      m_BitSize: 0
-    m_Tangents:
-      m_NumItems: 0
-      m_Range: 0
-      m_Start: 0
-      m_Data: 
-      m_BitSize: 0
-    m_Weights:
-      m_NumItems: 0
-      m_Data: 
-      m_BitSize: 0
-    m_NormalSigns:
-      m_NumItems: 0
-      m_Data: 
-      m_BitSize: 0
-    m_TangentSigns:
-      m_NumItems: 0
-      m_Data: 
-      m_BitSize: 0
-    m_FloatColors:
-      m_NumItems: 0
-      m_Range: 0
-      m_Start: 0
-      m_Data: 
-      m_BitSize: 0
-    m_BoneIndices:
-      m_NumItems: 0
-      m_Data: 
-      m_BitSize: 0
-    m_Triangles:
-      m_NumItems: 0
-      m_Data: 
-      m_BitSize: 0
-    m_UVInfo: 0
-  m_LocalAABB:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0, y: 0, z: 0}
-  m_MeshUsageFlags: 0
-  m_CookingOptions: 30
-  m_BakedConvexCollisionMesh: 
-  m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 1
-  'm_MeshMetrics[1]': 1
-  m_MeshOptimizationFlags: 1
-  m_StreamData:
-    serializedVersion: 2
-    offset: 0
-    size: 0
-    path: 
-  m_MeshLodInfo:
-    serializedVersion: 2
-    m_LodSelectionCurve:
-      serializedVersion: 1
-      m_LodSlope: 0
-      m_LodBias: 0
-    m_NumLevels: 1
-    m_SubMeshes:
-    - serializedVersion: 2
-      m_Levels:
-      - serializedVersion: 1
-        m_IndexStart: 0
-        m_IndexCount: 0
 --- !u!1001 &45797474
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -528,6 +350,184 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+--- !u!43 &254256432
+Mesh:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  serializedVersion: 12
+  m_SubMeshes:
+  - serializedVersion: 2
+    firstByte: 0
+    indexCount: 0
+    topology: 0
+    baseVertex: 0
+    firstVertex: 0
+    vertexCount: 0
+    localAABB:
+      m_Center: {x: 0, y: 0, z: 0}
+      m_Extent: {x: 0, y: 0, z: 0}
+  m_Shapes:
+    vertices: []
+    shapes: []
+    channels: []
+    fullWeights: []
+  m_BindPose: []
+  m_BoneNameHashes: 
+  m_RootBoneNameHash: 0
+  m_BonesAABB: []
+  m_VariableBoneCountWeights:
+    m_Data: 
+  m_MeshCompression: 0
+  m_IsReadable: 1
+  m_KeepVertices: 1
+  m_KeepIndices: 1
+  m_IndexFormat: 0
+  m_IndexBuffer: 
+  m_VertexData:
+    serializedVersion: 3
+    m_VertexCount: 0
+    m_Channels:
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    m_DataSize: 0
+    _typelessdata: 
+  m_CompressedMesh:
+    m_Vertices:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UV:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Normals:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Tangents:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Weights:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_NormalSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_TangentSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_FloatColors:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_BoneIndices:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Triangles:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UVInfo: 0
+  m_LocalAABB:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_MeshUsageFlags: 0
+  m_CookingOptions: 30
+  m_BakedConvexCollisionMesh: 
+  m_BakedTriangleCollisionMesh: 
+  'm_MeshMetrics[0]': 1
+  'm_MeshMetrics[1]': 1
+  m_MeshOptimizationFlags: 1
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
+  m_MeshLodInfo:
+    serializedVersion: 2
+    m_LodSelectionCurve:
+      serializedVersion: 1
+      m_LodSlope: 0
+      m_LodBias: 0
+    m_NumLevels: 1
+    m_SubMeshes:
+    - serializedVersion: 2
+      m_Levels:
+      - serializedVersion: 1
+        m_IndexStart: 0
+        m_IndexCount: 0
 --- !u!1001 &343883333
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -539,6 +539,18 @@ PrefabInstance:
     - target: {fileID: 2450920581991126127, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
       propertyPath: m_Name
       value: PF_fireWood (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3182681860578376061, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: m_Color.b
+      value: 0.15686274
+      objectReference: {fileID: 0}
+    - target: {fileID: 3182681860578376061, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: m_Color.g
+      value: 0.34314206
+      objectReference: {fileID: 0}
+    - target: {fileID: 3182681860578376061, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: m_Color.r
+      value: 0.6039216
       objectReference: {fileID: 0}
     - target: {fileID: 3467806677701801551, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
       propertyPath: m_LocalPosition.x
@@ -584,6 +596,42 @@ PrefabInstance:
       propertyPath: gameManager
       value: 
       objectReference: {fileID: 8837347535719700856}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: fireSprites.Array.size
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[0]'
+      value: 
+      objectReference: {fileID: -5243059335524282875, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[1]'
+      value: 
+      objectReference: {fileID: 8919086095370622394, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[2]'
+      value: 
+      objectReference: {fileID: 547298287534223295, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[3]'
+      value: 
+      objectReference: {fileID: 2324565461142894128, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[4]'
+      value: 
+      objectReference: {fileID: 440933815, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[5]'
+      value: 
+      objectReference: {fileID: 714128166, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[6]'
+      value: 
+      objectReference: {fileID: 1118834784, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[7]'
+      value: 
+      objectReference: {fileID: -1960073743, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -600,6 +648,18 @@ PrefabInstance:
     - target: {fileID: 2450920581991126127, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
       propertyPath: m_Name
       value: PF_fireWood
+      objectReference: {fileID: 0}
+    - target: {fileID: 3182681860578376061, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: m_Color.b
+      value: 0.15686274
+      objectReference: {fileID: 0}
+    - target: {fileID: 3182681860578376061, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: m_Color.g
+      value: 0.34314206
+      objectReference: {fileID: 0}
+    - target: {fileID: 3182681860578376061, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: m_Color.r
+      value: 0.6039216
       objectReference: {fileID: 0}
     - target: {fileID: 3467806677701801551, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
       propertyPath: m_LocalPosition.x
@@ -645,6 +705,42 @@ PrefabInstance:
       propertyPath: gameManager
       value: 
       objectReference: {fileID: 8837347535719700856}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: fireSprites.Array.size
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[0]'
+      value: 
+      objectReference: {fileID: -5243059335524282875, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[1]'
+      value: 
+      objectReference: {fileID: 8919086095370622394, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[2]'
+      value: 
+      objectReference: {fileID: 547298287534223295, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[3]'
+      value: 
+      objectReference: {fileID: 2324565461142894128, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[4]'
+      value: 
+      objectReference: {fileID: 440933815, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[5]'
+      value: 
+      objectReference: {fileID: 714128166, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[6]'
+      value: 
+      objectReference: {fileID: 1118834784, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[7]'
+      value: 
+      objectReference: {fileID: -1960073743, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -661,6 +757,18 @@ PrefabInstance:
     - target: {fileID: 2450920581991126127, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
       propertyPath: m_Name
       value: PF_fireWood (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3182681860578376061, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: m_Color.b
+      value: 0.15686274
+      objectReference: {fileID: 0}
+    - target: {fileID: 3182681860578376061, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: m_Color.g
+      value: 0.34314206
+      objectReference: {fileID: 0}
+    - target: {fileID: 3182681860578376061, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: m_Color.r
+      value: 0.6039216
       objectReference: {fileID: 0}
     - target: {fileID: 3467806677701801551, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
       propertyPath: m_LocalPosition.x
@@ -706,6 +814,42 @@ PrefabInstance:
       propertyPath: gameManager
       value: 
       objectReference: {fileID: 8837347535719700856}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: fireSprites.Array.size
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[0]'
+      value: 
+      objectReference: {fileID: -5243059335524282875, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[1]'
+      value: 
+      objectReference: {fileID: 8919086095370622394, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[2]'
+      value: 
+      objectReference: {fileID: 547298287534223295, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[3]'
+      value: 
+      objectReference: {fileID: 2324565461142894128, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[4]'
+      value: 
+      objectReference: {fileID: 440933815, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[5]'
+      value: 
+      objectReference: {fileID: 714128166, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[6]'
+      value: 
+      objectReference: {fileID: 1118834784, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[7]'
+      value: 
+      objectReference: {fileID: -1960073743, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -20493,6 +20637,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: PF_fireWood (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 3182681860578376061, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: m_Color.b
+      value: 0.15686274
+      objectReference: {fileID: 0}
+    - target: {fileID: 3182681860578376061, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: m_Color.g
+      value: 0.34314206
+      objectReference: {fileID: 0}
+    - target: {fileID: 3182681860578376061, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: m_Color.r
+      value: 0.6039216
+      objectReference: {fileID: 0}
     - target: {fileID: 3467806677701801551, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
       propertyPath: m_LocalPosition.x
       value: 110.106995
@@ -20537,6 +20693,42 @@ PrefabInstance:
       propertyPath: gameManager
       value: 
       objectReference: {fileID: 8837347535719700856}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: fireSprites.Array.size
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[0]'
+      value: 
+      objectReference: {fileID: -5243059335524282875, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[1]'
+      value: 
+      objectReference: {fileID: 8919086095370622394, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[2]'
+      value: 
+      objectReference: {fileID: 547298287534223295, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[3]'
+      value: 
+      objectReference: {fileID: 2324565461142894128, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[4]'
+      value: 
+      objectReference: {fileID: 440933815, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[5]'
+      value: 
+      objectReference: {fileID: 714128166, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[6]'
+      value: 
+      objectReference: {fileID: 1118834784, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[7]'
+      value: 
+      objectReference: {fileID: -1960073743, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -21474,6 +21666,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: PF_fireWood (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 3182681860578376061, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: m_Color.b
+      value: 0.15686274
+      objectReference: {fileID: 0}
+    - target: {fileID: 3182681860578376061, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: m_Color.g
+      value: 0.34314206
+      objectReference: {fileID: 0}
+    - target: {fileID: 3182681860578376061, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: m_Color.r
+      value: 0.6039216
+      objectReference: {fileID: 0}
     - target: {fileID: 3467806677701801551, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
       propertyPath: m_LocalPosition.x
       value: 85.21
@@ -21518,6 +21722,42 @@ PrefabInstance:
       propertyPath: gameManager
       value: 
       objectReference: {fileID: 8837347535719700856}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: fireSprites.Array.size
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[0]'
+      value: 
+      objectReference: {fileID: -5243059335524282875, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[1]'
+      value: 
+      objectReference: {fileID: 8919086095370622394, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[2]'
+      value: 
+      objectReference: {fileID: 547298287534223295, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[3]'
+      value: 
+      objectReference: {fileID: 2324565461142894128, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[4]'
+      value: 
+      objectReference: {fileID: 440933815, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[5]'
+      value: 
+      objectReference: {fileID: 714128166, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[6]'
+      value: 
+      objectReference: {fileID: 1118834784, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[7]'
+      value: 
+      objectReference: {fileID: -1960073743, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -22237,6 +22477,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 81505a3a57c292d4b8a6143fd35ee11c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CamMovement
+  offset: {x: 0, y: 0, z: -5}
+  smoothSpeed: 0.125
   target: {fileID: 1403942647}
 --- !u!114 &1326541286
 MonoBehaviour:
@@ -23748,6 +23990,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: PF_fireWood (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 3182681860578376061, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: m_Color.b
+      value: 0.15686274
+      objectReference: {fileID: 0}
+    - target: {fileID: 3182681860578376061, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: m_Color.g
+      value: 0.34314206
+      objectReference: {fileID: 0}
+    - target: {fileID: 3182681860578376061, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: m_Color.r
+      value: 0.6039216
+      objectReference: {fileID: 0}
     - target: {fileID: 3467806677701801551, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
       propertyPath: m_LocalPosition.x
       value: 39.6
@@ -23792,6 +24046,42 @@ PrefabInstance:
       propertyPath: gameManager
       value: 
       objectReference: {fileID: 8837347535719700856}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: fireSprites.Array.size
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[0]'
+      value: 
+      objectReference: {fileID: -5243059335524282875, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[1]'
+      value: 
+      objectReference: {fileID: 8919086095370622394, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[2]'
+      value: 
+      objectReference: {fileID: 547298287534223295, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[3]'
+      value: 
+      objectReference: {fileID: 2324565461142894128, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[4]'
+      value: 
+      objectReference: {fileID: 440933815, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[5]'
+      value: 
+      objectReference: {fileID: 714128166, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[6]'
+      value: 
+      objectReference: {fileID: 1118834784, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+    - target: {fileID: 8017778326707178051, guid: 2caf01271150f414dbf9e3b7b1cc5eab, type: 3}
+      propertyPath: 'fireSprites.Array.data[7]'
+      value: 
+      objectReference: {fileID: -1960073743, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
