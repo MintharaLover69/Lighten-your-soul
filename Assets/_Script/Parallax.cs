@@ -12,10 +12,10 @@ public class Parallax : MonoBehaviour
     {
         float count = transform.childCount - 1;
         Vector3 camPos = mainCamera.transform.position;
-        foreach(Transform child in transform)
+        foreach (Transform child in transform)
         {
             int i = child.GetSiblingIndex();
-            child.position = new(camPos.x * (i / count),0 ,0 );
+            child.position = new(camPos.x * (i / count), 0, 0);
         }
     }
 }

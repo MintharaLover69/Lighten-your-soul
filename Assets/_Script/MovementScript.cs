@@ -111,7 +111,7 @@ public class MovementScript : MonoBehaviour
         }
 
         //Do a ground check
-        bool probe = Physics2D.BoxCast(transform.position, size: new(0.49f,1), 0, Vector2.down, distance: 0.6f, layerMask: 1 << 6);
+        bool probe = Physics2D.BoxCast(transform.position, size: new(0.49f,1f), 0, Vector2.down, distance: 0.6f, layerMask: 1 << 6);
 
         groundCheck = probe;
 
