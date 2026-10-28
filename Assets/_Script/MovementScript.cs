@@ -26,10 +26,10 @@ public class MovementScript : MonoBehaviour
     //Input
     private InputAction moveAction;
     private InputAction jumpAction;
-    private InputAction escapeAction;
+    private InputAction dashAction;
 
     public bool canAttack;
-    public bool jumped;
+    private bool _jumped;
     [HideInInspector] public Vector2 lastMovement;
     public bool groundCheck;
     private string[] schemes = { "Scheme 1", "Scheme 2" };
@@ -41,6 +41,8 @@ public class MovementScript : MonoBehaviour
     [SerializeField] private bool _isClimbing;
     private float defaultGravityScale;
     [SerializeField] private float _climbingSpeed = 8;
+    private Vector2 _dash = Vector2.zero;
+    private bool _dashed;
 
     public bool Frozen
     {
@@ -57,7 +59,7 @@ public class MovementScript : MonoBehaviour
         get {return _isClimbing;}
         set
         {
-            if(value) jumped = false;
+            if(value) _jumped = false;
             canMoveHorizontally = !value;
             rb.gravityScale = value? 0f : defaultGravityScale;
             _isClimbing = value;
@@ -70,7 +72,7 @@ public class MovementScript : MonoBehaviour
         //Get the current control scheme, and bind actions
         moveAction = InputSystem.actions.FindActionMap("Player").FindAction("Move");
         jumpAction = InputSystem.actions.FindActionMap("Player").FindAction("Jump");
-        escapeAction = InputSystem.actions.FindActionMap("Player").FindAction("Escape");
+        dashAction = InputSystem.actions.FindActionMap("Player").FindAction("Sprint");
 
         //Get objects from gameManager
 
@@ -109,7 +111,7 @@ public class MovementScript : MonoBehaviour
         }
 
         //Do a ground check
-        bool probe = Physics2D.BoxCast(transform.position, size: new(1,1), 0, Vector2.down, distance: 0.6f, layerMask: 1 << 6);
+        bool probe = Physics2D.BoxCast(transform.position, size: new(0.49f,1), 0, Vector2.down, distance: 0.6f, layerMask: 1 << 6);
 
         groundCheck = probe;
 
@@ -118,7 +120,8 @@ public class MovementScript : MonoBehaviour
         if (groundCheck)
         {
             _timeSinceGroundCheck = 0;
-            jumped = false;
+            _jumped = false;
+            _dashed = false;
 
             if (myCollider.sharedMaterial.friction <= 0)
             {
@@ -149,11 +152,18 @@ public class MovementScript : MonoBehaviour
             _timeSinceGroundCheck = _jumpBufferTime + 1;
         }
 
-        if (jumpAction.WasReleasedThisFrame() && !jumped)
+        if (jumpAction.WasReleasedThisFrame() && !_jumped)
         {
             //Subtract reduction force on release
             //rb.AddForce(new(0,-(jumpReductionForce * (jumpPower * 0.33f))), ForceMode2D.Impulse);
-            jumped = true;
+            _jumped = true;
+        }
+
+        if (dashAction.WasPressedThisFrame() && _dash.sqrMagnitude < 0.1f && !_dashed)
+        {
+            _dashed = true;
+            _dash = moveAction.ReadValue<Vector2>() * 25;
+            StartCoroutine(Dash());
         }
 
         //Timers
@@ -225,7 +235,20 @@ public class MovementScript : MonoBehaviour
             return;
         }
 
-        rb.linearVelocityX = lastMovement.x * moveSpeed;
+        if (_dash.magnitude < 0.01f)
+        {
+            rb.linearVelocityX = lastMovement.x * moveSpeed;
+        }
+        else
+        {
+            rb.linearVelocity = _dash;
+        }
+    }
+    private IEnumerator Dash()
+    {
+        yield return new WaitForSeconds(0.2f);
+        rb.linearVelocity = rb.linearVelocity * 0.1f;
+        _dash = Vector2.zero;
     }
     private IEnumerator FrictionDelay()
     {
