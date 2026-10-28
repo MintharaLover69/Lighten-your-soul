@@ -6,6 +6,7 @@ public class FireWood : MonoBehaviour
 {
     [Header("Game Manager")]
     [SerializeField] private GameManager gameManager;
+    private GameObject gameMangerGetter;
 
     [Header("Moving Up&Down")]
     [SerializeField] private Sprite[] fireSprites;
@@ -23,6 +24,13 @@ public class FireWood : MonoBehaviour
 
         GetComponent<SpriteRenderer>().sprite = fireSprites[randomNum];
         currentPos = transform.position;
+
+        if (gameManager == null)
+        {
+            gameMangerGetter = GameObject.FindGameObjectWithTag("GameManager");
+            gameManager = gameMangerGetter.GetComponent<GameManager>();
+
+        }
 
     }
 
