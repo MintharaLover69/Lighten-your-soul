@@ -11,7 +11,6 @@ GameObject:
   - component: {fileID: 2887564637347823189}
   - component: {fileID: 5599339307951401047}
   - component: {fileID: 2772498664005635156}
-  - component: {fileID: 1394389185523768895}
   - component: {fileID: 8717904529468926749}
   - component: {fileID: 2351252303982601537}
   - component: {fileID: 3867262581212438015}
@@ -91,7 +90,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -713025853
-  m_SortingLayer: 2
+  m_SortingLayer: 8
   m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 3427114271967980436, guid: 1f27d5a2631e6514fa505b170582bec4, type: 3}
@@ -118,7 +117,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MovementScript
   isFacingRight: 0
   normalFriction: 2
-  playerAnimation: {fileID: 1394389185523768895}
+  playerAnimation: {fileID: 0}
   moveSpeed: 6
   jumpPower: 15
   canMoveHorizontally: 0
@@ -133,19 +132,6 @@ MonoBehaviour:
   treeCheck: 0
   _isClimbing: 0
   _climbingSpeed: 8
---- !u!114 &1394389185523768895
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1677632947802038615}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c278e835a627cbd4db750cd5d21482d9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerAnimation
-  IsFloating: 0
 --- !u!114 &8717904529468926749
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -171,10 +157,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7c600f2fb211bf4bb61f514657aaadc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Shield
-  shielded: 0
-  shieldedTime: 3
-  shieldCooldown: 30
-  shield: {fileID: 753832574538202511, guid: a354661148c13dc42966078e95ee437a, type: 3}
+  _shieldAnim: {fileID: 0}
+  _cooldownTime: 0
 --- !u!70 &3867262581212438015
 CapsuleCollider2D:
   m_ObjectHideFlags: 0

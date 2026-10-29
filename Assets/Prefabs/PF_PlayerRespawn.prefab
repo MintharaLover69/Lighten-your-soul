@@ -62,6 +62,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PF_Player
       objectReference: {fileID: 0}
+    - target: {fileID: 2772498664005635156, guid: dea99837eb879924bbb446a077183493, type: 3}
+      propertyPath: _playerAnimation
+      value: 
+      objectReference: {fileID: 6219874677038984792}
     - target: {fileID: 2887564637347823189, guid: dea99837eb879924bbb446a077183493, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.18
@@ -102,6 +106,38 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4204108786095470125, guid: dea99837eb879924bbb446a077183493, type: 3}
+      propertyPath: m_Priority
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4782550301475594989, guid: dea99837eb879924bbb446a077183493, type: 3}
+      propertyPath: m_ApplyToSortingLayers.Array.size
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 4782550301475594989, guid: dea99837eb879924bbb446a077183493, type: 3}
+      propertyPath: 'm_ApplyToSortingLayers.Array.data[5]'
+      value: -1343407687
+      objectReference: {fileID: 0}
+    - target: {fileID: 4782550301475594989, guid: dea99837eb879924bbb446a077183493, type: 3}
+      propertyPath: 'm_ApplyToSortingLayers.Array.data[6]'
+      value: -1646402513
+      objectReference: {fileID: 0}
+    - target: {fileID: 4782550301475594989, guid: dea99837eb879924bbb446a077183493, type: 3}
+      propertyPath: 'm_ApplyToSortingLayers.Array.data[7]'
+      value: -1899351089
+      objectReference: {fileID: 0}
+    - target: {fileID: 4782550301475594989, guid: dea99837eb879924bbb446a077183493, type: 3}
+      propertyPath: 'm_ApplyToSortingLayers.Array.data[8]'
+      value: 1494925327
+      objectReference: {fileID: 0}
+    - target: {fileID: 5599339307951401047, guid: dea99837eb879924bbb446a077183493, type: 3}
+      propertyPath: m_SortingOrder
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8717904529468926749, guid: dea99837eb879924bbb446a077183493, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -117,3 +153,14 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 1677632947802038615, guid: dea99837eb879924bbb446a077183493, type: 3}
   m_PrefabInstance: {fileID: 2529823329694845455}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &6219874677038984792 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8451800724340089943, guid: dea99837eb879924bbb446a077183493, type: 3}
+  m_PrefabInstance: {fileID: 2529823329694845455}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3770527381459987288}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db7802a57d9991346a105c5a3caa1f8b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerAnim
