@@ -13,9 +13,11 @@ public class AnimTrigger : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
+            Debug.Log("Trigger entered by player");
             if (animator != null)
             {
                 animator.SetTrigger("Trigger");
+                Debug.Log("Trigger animation played");
             }
         }
     }

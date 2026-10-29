@@ -8,7 +8,7 @@ public class MovementScript : MonoBehaviour
     private static readonly WaitForSeconds landingDelay = new(0.05f);
     public bool isFacingRight;
     [SerializeField] private float normalFriction;
-    [SerializeField] PlayerAnimation playerAnimation;
+    [SerializeField] private PlayerAnim _playerAnimation;
     //Movement parameters
     [Header("Movement parameters")]
     public float moveSpeed;
@@ -115,8 +115,6 @@ public class MovementScript : MonoBehaviour
 
         groundCheck = probe;
 
-        playerAnimation.IsFloating = groundCheck;
-
         if (groundCheck)
         {
             _timeSinceGroundCheck = 0;
@@ -146,7 +144,7 @@ public class MovementScript : MonoBehaviour
         {
             rb.linearVelocity = new(rb.linearVelocity.x, jumpPower);
 
-            playerAnimation.JumpAnimation();
+            _playerAnimation.JumpAnim();
 
             //Set the timer to not meet the requirements
             _timeSinceGroundCheck = _jumpBufferTime + 1;
