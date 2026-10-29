@@ -8,6 +8,7 @@ public class ThrowingRocks : MonoBehaviour
     [SerializeField] private GameObject projectilePrefab;
     [SerializeField] private Transform[] spawnPoints;
     [SerializeField] private float coolDown;
+    [SerializeField] private float spawnCount = 3f;
 
     [SerializeField] private bool hasThrown;
     private int randomNum;
@@ -56,16 +57,14 @@ public class ThrowingRocks : MonoBehaviour
         hasThrown = true;
 
 
-        for (int j = 0; j < spawnPoints.Length; j++)
+        for (int j = 0; j <= spawnCount; j++)
         {
             randomNum = Random.Range(0, spawnPoints.Length);
             randomCoolDown = Random.Range(1, 5);
             yield return new WaitForSeconds(randomCoolDown);
-            Debug.Log(randomNum);
             Instantiate(projectilePrefab, spawnPoints[randomNum].position, Quaternion.identity);
-
         }
-        coolDown = Random.Range(5, 15);
+        coolDown = Random.Range(10, 15);
         yield return new WaitForSeconds(coolDown);
         hasThrown = false;
     }

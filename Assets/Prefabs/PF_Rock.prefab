@@ -31,7 +31,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.5, y: 0.5, z: 0.5}
+  m_LocalScale: {x: 0.94195, y: 0.94195, z: 0.94195}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -85,15 +85,15 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
+  m_Sprite: {fileID: 0}
   m_Color: {r: 0.5471698, g: 0.48264506, b: 0.48264506, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 1.56, y: 1.54}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
 --- !u!70 &1836506174761397692
 CapsuleCollider2D:
@@ -145,6 +145,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RockThrown
   gameManager: {fileID: 0}
+  projectileSprites:
+  - {fileID: 5179885046832040310, guid: 3d26ec9832e747b42af4929d2890e9b0, type: 3}
+  - {fileID: 1129614388462782353, guid: 3d26ec9832e747b42af4929d2890e9b0, type: 3}
+  - {fileID: 7916860029495179677, guid: 3d26ec9832e747b42af4929d2890e9b0, type: 3}
+  - {fileID: 1096395617322463528, guid: 3d26ec9832e747b42af4929d2890e9b0, type: 3}
+  - {fileID: 8829483736618763254, guid: 3d26ec9832e747b42af4929d2890e9b0, type: 3}
+  - {fileID: 5247723249385127501, guid: 3d26ec9832e747b42af4929d2890e9b0, type: 3}
+  - {fileID: 406913959635896654, guid: 3d26ec9832e747b42af4929d2890e9b0, type: 3}
 --- !u!50 &-5128466290472115885
 Rigidbody2D:
   serializedVersion: 5
