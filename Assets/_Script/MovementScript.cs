@@ -29,7 +29,7 @@ public class MovementScript : MonoBehaviour
     private InputAction dashAction;
 
     public bool canAttack;
-    private bool _jumped;
+    public bool jumped;
     [HideInInspector] public Vector2 lastMovement;
     public bool groundCheck;
     private string[] schemes = { "Scheme 1", "Scheme 2" };
@@ -59,7 +59,7 @@ public class MovementScript : MonoBehaviour
         get {return _isClimbing;}
         set
         {
-            if(value) _jumped = false;
+            if(value) jumped = false;
             canMoveHorizontally = !value;
             rb.gravityScale = value? 0f : defaultGravityScale;
             _isClimbing = value;
@@ -120,7 +120,7 @@ public class MovementScript : MonoBehaviour
         if (groundCheck)
         {
             _timeSinceGroundCheck = 0;
-            _jumped = false;
+            jumped = false;
             _dashed = false;
 
             if (myCollider.sharedMaterial.friction <= 0)
@@ -152,11 +152,11 @@ public class MovementScript : MonoBehaviour
             _timeSinceGroundCheck = _jumpBufferTime + 1;
         }
 
-        if (jumpAction.WasReleasedThisFrame() && !_jumped)
+        if (jumpAction.WasReleasedThisFrame() && !jumped)
         {
             //Subtract reduction force on release
             //rb.AddForce(new(0,-(jumpReductionForce * (jumpPower * 0.33f))), ForceMode2D.Impulse);
-            _jumped = true;
+            jumped = true;
         }
 
         if (dashAction.WasPressedThisFrame() && _dash.sqrMagnitude < 0.1f && !_dashed)
