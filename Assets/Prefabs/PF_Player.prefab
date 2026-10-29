@@ -313,8 +313,8 @@ MonoBehaviour:
   m_ShadowMesh:
     m_Mesh: {fileID: 0}
     m_LocalBounds:
-      m_Center: {x: 0.062461853, y: 0.029685974, z: 0}
-      m_Extent: {x: 0.39754486, y: 1.4753189, z: 0}
+      m_Center: {x: -0.019996643, y: 0.038528442, z: 0}
+      m_Extent: {x: 0.65999603, y: 1.3972778, z: 0}
     m_EdgeProcessing: 1
     m_TrimEdge: 0.43
     m_FlipX: 0
@@ -362,14 +362,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 42793a3112f074d40ba00b4c6c3c388b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WalkingSounds
-  animator: {fileID: 2109772718800095862}
   audioSource: {fileID: 6496585488330010211}
-  footStepsSound:
-  - {fileID: 8300000, guid: b488310ef7a6b68449e34a350db03fc5, type: 3}
-  - {fileID: 8300000, guid: 769edea3b0db0ba40bbf07ba10599844, type: 3}
-  - {fileID: 8300000, guid: 232f62e9ff5b1204eb0145e4c1b08faf, type: 3}
-  isWalking: 0
-  soundSpeed: 0.5
 --- !u!82 &6496585488330010211
 AudioSource:
   m_ObjectHideFlags: 0
