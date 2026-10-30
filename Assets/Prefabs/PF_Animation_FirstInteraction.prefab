@@ -93,8 +93,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Sec1_CutScene1Trigger
   animator: {fileID: 0}
+  endCutSceneTrigger: 0
   ballPrefab: {fileID: 7671934947866400115}
   ballSpawnPoint: {fileID: 0}
+  creature: {fileID: 0}
 --- !u!1 &1240774349447548203
 GameObject:
   m_ObjectHideFlags: 0
