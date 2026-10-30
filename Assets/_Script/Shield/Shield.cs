@@ -4,57 +4,27 @@ using UnityEngine.InputSystem;
 public class Shield : MonoBehaviour
 {
     [Header("Shield Settings")]
-    [SerializeField] private bool shielded;
-    [SerializeField] private float shieldedTime = 3f;
-    [SerializeField] private float shieldCooldown = 30f;
-    private float shieldCounter;
-    [SerializeField] private GameObject shield;
-
-    private void Awake()
-    {
-        shieldCounter = shieldCooldown;
-        shielded = false;
-        shieldCooldown = 0f;
-    }
+    private bool _cooldown = false;
+    [SerializeField] private Animator _shieldAnim;
+    [SerializeField] private float _cooldownTime;
 
     void Update()
     {
-        if (Keyboard.current[Key.Q].wasPressedThisFrame && !shielded && shieldCooldown == 0f)
+        if (Keyboard.current[Key.Q].wasPressedThisFrame && !_cooldown)
         {
-            CheckShield();
+            SpawnShield();
         }
     }
 
-    public void CheckShield()
+    public void SpawnShield()
     {
-        Instantiate(shield, transform.position, Quaternion.identity);
-        Placement(transform.localScale.x > 0);
-
-        shielded = true;
-        shieldCooldown = shieldCounter;
-        Invoke(nameof(DisableShield), shieldedTime);
+        _shieldAnim.SetTrigger("Shield");
+        _cooldown = true; 
+        Invoke(nameof(ResetShieldCooldown), _cooldownTime);
     }
 
-    public void Placement(bool facingRight)
+    private void ResetShieldCooldown()
     {
-        if (facingRight)
-        {
-            shield.transform.localPosition = new Vector3(0.5f, 0f, 0f);
-        }
-        else
-        {
-            shield.transform.localPosition = new Vector3(-0.5f, 0f, 0f);
-        }
-    }
-
-    private void DisableShield()
-    {
-        shielded = false;
-        Invoke(nameof(ResetShieldCooldown), shieldCooldown);
-    }
-
-    void ResetShieldCooldown()
-    {
-        shieldCooldown = 0f;
+        _cooldown = false;
     }
 }
