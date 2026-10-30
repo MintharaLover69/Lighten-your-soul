@@ -1,5 +1,4 @@
 using UnityEngine;
-
 public class Parallax : MonoBehaviour
 {
     Camera mainCamera;
@@ -15,7 +14,7 @@ public class Parallax : MonoBehaviour
         foreach (Transform child in transform)
         {
             int i = child.GetSiblingIndex();
-            child.position = new(camPos.x * (i / count), 0, 0);
+            child.position = new(camPos.x * (i / count), child.position.y, 0);
         }
     }
 }
