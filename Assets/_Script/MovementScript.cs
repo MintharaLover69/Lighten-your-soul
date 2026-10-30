@@ -236,6 +236,7 @@ public class MovementScript : MonoBehaviour
         if (_dash.magnitude < 0.01f)
         {
             rb.linearVelocityX = lastMovement.x * moveSpeed;
+            rb.linearVelocityY = Mathf.Clamp(rb.linearVelocityY, -20, 100);
         }
         else
         {
