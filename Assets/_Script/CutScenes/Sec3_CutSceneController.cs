@@ -3,6 +3,9 @@ using UnityEngine;
 public class Sec3_CutSceneController : MonoBehaviour
 {
     [SerializeField] private Animator animator;
+    [SerializeField] private float delayTime = 8;
+    [SerializeField] private string cutSceneName;
+    [SerializeField] private bool shouldDestroyAfterCutScene = false;
     
     [Header("ball spawn functionality")]
     [SerializeField] private Rigidbody2D rbBall;
@@ -18,24 +21,37 @@ public class Sec3_CutSceneController : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.CompareTag("Ball"))
+        if (collision.CompareTag("Ball") && cutSceneName == "Sec3_CutScene")
         {
-            
             rbBall = collision.GetComponent<Rigidbody2D>();
             ball = collision.gameObject;
             ball.SetActive(false);
             animator.SetTrigger("Trigger");
-            Invoke("EndCutScene", 8f);
-            playerREF.GetComponent<MovementScript>().Frozen = true; 
+            Invoke("EndCutScene", delayTime);
+            Invoke("playerDelay", 0.5f);
             if (rbBall != null )
             {
                 rbBall.bodyType = RigidbodyType2D.Static;
             }     
         }
-    }
 
+        if (collision.CompareTag("Player") && cutSceneName == "Sec17_CutScene")
+        {
+            Invoke("playerDelay", 0.5f);
+            animator.SetTrigger("Trigger");
+            Invoke("EndCutScene", delayTime);
+        }
+    }
+    private void playerDelay()
+    {
+        playerREF.GetComponent<MovementScript>().Frozen = true;
+    }
     private void EndCutScene()
     {
         playerREF.GetComponent<MovementScript>().Frozen = false;
+        if (shouldDestroyAfterCutScene)
+        {
+            Destroy(gameObject);
+        }
     }
 }
