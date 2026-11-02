@@ -14,7 +14,6 @@ public class PlayerAnim : MonoBehaviour
 
     [SerializeField] Animator anim;
     [SerializeField] MovementScript movementScript;
-    [SerializeField] Climbing climbingScript;
     [SerializeField] SpriteRenderer sprite;
 
     InputAction move;

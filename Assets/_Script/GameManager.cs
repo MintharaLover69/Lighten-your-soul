@@ -15,6 +15,11 @@ public class GameManager : MonoBehaviour
     [SerializeField] TMP_Text healthText;
     [SerializeField] private int playerHealth = 3;
 
+    [Header("Abilities")]
+    public bool unlockedClimbing = false;
+    public bool unlockedDashing = false;
+    public bool unlockedShield = false;
+
     private void Awake()
     {
         fireWoodText.text = null;

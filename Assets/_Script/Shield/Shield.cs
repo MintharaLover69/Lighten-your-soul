@@ -3,6 +3,8 @@ using UnityEngine.InputSystem;
 
 public class Shield : MonoBehaviour
 {
+    [SerializeField] private GameManager gameManager;
+
     [Header("Shield Settings")]
     private bool _cooldown = false;
     [SerializeField] private Animator _shieldAnim;
@@ -10,7 +12,7 @@ public class Shield : MonoBehaviour
 
     void Update()
     {
-        if (Keyboard.current[Key.Q].wasPressedThisFrame && !_cooldown)
+        if (Keyboard.current[Key.Q].wasPressedThisFrame && !_cooldown && gameManager.unlockedShield)
         {
             SpawnShield();
         }

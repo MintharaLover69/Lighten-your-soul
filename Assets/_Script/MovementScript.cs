@@ -5,6 +5,8 @@ using UnityEngine.InputSystem;
 
 public class MovementScript : MonoBehaviour
 {
+    [SerializeField] private GameManager gameManager;
+
     private static readonly WaitForSeconds landingDelay = new(0.05f);
     public bool isFacingRight;
     [SerializeField] private float normalFriction;
@@ -157,7 +159,7 @@ public class MovementScript : MonoBehaviour
             jumped = true;
         }
 
-        if (dashAction.WasPressedThisFrame() && _dash.sqrMagnitude < 0.1f && !_dashed)
+        if (dashAction.WasPressedThisFrame() && _dash.sqrMagnitude < 0.1f && !_dashed && gameManager.unlockedDashing)
         {
             _dashed = true;
             _dash = moveAction.ReadValue<Vector2>() * 25;
@@ -179,7 +181,7 @@ public class MovementScript : MonoBehaviour
         */
 
         //If next to a tree and pressing input
-        if (!IsClimbing && treeCheck && Keyboard.current[Key.E].wasPressedThisFrame)
+        if (!IsClimbing && treeCheck && Keyboard.current[Key.E].wasPressedThisFrame && gameManager.unlockedClimbing)
         {
             IsClimbing = true;
         }

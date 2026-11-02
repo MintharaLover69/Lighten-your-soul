@@ -31,7 +31,7 @@ public class BallKick : MonoBehaviour
     private void Update()
     {
 
-        if (playerInRaduis && Keyboard.current[Key.F].wasPressedThisFrame && coolDownComplete)
+        if (playerInRaduis && Keyboard.current[Key.E].wasPressedThisFrame && coolDownComplete)
         {
             LeftOrRight();
 
