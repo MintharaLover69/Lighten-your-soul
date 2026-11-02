@@ -6,6 +6,7 @@ using UnityEngine.InputSystem;
 public class MovementScript : MonoBehaviour
 {
     [SerializeField] private GameManager gameManager;
+    [SerializeField] private HideNSeek hideNSeek;
 
     private static readonly WaitForSeconds landingDelay = new(0.05f);
     public bool isFacingRight;
@@ -269,6 +270,11 @@ public class MovementScript : MonoBehaviour
         {
             treeCheck = true;
             treeBoxCollider = collision.GetComponent<BoxCollider2D>();
+        }
+
+        if (collision.CompareTag("Child"))
+        {
+            hideNSeek.playAgain = true;
         }
     }
     private void OnTriggerExit2D(Collider2D collision)

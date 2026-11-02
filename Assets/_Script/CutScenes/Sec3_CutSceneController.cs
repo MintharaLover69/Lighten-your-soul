@@ -2,6 +2,8 @@ using UnityEngine;
 
 public class Sec3_CutSceneController : MonoBehaviour
 {
+    public bool isOver = false;
+
     [SerializeField] private Animator animator;
     [SerializeField] private float delayTime = 8;
     [SerializeField] private string cutSceneName;
@@ -37,6 +39,7 @@ public class Sec3_CutSceneController : MonoBehaviour
 
         if (collision.CompareTag("Player") && cutSceneName == "Sec17_CutScene")
         {
+            isOver = false;
             Invoke("playerDelay", 0.5f);
             animator.SetTrigger("Trigger");
             Invoke("EndCutScene", delayTime);
@@ -48,6 +51,7 @@ public class Sec3_CutSceneController : MonoBehaviour
     }
     private void EndCutScene()
     {
+        isOver = true;
         playerREF.GetComponent<MovementScript>().Frozen = false;
         if (shouldDestroyAfterCutScene)
         {
