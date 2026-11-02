@@ -32965,6 +32965,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Sec3_CutSceneController
   animator: {fileID: 564090326971322708}
+  delayTime: 8
+  cutSceneName: Sec3_CutScene
+  shouldDestroyAfterCutScene: 0
   rbBall: {fileID: 0}
   ball: {fileID: 0}
 --- !u!95 &564090326971322708
