@@ -121,15 +121,119 @@ TextureImporter:
         width: 2000
         height: 2000
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
-      physicsShape: []
-      tessellationDetail: -1
+      physicsShape:
+      - - {x: 1000, y: 999.99994}
+        - {x: 4.3945312, y: 999.99994}
+        - {x: 7.3242188, y: 976.5739}
+        - {x: 27.832031, y: 868.2284}
+        - {x: 24.902344, y: 721.8155}
+        - {x: 33.691406, y: 651.5373}
+        - {x: 65.91797, y: 625.183}
+        - {x: 145.01953, y: 616.3982}
+        - {x: 300.29297, y: 528.5505}
+        - {x: 432.1289, y: 349.9268}
+        - {x: 464.35547, y: 191.80087}
+        - {x: 455.5664, y: 103.95314}
+        - {x: 458.4961, y: -370.4246}
+        - {x: 458.4961, y: -724.7438}
+        - {x: 461.42578, y: -999.99994}
+        - {x: 1000, y: -999.99994}
+      tessellationDetail: 0.081
       bones: []
       spriteID: 814d48406fa55d460800000000000000
       internalID: 7265813586516431896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bridge_1
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 0
+        width: 2000
+        height: 2000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -475.58588, y: -985.35864}
+        - {x: -472.6562, y: -783.3089}
+        - {x: -472.6562, y: -660.3221}
+        - {x: -475.58588, y: -259.1508}
+        - {x: -478.51556, y: -115.666176}
+        - {x: -478.51556, y: 142.0205}
+        - {x: -466.7968, y: 224.0117}
+        - {x: -443.3593, y: 341.142}
+        - {x: -414.06244, y: 402.6354}
+        - {x: -358.39838, y: 481.69836}
+        - {x: -255.85931, y: 572.47437}
+        - {x: -100.58588, y: 631.0395}
+        - {x: 25.390684, y: 642.75256}
+        - {x: 136.71881, y: 622.25476}
+        - {x: 253.90631, y: 563.6896}
+        - {x: 350.586, y: 478.7701}
+        - {x: 417.9688, y: 382.1376}
+        - {x: 464.8438, y: 224.0117}
+        - {x: 461.91412, y: -183.0161}
+        - {x: 458.98444, y: -250.36603}
+        - {x: 458.98444, y: -551.97656}
+        - {x: 461.91412, y: -724.7438}
+        - {x: 464.8438, y: -999.99994}
+        - {x: 1000, y: -999.99994}
+        - {x: 1000, y: 999.99994}
+        - {x: -999.99994, y: 999.99994}
+        - {x: -999.99994, y: -999.99994}
+        - {x: -484.37494, y: -999.99994}
+      tessellationDetail: 0.081
+      bones: []
+      spriteID: 9403346fc6d099e439a87b9e2c081f0a
+      internalID: -669973412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bridge_2
+      rect:
+        serializedVersion: 2
+        x: 4000
+        y: 0
+        width: 2000
+        height: 2000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape:
+      - - {x: -475.09753, y: -865.3001}
+        - {x: -469.23816, y: -622.25476}
+        - {x: -475.09753, y: -499.2679}
+        - {x: -472.16785, y: -235.72473}
+        - {x: -478.02722, y: -112.737915}
+        - {x: -472.16785, y: 177.15958}
+        - {x: -410.6444, y: 408.49194}
+        - {x: -255.37097, y: 569.5461}
+        - {x: -138.18347, y: 622.25476}
+        - {x: -120.605354, y: 771.5959}
+        - {x: -120.605354, y: 809.6632}
+        - {x: -173.33972, y: 879.9414}
+        - {x: -278.80847, y: 999.99994}
+        - {x: -999.5116, y: 999.99994}
+        - {x: -999.5116, y: -999.99994}
+        - {x: -480.9569, y: -999.99994}
+      tessellationDetail: 0.081
+      bones: []
+      spriteID: b1f79c65dfa95e34ca3b93bf14ba0b93
+      internalID: 437531743
       vertices: []
       indices: 
       edges: []
@@ -138,7 +242,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 2477aa9eab9ce2c40a0f49727079fa57
     internalID: 0
     vertices: []
     indices: 
@@ -146,9 +250,13 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":2000.0,"y":2000.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Bridge_0: 7265813586516431896
+      Bridge_1: -669973412
+      Bridge_2: 437531743
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
