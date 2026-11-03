@@ -5,10 +5,10 @@ public class HideNSeek : MonoBehaviour
 {
     public bool playAgain = false;
 
-    [Header("CutScene")]
+    [Header("Scripts")]
     [SerializeField] private Sec3_CutSceneController cutSceneController;
 
-    //[SerializeField] private Animator animator;
+    [SerializeField] private ChildHidingPose poseScript;
 
     [Header("Hiding Spot")]
     [SerializeField] private Transform[] hidingSpot;
@@ -22,8 +22,10 @@ public class HideNSeek : MonoBehaviour
 
     void Start()
     {
+        childCreature.SetActive(false);
         counter = 4;
         hidingSpot = new Transform[transform.childCount];
+
 
         for (int i = 0; i < transform.childCount; i++)
         {
@@ -37,6 +39,7 @@ public class HideNSeek : MonoBehaviour
     {
         if (cutSceneController.isOver && !isHiding)
         {
+            childCreature.SetActive(true);
             spriteRenderer.sprite = child;
             StartHideNSeek();
         }
@@ -49,10 +52,16 @@ public class HideNSeek : MonoBehaviour
 
         if (playAgain && Keyboard.current[Key.E].wasPressedThisFrame && isHiding)
         {
-            spriteRenderer.sprite = child;
-            StartHideNSeek();
-            playAgain = false;
+            Invoke("PlayAgain", 0.5f);
         }
+    }
+
+    private void PlayAgain()
+    {
+        spriteRenderer.sprite = child;
+        poseScript.ResetPose();
+        StartHideNSeek();
+        playAgain = false;
     }
 
     private void StartHideNSeek()
@@ -60,6 +69,7 @@ public class HideNSeek : MonoBehaviour
         isHiding = true;
         if (counter > 0)
         {
+            poseScript.RandomPose();
             int randomIndex = Random.Range(0, hidingSpot.Length);
             Transform randomHidingSpot = hidingSpot[randomIndex];
             childCreature.transform.position = randomHidingSpot.position;
@@ -69,6 +79,8 @@ public class HideNSeek : MonoBehaviour
 
     private void HideNSeekOver()
     {
+        spriteRenderer.sprite = null;
+        poseScript.ResetPose();
         wall.SetActive(false);
     }
 }
