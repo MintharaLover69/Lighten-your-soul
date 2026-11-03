@@ -54,7 +54,10 @@ public class Sec3_CutSceneController : MonoBehaviour
     {
         isOver = true;
         playerREF.GetComponent<MovementScript>().Frozen = false;
-        wall.SetActive(false);
+        if(wall != null)
+        {
+            wall.SetActive(false);
+        }
         if (fireFlies != null)
         {
             fireFlies.SetActive(true);
