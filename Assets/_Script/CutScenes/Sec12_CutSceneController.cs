@@ -60,4 +60,10 @@ public class Sec12_CutSceneController : MonoBehaviour
 
         }
     }
+
+    void OnDisable()
+    {
+        // Destroy all Playables and Outputs created by the graph.
+        graph.Destroy();
+    }
 }
