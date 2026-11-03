@@ -4,6 +4,7 @@ using UnityEngine.InputSystem;
 public class HideNSeek : MonoBehaviour
 {
     public bool playAgain = false;
+    public bool isOver = false;
 
     [Header("Scripts")]
     [SerializeField] private Sec3_CutSceneController cutSceneController;
@@ -22,6 +23,7 @@ public class HideNSeek : MonoBehaviour
 
     void Start()
     {
+        isOver = false;
         childCreature.SetActive(false);
         counter = 4;
         hidingSpot = new Transform[transform.childCount];
@@ -82,5 +84,6 @@ public class HideNSeek : MonoBehaviour
         spriteRenderer.sprite = null;
         poseScript.ResetPose();
         wall.SetActive(false);
+        isOver = true;
     }
 }

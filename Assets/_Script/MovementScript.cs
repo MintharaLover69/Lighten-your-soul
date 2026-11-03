@@ -286,6 +286,11 @@ public class MovementScript : MonoBehaviour
             treeCheck = false;
             treeBoxCollider = null;
         }
+
+        if (collision.CompareTag("Child"))
+        {
+            hideNSeek.playAgain = false;
+        }
     }
     float MaxMagnitude(float a, float b)
     {
