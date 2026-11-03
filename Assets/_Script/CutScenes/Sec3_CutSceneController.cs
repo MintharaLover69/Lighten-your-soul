@@ -8,6 +8,7 @@ public class Sec3_CutSceneController : MonoBehaviour
     [SerializeField] private float delayTime = 8;
     [SerializeField] private string cutSceneName;
     [SerializeField] private bool shouldDestroyAfterCutScene = false;
+    [SerializeField] private GameObject wall, fireFlies;
     
     [Header("ball spawn functionality")]
     [SerializeField] private Rigidbody2D rbBall;
@@ -53,6 +54,11 @@ public class Sec3_CutSceneController : MonoBehaviour
     {
         isOver = true;
         playerREF.GetComponent<MovementScript>().Frozen = false;
+        wall.SetActive(false);
+        if (fireFlies != null)
+        {
+            fireFlies.SetActive(true);
+        }
         if (shouldDestroyAfterCutScene)
         {
             Destroy(gameObject);
