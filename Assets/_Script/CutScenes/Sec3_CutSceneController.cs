@@ -15,6 +15,9 @@ public class Sec3_CutSceneController : MonoBehaviour
     [SerializeField] private GameObject ball;
     
     private GameObject playerREF;
+    private Collider2D cutSceneCollider;
+    private bool canPlayCutScene3 = false;
+    private bool playerInRange = false;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -26,16 +29,8 @@ public class Sec3_CutSceneController : MonoBehaviour
     {
         if (collision.CompareTag("Ball") && cutSceneName == "Sec3_CutScene")
         {
-            rbBall = collision.GetComponent<Rigidbody2D>();
-            ball = collision.gameObject;
-            ball.SetActive(false);
-            animator.SetTrigger("Trigger");
-            Invoke("EndCutScene", delayTime);
-            Invoke("playerDelay", 0.5f);
-            if (rbBall != null )
-            {
-                rbBall.bodyType = RigidbodyType2D.Static;
-            }     
+              cutSceneCollider = collision;
+              canPlayCutScene3 = true;
         }
 
         if (collision.CompareTag("Player") && cutSceneName == "Sec17_CutScene")
@@ -45,11 +40,50 @@ public class Sec3_CutSceneController : MonoBehaviour
             animator.SetTrigger("Trigger");
             Invoke("EndCutScene", delayTime);
         }
+
+        if (collision.CompareTag("Player") && cutSceneName == "Sec3_CutScene")
+        {
+            playerInRange = true;
+        }
     }
+
+    private void OnTriggerExit2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Player") && cutSceneName == "Sec3_CutScene")
+        {
+            playerInRange = false;
+        }
+    }
+
+    private void Update()
+    {
+        if (canPlayCutScene3 && playerInRange)
+        {
+            PlayCutScene3(cutSceneCollider);
+            canPlayCutScene3 = false;
+        }
+    }
+
     private void playerDelay()
     {
         playerREF.GetComponent<MovementScript>().Frozen = true;
     }
+
+    private void PlayCutScene3(Collider2D collision)
+    {
+        rbBall = collision.GetComponent<Rigidbody2D>();
+            ball = collision.gameObject;
+            ball.SetActive(false);
+            animator.SetTrigger("Trigger");
+            Invoke("EndCutScene", delayTime);
+            Invoke("playerDelay", 0.5f);
+            if (rbBall != null )
+            {
+                rbBall.bodyType = RigidbodyType2D.Static;
+            }   
+    }
+
+
     private void EndCutScene()
     {
         isOver = true;
