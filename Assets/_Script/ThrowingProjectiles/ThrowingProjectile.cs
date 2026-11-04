@@ -64,7 +64,7 @@ public class ThrowingRocks : MonoBehaviour
             yield return new WaitForSeconds(randomCoolDown);
             Instantiate(projectilePrefab, spawnPoints[randomNum].position, Quaternion.identity);
         }
-        coolDown = Random.Range(10, 15);
+        coolDown = Random.Range(5, 10);
         yield return new WaitForSeconds(coolDown);
         hasThrown = false;
     }

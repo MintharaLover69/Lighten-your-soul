@@ -59,7 +59,7 @@ public class projectileThrown : MonoBehaviour
         targetPos = playerTransform.position;
         reachedPos = false;
 
-        speed = Random.Range(15f, 30f);
+        speed = Random.Range(10f, 20f);
     }
 
     private void Update()

@@ -9,12 +9,24 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: -2143394287479998649, guid: 0c12b4c51e0e43644b569cfe1e2d9e2f, type: 3}
+      propertyPath: m_Color.b
+      value: 0.14901961
+      objectReference: {fileID: 0}
+    - target: {fileID: -2143394287479998649, guid: 0c12b4c51e0e43644b569cfe1e2d9e2f, type: 3}
+      propertyPath: m_Color.g
+      value: 0.14901961
+      objectReference: {fileID: 0}
+    - target: {fileID: -2143394287479998649, guid: 0c12b4c51e0e43644b569cfe1e2d9e2f, type: 3}
+      propertyPath: m_Color.r
+      value: 0.5882353
+      objectReference: {fileID: 0}
+    - target: {fileID: -2143394287479998649, guid: 0c12b4c51e0e43644b569cfe1e2d9e2f, type: 3}
       propertyPath: m_Intensity
       value: 1.04
       objectReference: {fileID: 0}
     - target: {fileID: -2143394287479998649, guid: 0c12b4c51e0e43644b569cfe1e2d9e2f, type: 3}
       propertyPath: m_FalloffIntensity
-      value: 0.175
+      value: 0.64
       objectReference: {fileID: 0}
     - target: {fileID: -2143394287479998649, guid: 0c12b4c51e0e43644b569cfe1e2d9e2f, type: 3}
       propertyPath: m_ApplyToSortingLayers.Array.size
@@ -91,23 +103,23 @@ PrefabInstance:
     - target: {fileID: 4742204951430598258, guid: 0c12b4c51e0e43644b569cfe1e2d9e2f, type: 3}
       propertyPath: 'projectileSprites.Array.data[0]'
       value: 
-      objectReference: {fileID: 8384142458865905078, guid: 5f617eb7666ff154fa7d64d27e1f8a04, type: 3}
+      objectReference: {fileID: -5044057953102470059, guid: c2989260096010d4ba1145bd91858986, type: 3}
     - target: {fileID: 4742204951430598258, guid: 0c12b4c51e0e43644b569cfe1e2d9e2f, type: 3}
       propertyPath: 'projectileSprites.Array.data[1]'
       value: 
-      objectReference: {fileID: 3200544478294826283, guid: 5f617eb7666ff154fa7d64d27e1f8a04, type: 3}
+      objectReference: {fileID: 5883948456353735254, guid: c2989260096010d4ba1145bd91858986, type: 3}
     - target: {fileID: 4742204951430598258, guid: 0c12b4c51e0e43644b569cfe1e2d9e2f, type: 3}
       propertyPath: 'projectileSprites.Array.data[2]'
       value: 
-      objectReference: {fileID: -7937189192288886263, guid: 5f617eb7666ff154fa7d64d27e1f8a04, type: 3}
+      objectReference: {fileID: -5645759727009564504, guid: c2989260096010d4ba1145bd91858986, type: 3}
     - target: {fileID: 4742204951430598258, guid: 0c12b4c51e0e43644b569cfe1e2d9e2f, type: 3}
       propertyPath: 'projectileSprites.Array.data[3]'
       value: 
-      objectReference: {fileID: 4226653415695091856, guid: 5f617eb7666ff154fa7d64d27e1f8a04, type: 3}
+      objectReference: {fileID: 6614103004856462336, guid: c2989260096010d4ba1145bd91858986, type: 3}
     - target: {fileID: 4742204951430598258, guid: 0c12b4c51e0e43644b569cfe1e2d9e2f, type: 3}
       propertyPath: 'projectileSprites.Array.data[4]'
       value: 
-      objectReference: {fileID: -7848229624307281504, guid: 5f617eb7666ff154fa7d64d27e1f8a04, type: 3}
+      objectReference: {fileID: -4917912059731438402, guid: c2989260096010d4ba1145bd91858986, type: 3}
     - target: {fileID: 6717812898868160486, guid: 0c12b4c51e0e43644b569cfe1e2d9e2f, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.0224597
