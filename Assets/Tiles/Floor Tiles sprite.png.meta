@@ -113,15 +113,15 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Floor Tiles sprite_0
+      name: TL_GrassDirt
       rect:
         serializedVersion: 2
         x: 0
-        y: 1280
-        width: 128
-        height: 128
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        y: 1152
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.75, y: 0.25}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -135,15 +135,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Floor Tiles sprite_1
+      name: TRI_GrassDirt
       rect:
         serializedVersion: 2
-        x: 128
-        y: 1280
+        x: 768
+        y: 1024
         width: 128
-        height: 128
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -157,11 +157,11 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Floor Tiles sprite_2
+      name: BLI_Dirt
       rect:
         serializedVersion: 2
-        x: 256
-        y: 1280
+        x: 640
+        y: 896
         width: 128
         height: 128
       alignment: 0
@@ -179,15 +179,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Floor Tiles sprite_3
+      name: TR_Grass
       rect:
         serializedVersion: 2
         x: 384
-        y: 1280
-        width: 128
-        height: 128
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        y: 1152
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.25, y: 0.25}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -201,11 +201,11 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Floor Tiles sprite_4
+      name: BRI_Dirt
       rect:
         serializedVersion: 2
-        x: 512
-        y: 1280
+        x: 768
+        y: 896
         width: 128
         height: 128
       alignment: 0
@@ -223,59 +223,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Floor Tiles sprite_5
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 1152
-        width: 128
-        height: 128
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: fdf80aeea1a14ce4fb5b79972690a90c
-      internalID: 1749710560
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Floor Tiles sprite_6
-      rect:
-        serializedVersion: 2
-        x: 128
-        y: 1152
-        width: 128
-        height: 128
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: aedc2f44fd8cb5e40af812e8e326c0dd
-      internalID: 88113243
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Floor Tiles sprite_7
+      name: T_GrassDirt
       rect:
         serializedVersion: 2
         x: 256
         y: 1152
         width: 128
-        height: 128
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -289,73 +245,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Floor Tiles sprite_8
-      rect:
-        serializedVersion: 2
-        x: 384
-        y: 1152
-        width: 128
-        height: 128
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 5a1198df91d38a040a29153fd9582f17
-      internalID: 639224901
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Floor Tiles sprite_9
-      rect:
-        serializedVersion: 2
-        x: 512
-        y: 1152
-        width: 128
-        height: 128
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: a9f1ac1d1065eeb4bb1fc473d34fa54d
-      internalID: 1589818401
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Floor Tiles sprite_10
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 1024
-        width: 128
-        height: 128
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 8aa19699391318343bf85eb77e344e40
-      internalID: -1210722917
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Floor Tiles sprite_11
+      name: L_Dirt
       rect:
         serializedVersion: 2
         x: 128
@@ -377,7 +267,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Floor Tiles sprite_12
+      name: C_Dirt
       rect:
         serializedVersion: 2
         x: 256
@@ -399,29 +289,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Floor Tiles sprite_17
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 896
-        width: 128
-        height: 128
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 18db2f9f6d8b8a146a871131128414e3
-      internalID: 557690948
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Floor Tiles sprite_18
+      name: BL_Dirt
       rect:
         serializedVersion: 2
         x: 128
@@ -443,7 +311,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Floor Tiles sprite_19
+      name: B_Dirt
       rect:
         serializedVersion: 2
         x: 256
@@ -465,11 +333,11 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Floor Tiles sprite_21
+      name: R_Dirt
       rect:
         serializedVersion: 2
-        x: 512
-        y: 896
+        x: 384
+        y: 1024
         width: 128
         height: 128
       alignment: 0
@@ -487,15 +355,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Floor Tiles sprite_22
+      name: TLI_GrassDirt
       rect:
         serializedVersion: 2
         x: 640
-        y: 896
+        y: 1024
         width: 128
-        height: 128
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -882,6 +750,28 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: BR_Dirt
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 896
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d83d7c928de92734e924f0a48f0a2b65
+      internalID: -706884545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -898,22 +788,19 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":128.0,"y":128.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Floor Tiles sprite_0: -496781756
-      Floor Tiles sprite_1: -1055143638
+      BLI_Dirt: 1217783270
+      BL_Dirt: -2145173521
+      BRI_Dirt: -1551556952
+      BR_Dirt: -706884545
+      B_Dirt: 839427041
+      C_Dirt: 63959657
       Floor Tiles sprite_10: -1210722917
-      Floor Tiles sprite_11: 24886343
-      Floor Tiles sprite_12: 63959657
       Floor Tiles sprite_13: 2083235656
       Floor Tiles sprite_14: -466676485
       Floor Tiles sprite_15: -251028791
       Floor Tiles sprite_16: -439434237
       Floor Tiles sprite_17: 557690948
-      Floor Tiles sprite_18: -2145173521
-      Floor Tiles sprite_19: 839427041
-      Floor Tiles sprite_2: 1217783270
       Floor Tiles sprite_20: -259596076
-      Floor Tiles sprite_21: 650559756
-      Floor Tiles sprite_22: -794610903
       Floor Tiles sprite_23: 240050705
       Floor Tiles sprite_24: 1440098577
       Floor Tiles sprite_25: 262676002
@@ -921,7 +808,6 @@ TextureImporter:
       Floor Tiles sprite_27: 1847879988
       Floor Tiles sprite_28: 526861508
       Floor Tiles sprite_29: -2028605897
-      Floor Tiles sprite_3: 1389942347
       Floor Tiles sprite_30: -157716796
       Floor Tiles sprite_31: -1295937162
       Floor Tiles sprite_32: 889213087
@@ -932,7 +818,6 @@ TextureImporter:
       Floor Tiles sprite_37: 597307108
       Floor Tiles sprite_38: 794811110
       Floor Tiles sprite_39: 1583837065
-      Floor Tiles sprite_4: -1551556952
       Floor Tiles sprite_40: 875427007
       Floor Tiles sprite_41: 1387974641
       Floor Tiles sprite_42: -1285918530
@@ -946,9 +831,16 @@ TextureImporter:
       Floor Tiles sprite_5: 1749710560
       Floor Tiles sprite_50: -809654798
       Floor Tiles sprite_6: 88113243
-      Floor Tiles sprite_7: -2113585784
       Floor Tiles sprite_8: 639224901
       Floor Tiles sprite_9: 1589818401
+      L_Dirt: 24886343
+      R_Dirt: 650559756
+      TLI_GrassDirt: -794610903
+      TL_GrassDirt: -496781756
+      TRI_GrassDirt: -1055143638
+      TR_Grass: 1389942347
+      TR_GrassDirt: 2074359018
+      T_GrassDirt: -2113585784
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
