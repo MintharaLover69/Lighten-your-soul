@@ -72,6 +72,11 @@ public class GameManager : MonoBehaviour
 
     }
 
+    public void PlayerHit()
+    {
+        Debug.Log("Player Hit By PineCone!");
+    }
+
     public void TakeDamage()
     {
         playerHealth--;
