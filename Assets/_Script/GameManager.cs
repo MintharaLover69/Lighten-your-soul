@@ -5,6 +5,7 @@ using UnityEngine.InputSystem;
 public class GameManager : MonoBehaviour
 {
     [SerializeField] RealUIManager Uimanager;
+    [SerializeField] MovementScript movementScript;
 
     [Header("Collectiong Fire Wood")]
     [SerializeField] private int maxFireWood = 6;
@@ -74,7 +75,8 @@ public class GameManager : MonoBehaviour
 
     public void PlayerHit()
     {
-        Debug.Log("Player Hit By PineCone!");
+        movementScript.StunnedPlayer();
+        TakeDamage();
     }
 
     public void TakeDamage()

@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class BirdFlying : MonoBehaviour
 {
+    [SerializeField] private GameManager gameManager;
 
     [Header("Flying")]
     [SerializeField] private float speed = 5f;
@@ -52,6 +53,8 @@ public class BirdFlying : MonoBehaviour
     {
         if (collision.CompareTag("Player"))
         {
+            crashed = true;
+            gameManager.PlayerHit();
             // Handle collision with the player
             Debug.Log("Bird collided with the player!");
 

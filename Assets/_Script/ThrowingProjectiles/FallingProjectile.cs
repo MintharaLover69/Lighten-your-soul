@@ -43,7 +43,7 @@ public class FallingProjectile : MonoBehaviour
     {
         if (collision.CompareTag("Player"))
         {
-            gameManager.PlayerHit();
+            gameManager.TakeDamage();
             Destroy(gameObject);
         }
         else if (!collision.CompareTag("Bird"))

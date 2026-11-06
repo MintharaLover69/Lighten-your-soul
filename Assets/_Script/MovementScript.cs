@@ -2,6 +2,7 @@ using System.Collections;
 using Unity.Mathematics;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.Utilities;
 
 public class MovementScript : MonoBehaviour
 {
@@ -47,6 +48,8 @@ public class MovementScript : MonoBehaviour
     private Vector2 _dash = Vector2.zero;
     private bool _dashed;
 
+    private bool _isLeft;
+    private bool stunnedPlayer;
     public bool Frozen
     {
         get { return frozen; }
@@ -245,7 +248,35 @@ public class MovementScript : MonoBehaviour
         {
             rb.linearVelocity = _dash;
         }
+
+        if (stunnedPlayer)
+        {
+            if (_isLeft)
+            {
+                rb.linearVelocity = new Vector3(-4f, rb.linearVelocity.y);
+            }
+            else
+            {
+                rb.linearVelocity = new Vector3(4f, rb.linearVelocity.y);
+            }
+        }
     }
+
+    public void StunnedPlayer()
+    {
+
+        Transform playerCurrentPOS = transform;
+
+        stunnedPlayer = true;
+
+        Invoke("UnstunnedPlayer", 1f);
+    }
+
+    public void UnstunnedPlayer()
+    {
+        stunnedPlayer = false;
+    }
+
     private IEnumerator Dash()
     {
         yield return new WaitForSeconds(0.2f);
@@ -275,6 +306,20 @@ public class MovementScript : MonoBehaviour
         if (collision.CompareTag("Child"))
         {
             hideNSeek.playAgain = true;
+        }
+
+        if (collision.CompareTag("Bird"))
+        {
+           Transform birdTransform = collision.transform;
+
+            if (birdTransform.position.x < transform.position.x)
+            {
+                _isLeft = false;
+            }
+            else
+            {
+                _isLeft = true;
+            }
         }
     }
     private void OnTriggerExit2D(Collider2D collision)
