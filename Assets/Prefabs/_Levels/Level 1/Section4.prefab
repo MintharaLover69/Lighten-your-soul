@@ -40441,6 +40441,37 @@ TilemapCollider2D:
   m_MaximumTileChangeCount: 1000
   m_ExtrusionFactor: 0
   m_UseDelaunayMesh: 0
+--- !u!1 &6616748270191721392
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3756763809409870609}
+  m_Layer: 0
+  m_Name: SpawnPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 7174288486110832750, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3756763809409870609
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6616748270191721392}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 194.38, y: -46, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 816181918191016500}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &6713457597941294110
 GameObject:
   m_ObjectHideFlags: 0
@@ -40599,11 +40630,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2204473926746488322, guid: 16ccb851858a9aa44b1f65ec8f7aaf8c, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 278.6
+      value: -105.4
       objectReference: {fileID: 0}
     - target: {fileID: 2204473926746488322, guid: 16ccb851858a9aa44b1f65ec8f7aaf8c, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -90
+      value: 8.4
       objectReference: {fileID: 0}
     - target: {fileID: 2204473926746488322, guid: 16ccb851858a9aa44b1f65ec8f7aaf8c, type: 3}
       propertyPath: m_LocalPosition.z
@@ -40642,6 +40673,10 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4796432926197550801, guid: 16ccb851858a9aa44b1f65ec8f7aaf8c, type: 3}
+      propertyPath: spawnPoint
+      value: 
+      objectReference: {fileID: 3756763809409870609}
+    - target: {fileID: 4796432926197550801, guid: 16ccb851858a9aa44b1f65ec8f7aaf8c, type: 3}
       propertyPath: spawnedObject
       value: 
       objectReference: {fileID: 3069182695448578915}
@@ -40651,7 +40686,7 @@ PrefabInstance:
       objectReference: {fileID: 3934485302880012099}
     - target: {fileID: 5231031022032564804, guid: 16ccb851858a9aa44b1f65ec8f7aaf8c, type: 3}
       propertyPath: m_Name
-      value: PF_BallSpawnPoint
+      value: PF_BallSpawner
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -40659,6 +40694,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2204473926746488322, guid: 16ccb851858a9aa44b1f65ec8f7aaf8c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3934485302880012099}
+    - targetCorrespondingSourceObject: {fileID: 2204473926746488322, guid: 16ccb851858a9aa44b1f65ec8f7aaf8c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3756763809409870609}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 16ccb851858a9aa44b1f65ec8f7aaf8c, type: 3}
 --- !u!4 &816181918191016500 stripped
@@ -40886,11 +40924,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 729030183066066559, guid: dafc4da5b3958e94f81382bc4a33fbba, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -382.71
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 729030183066066559, guid: dafc4da5b3958e94f81382bc4a33fbba, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 95.49
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 729030183066066559, guid: dafc4da5b3958e94f81382bc4a33fbba, type: 3}
       propertyPath: m_LocalPosition.z
