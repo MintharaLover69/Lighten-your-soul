@@ -99,11 +99,11 @@ public class HideNSeek : MonoBehaviour
     public void HideNSeekOver()
     {
         _isOver = true;
-        Debug.Log("Start CutScene");
+        wall.SetActive(false);
     }
 
     void FinalHidingSpot()
-    { 
+    {
         poseScript.FinalPose();
         childCreature.transform.position = finalHidingSpot.position;
     }
