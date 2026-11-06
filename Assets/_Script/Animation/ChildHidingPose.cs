@@ -4,7 +4,6 @@ public class ChildHidingPose : MonoBehaviour
 {
     public HideNSeek hideScript;
 
-    private int playerCounter;
     private Animator animator;
     private int poseNumber = 3;
 
@@ -15,12 +14,6 @@ public class ChildHidingPose : MonoBehaviour
 
     public void RandomPose()
     {
-        
-        if (poseNumber == 0)
-        {
-            poseNumber = 3;
-        }
-
         if (poseNumber == 3)
         {
             animator.SetBool("bushHiding", true);
@@ -45,22 +38,7 @@ public class ChildHidingPose : MonoBehaviour
 
     public void FinalPose()
     {
-        animator.SetBool("finalPose", true);
-    }
-
-    private void OnTriggerEnter2D(Collider2D collision)
-    {
-        if (collision.CompareTag("Player"))
-        {
-            playerCounter++;
-        }
-    }
-
-    private void Update()
-    {
-        if (playerCounter == 4 && !hideScript._isOver)
-        {
-            hideScript.HideNSeekOver();
-        }
+        animator.SetBool("treeHiding", false); // temp
+        // animator.SetBool("finalPose", true);
     }
 }

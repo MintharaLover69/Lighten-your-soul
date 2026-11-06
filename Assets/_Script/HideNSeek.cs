@@ -22,7 +22,6 @@ public class HideNSeek : MonoBehaviour
     public bool isHiding = false;
     [SerializeField]  private int counter = 4;
     private int previousNum = 0;
-
     void Start()
     {
         _isOver = false;
@@ -66,6 +65,7 @@ public class HideNSeek : MonoBehaviour
 
     private void PlayAgain()
     {
+        counter--;
         spriteRenderer.sprite = child;
         poseScript.ResetPose();
         StartHideNSeek();
@@ -92,7 +92,6 @@ public class HideNSeek : MonoBehaviour
 
             Transform randomHidingSpot = hidingSpot[randomIndex];
             childCreature.transform.position = randomHidingSpot.position;
-            counter--;
         }
     }
 
