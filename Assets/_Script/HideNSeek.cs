@@ -4,7 +4,7 @@ using UnityEngine.InputSystem;
 public class HideNSeek : MonoBehaviour
 {
     public bool playAgain = false;
-    public bool isOver = false;
+    public bool _isOver = false;
 
     [Header("Scripts")]
     [SerializeField] private Sec3_CutSceneController cutSceneController;
@@ -13,6 +13,7 @@ public class HideNSeek : MonoBehaviour
 
     [Header("Hiding Spot")]
     [SerializeField] private Transform[] hidingSpot;
+    [SerializeField] private Transform finalHidingSpot;
     [SerializeField] private SpriteRenderer spriteRenderer;
     [SerializeField] private Sprite child;
     [SerializeField] private GameObject wall;
@@ -20,10 +21,11 @@ public class HideNSeek : MonoBehaviour
 
     public bool isHiding = false;
     [SerializeField]  private int counter = 4;
+    private int previousNum = 0;
 
     void Start()
     {
-        isOver = false;
+        _isOver = false;
         childCreature.SetActive(false);
         counter = 4;
         hidingSpot = new Transform[transform.childCount];
@@ -46,7 +48,11 @@ public class HideNSeek : MonoBehaviour
             StartHideNSeek();
         }
 
-        if (counter <= 0)
+        if (counter == 0 )
+        {
+            FinalHidingSpot();
+        }
+        else if (counter == -1)
         {
             spriteRenderer.sprite = null;
             HideNSeekOver();
@@ -69,21 +75,36 @@ public class HideNSeek : MonoBehaviour
     private void StartHideNSeek()
     {
         isHiding = true;
-        if (counter > 0)
+        if (counter != 0)
         {
             poseScript.RandomPose();
-            int randomIndex = Random.Range(0, hidingSpot.Length);
+            int randomIndex = Random.Range(0, hidingSpot.Length - 1);
+
+            if (previousNum != 0)
+            {
+                if (randomIndex == previousNum)
+                {
+                    randomIndex = Random.Range(0, hidingSpot.Length - 1);
+                }
+            }
+
+            previousNum = randomIndex;
+
             Transform randomHidingSpot = hidingSpot[randomIndex];
             childCreature.transform.position = randomHidingSpot.position;
             counter--;
         }
     }
 
-    private void HideNSeekOver()
+    public void HideNSeekOver()
     {
-        spriteRenderer.sprite = null;
-        poseScript.ResetPose();
-        wall.SetActive(false);
-        isOver = true;
+        _isOver = true;
+        Debug.Log("Start CutScene");
+    }
+
+    void FinalHidingSpot()
+    { 
+        poseScript.FinalPose();
+        childCreature.transform.position = finalHidingSpot.position;
     }
 }

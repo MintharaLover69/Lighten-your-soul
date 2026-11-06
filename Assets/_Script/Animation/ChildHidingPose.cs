@@ -2,7 +2,9 @@ using UnityEngine;
 
 public class ChildHidingPose : MonoBehaviour
 {
+    public HideNSeek hideScript;
 
+    private int playerCounter;
     private Animator animator;
     private int poseNumber = 3;
 
@@ -39,5 +41,26 @@ public class ChildHidingPose : MonoBehaviour
         animator.SetBool("bushHiding", false);
         animator.SetBool("signHiding", false);
         animator.SetBool("treeHiding", false);
+    }
+
+    public void FinalPose()
+    {
+        animator.SetBool("finalPose", true);
+    }
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Player"))
+        {
+            playerCounter++;
+        }
+    }
+
+    private void Update()
+    {
+        if (playerCounter == 4 && !hideScript._isOver)
+        {
+            hideScript.HideNSeekOver();
+        }
     }
 }

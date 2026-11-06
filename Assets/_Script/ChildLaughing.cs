@@ -64,7 +64,7 @@ public class ChildLaughing : MonoBehaviour
             audioSource.Play();
         }
 
-        if (hideNSeekScript.isOver)
+        if (hideNSeekScript._isOver)
         {
             audioSource.Stop();
             audioSource.loop = false;
