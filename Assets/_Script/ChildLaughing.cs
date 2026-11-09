@@ -1,4 +1,5 @@
 using UnityEngine;
+using static UnityEditor.ShaderGraph.Internal.KeywordDependentCollection;
 
 public class ChildLaughing : MonoBehaviour
 {
@@ -28,20 +29,25 @@ public class ChildLaughing : MonoBehaviour
 
     void Update()
     {
+        AudioVolume();
+        AudioPanStereo();
+
+
+        if (hideNSeekScript._isOver)
+        {
+            audioSource.Stop();
+            audioSource.loop = false;
+            isLaughing = true;
+            isGasping = true;
+        }
+    }
+
+    void AudioVolume()
+    {
         float distance = Vector3.Distance(transform.position, player.position);
         float volume = Mathf.Clamp01(0.3f - (distance / maxDistance));
 
         audioSource.volume = volume;
-
-        LeftOrRight();
-        if (playerRight && !isGasping)
-        {
-            audioSource.panStereo = -1f;
-        }
-        else
-        {
-            audioSource.panStereo = 1f;
-        }
 
         if (distance < maxDistance && hideNSeekScript.playAgain == false && !isLaughing)
         {
@@ -63,25 +69,23 @@ public class ChildLaughing : MonoBehaviour
             audioSource.clip = gaspClip;
             audioSource.Play();
         }
-
-        if (hideNSeekScript._isOver)
-        {
-            audioSource.Stop();
-            audioSource.loop = false;
-            isLaughing = true;
-            isGasping = true;
-        }
     }
 
-    void LeftOrRight()
+    void AudioPanStereo()
     {
-        if (player.position.x < transform.position.x)
+        if (!isGasping)
         {
-            playerRight = false;
+            Vector2 dir = player.position - transform.position;
+            float distance = dir.magnitude;
+            dir.Normalize();
+
+            float panRangeMax = 1f;
+
+            audioSource.panStereo = Vector2.Dot(Vector2.left, dir) * Mathf.Clamp01(distance / panRangeMax);           
         }
         else
         {
-            playerRight = true;
+            audioSource.panStereo = 0f;
         }
     }
 }

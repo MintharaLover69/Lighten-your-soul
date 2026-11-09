@@ -5,6 +5,7 @@ public class HideNSeek : MonoBehaviour
 {
     public bool playAgain = false;
     public bool _isOver = false;
+    public bool pressedPlayAgain = false;
 
     [Header("Scripts")]
     [SerializeField] private Sec3_CutSceneController cutSceneController;
@@ -20,13 +21,12 @@ public class HideNSeek : MonoBehaviour
     [SerializeField] private GameObject childCreature;
 
     public bool isHiding = false;
-    [SerializeField]  private int counter = 4;
+    [SerializeField]  private int counter = 3;
     private int previousNum = 0;
     void Start()
     {
         _isOver = false;
         childCreature.SetActive(false);
-        counter = 4;
         hidingSpot = new Transform[transform.childCount];
 
 
@@ -47,7 +47,7 @@ public class HideNSeek : MonoBehaviour
             StartHideNSeek();
         }
 
-        if (counter == 0 )
+        if (counter == 0)
         {
             FinalHidingSpot();
         }
@@ -57,9 +57,10 @@ public class HideNSeek : MonoBehaviour
             HideNSeekOver();
         }
 
-        if (playAgain && Keyboard.current[Key.E].wasPressedThisFrame && isHiding)
+        if (playAgain && Keyboard.current[Key.E].wasPressedThisFrame && isHiding && !pressedPlayAgain)
         {
             Invoke("PlayAgain", 0.5f);
+            pressedPlayAgain = true;
         }
     }
 
@@ -92,6 +93,7 @@ public class HideNSeek : MonoBehaviour
 
             Transform randomHidingSpot = hidingSpot[randomIndex];
             childCreature.transform.position = randomHidingSpot.position;
+            pressedPlayAgain = false;
         }
     }
 

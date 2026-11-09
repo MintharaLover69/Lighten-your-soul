@@ -14,6 +14,9 @@ public class ChildHidingPose : MonoBehaviour
 
     public void RandomPose()
     {
+        poseNumber = Random.Range(1, 4);
+        Debug.Log(poseNumber);
+
         if (poseNumber == 3)
         {
             animator.SetBool("bushHiding", true);
@@ -26,7 +29,6 @@ public class ChildHidingPose : MonoBehaviour
         {
             animator.SetBool("treeHiding", true);
         }
-        poseNumber -= 1;
     }
 
     public void ResetPose()
@@ -38,7 +40,7 @@ public class ChildHidingPose : MonoBehaviour
 
     public void FinalPose()
     {
-        animator.SetBool("treeHiding", false); // temp
+        animator.SetBool("treeHiding", true); // temp
         // animator.SetBool("finalPose", true);
     }
 }

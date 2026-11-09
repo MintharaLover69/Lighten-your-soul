@@ -335,6 +335,7 @@ public class MovementScript : MonoBehaviour
         if (collision.CompareTag("Child"))
         {
             hideNSeek.playAgain = false;
+            hideNSeek.pressedPlayAgain = false;
         }
     }
     float MaxMagnitude(float a, float b)
