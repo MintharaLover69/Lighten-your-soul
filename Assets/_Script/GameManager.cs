@@ -14,7 +14,7 @@ public class GameManager : MonoBehaviour
 
     [Header("DeathUI & Damage")]
     [SerializeField] TMP_Text healthText;
-    [SerializeField] private int playerHealth = 3;
+    public int playerHealth = 3;
 
     [Header("Abilities")]
     public bool unlockedClimbing = false;
