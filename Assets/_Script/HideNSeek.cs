@@ -7,6 +7,8 @@ public class HideNSeek : MonoBehaviour
     public bool _isOver = false;
     public bool pressedPlayAgain = false;
 
+    [SerializeField] private GameObject _cutScene;
+
     [Header("Scripts")]
     [SerializeField] private Sec3_CutSceneController cutSceneController;
 
@@ -19,12 +21,14 @@ public class HideNSeek : MonoBehaviour
     [SerializeField] private Sprite child;
     [SerializeField] private GameObject wall;
     [SerializeField] private GameObject childCreature;
+    [SerializeField] private GameObject player;
 
     public bool isHiding = false;
     [SerializeField]  private int counter = 3;
     private int previousNum = 0;
     void Start()
     {
+        _cutScene.SetActive(false);
         _isOver = false;
         childCreature.SetActive(false);
         hidingSpot = new Transform[transform.childCount];
@@ -101,7 +105,10 @@ public class HideNSeek : MonoBehaviour
     public void HideNSeekOver()
     {
         _isOver = true;
-        
+        wall.SetActive(false);
+        player.SetActive(false);
+        childCreature.SetActive(false);
+        _cutScene.SetActive(true);
     }
 
     void FinalHidingSpot()
