@@ -93,6 +93,7 @@ public class HideNSeek : MonoBehaviour
 
             Transform randomHidingSpot = hidingSpot[randomIndex];
             childCreature.transform.position = randomHidingSpot.position;
+            Destroy(hidingSpot[randomIndex]);
             pressedPlayAgain = false;
         }
     }
@@ -100,7 +101,7 @@ public class HideNSeek : MonoBehaviour
     public void HideNSeekOver()
     {
         _isOver = true;
-        wall.SetActive(false);
+        
     }
 
     void FinalHidingSpot()
