@@ -42,6 +42,11 @@ public class CampFireHeals : MonoBehaviour
                 gameManager.playerHealth += 1;
             }
         }
+        else
+        {
+            fireFlies.SetActive(false);
+            healingActivated = false;
+        }
     }
 
 }
