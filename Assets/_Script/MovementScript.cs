@@ -2,7 +2,6 @@ using System.Collections;
 using Unity.Mathematics;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.InputSystem.Utilities;
 
 public class MovementScript : MonoBehaviour
 {
@@ -18,6 +17,7 @@ public class MovementScript : MonoBehaviour
     public float moveSpeed;
     [SerializeField] private float jumpPower;
     public bool canMoveHorizontally;
+    private bool sliding;
 
     private Collider2D myCollider;
     private Rigidbody2D rb;
@@ -117,9 +117,15 @@ public class MovementScript : MonoBehaviour
         }
 
         //Do a ground check
-        bool probe = Physics2D.BoxCast(transform.position, size: new(0.49f,1f), 0, Vector2.down, distance: 0.6f, layerMask: 1 << 6);
+        RaycastHit2D probeHit = Physics2D.BoxCast(transform.position, size: new(0.49f,1f), 0, Vector2.down, distance: 0.6f, layerMask: 1 << 6);
 
-        groundCheck = probe;
+        //Is the ground a slide
+        if (probeHit)
+        {
+            sliding = probeHit.transform.CompareTag("Slide");
+        }
+
+        groundCheck = probeHit;
 
         if (groundCheck)
         {
@@ -241,11 +247,21 @@ public class MovementScript : MonoBehaviour
 
         if (_dash.magnitude < 0.01f)
         {
-            rb.linearVelocityX = lastMovement.x * moveSpeed;
-            rb.linearVelocityY = Mathf.Clamp(rb.linearVelocityY, -20, 100);
+            //Normal movement
+            if(sliding)
+            {
+                rb.linearVelocityX = Mathf.Clamp(rb.linearVelocityX, -20f, 20f);
+                rb.linearVelocityY = Mathf.Clamp(rb.linearVelocityY, -20, 100);
+            }
+            else
+            {
+                rb.linearVelocityX = lastMovement.x * moveSpeed;
+                rb.linearVelocityY = Mathf.Clamp(rb.linearVelocityY, -20, 100);
+            }
         }
         else
         {
+            //Dashing
             rb.linearVelocity = _dash;
         }
 
