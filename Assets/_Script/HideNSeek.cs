@@ -8,6 +8,7 @@ public class HideNSeek : MonoBehaviour
     public bool pressedPlayAgain = false;
 
     [SerializeField] private GameObject _cutScene;
+    [SerializeField] private MovementScript movement;
 
     [Header("Scripts")]
     [SerializeField] private Sec3_CutSceneController cutSceneController;
@@ -15,14 +16,18 @@ public class HideNSeek : MonoBehaviour
     [SerializeField] private ChildHidingPose poseScript;
 
     [Header("Hiding Spot")]
-    [SerializeField] private Transform[] hidingSpot;
-    [SerializeField] private Transform finalHidingSpot;
-    [SerializeField] private SpriteRenderer spriteRenderer;
-    [SerializeField] private Sprite child;
-    [SerializeField] private GameObject wall;
-    [SerializeField] private GameObject childCreature;
-    [SerializeField] private GameObject player;
+    [SerializeField] private GameObject hidingSpot1;
+    [SerializeField] private GameObject hidingSpot2;
+    [SerializeField] private GameObject hidingSpot3;
+    [SerializeField] private GameObject hidingSpot4;
+    [SerializeField] private GameObject hidingSpot5;
+    [SerializeField] private GameObject finalHidingSpot;
 
+    [Header("Runaway Anim")]
+    [SerializeField] private float delayTime = 5f;
+
+    private int randomIndex = 0;
+    private Transform randomHidingSpot;
     public bool isHiding = false;
     [SerializeField]  private int counter = 3;
     private int previousNum = 0;
@@ -30,24 +35,13 @@ public class HideNSeek : MonoBehaviour
     {
         _cutScene.SetActive(false);
         _isOver = false;
-        childCreature.SetActive(false);
-        hidingSpot = new Transform[transform.childCount];
 
-
-        for (int i = 0; i < transform.childCount; i++)
-        {
-            hidingSpot[i] = transform.GetChild(i);
-        }
-
-        spriteRenderer.sprite = null;
     }
 
     private void Update()
     {
         if (cutSceneController.isOver && !isHiding)
         {
-            childCreature.SetActive(true);
-            spriteRenderer.sprite = child;
             StartHideNSeek();
         }
 
@@ -57,7 +51,6 @@ public class HideNSeek : MonoBehaviour
         }
         else if (counter == -1)
         {
-            spriteRenderer.sprite = null;
             HideNSeekOver();
         }
 
@@ -70,8 +63,14 @@ public class HideNSeek : MonoBehaviour
 
     private void PlayAgain()
     {
+        movement.Frozen = true;
+        PlayRunAwayAnim();
+    }
+
+    private void PlayAgainAfterDelay()
+    {
+        movement.Frozen = false;
         counter--;
-        spriteRenderer.sprite = child;
         poseScript.ResetPose();
         StartHideNSeek();
         playAgain = false;
@@ -82,22 +81,20 @@ public class HideNSeek : MonoBehaviour
         isHiding = true;
         if (counter != 0)
         {
-            poseScript.RandomPose();
-            int randomIndex = Random.Range(0, hidingSpot.Length - 1);
+            randomIndex = Random.Range(0, 5);
 
-            if (previousNum != 0)
+            if (randomIndex == 0)
             {
-                if (randomIndex == previousNum)
-                {
-                    randomIndex = Random.Range(0, hidingSpot.Length - 1);
-                }
+                hidingSpot1.SetActive(false);
+            }
+            else if (randomIndex == 1)
+            {
+                hidingSpot2.SetActive(true);    
             }
 
-            previousNum = randomIndex;
 
-            Transform randomHidingSpot = hidingSpot[randomIndex];
-            childCreature.transform.position = randomHidingSpot.position;
-            Destroy(hidingSpot[randomIndex]);
+
+            poseScript.RandomPose();
             pressedPlayAgain = false;
         }
     }
@@ -105,15 +102,19 @@ public class HideNSeek : MonoBehaviour
     public void HideNSeekOver()
     {
         _isOver = true;
-        wall.SetActive(false);
-        player.SetActive(false);
-        childCreature.SetActive(false);
         _cutScene.SetActive(true);
+    }
+
+    void PlayRunAwayAnim()
+    {
+
+
+        Invoke("PlayAgainAfterDelay", delayTime);
     }
 
     void FinalHidingSpot()
     {
         poseScript.FinalPose();
-        childCreature.transform.position = finalHidingSpot.position;
+
     }
 }
