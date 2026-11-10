@@ -10,7 +10,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1046098184207893411}
   - component: {fileID: 6453826927727959860}
-  - component: {fileID: 3484759318468505104}
   - component: {fileID: 4902950931846912687}
   m_Layer: 0
   m_Name: PF_Animation_FirstInteraction
@@ -59,27 +58,6 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
---- !u!65 &3484759318468505104
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 88562714772034169}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 0.037850138, y: 0.15777549, z: 0.99999976}
-  m_Center: {x: -0.034267865, y: -0.08422252, z: 0}
 --- !u!114 &4902950931846912687
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -93,6 +71,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Sec1_CutScene1Trigger
   animator: {fileID: 0}
+  arrow: {fileID: 0}
   endCutSceneTrigger: 0
   ballPrefab: {fileID: 7671934947866400115}
   ballSpawnPoint: {fileID: 0}
@@ -176,7 +155,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1494925327
-  m_SortingLayer: 7
+  m_SortingLayer: 6
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: db0d11002f16c425a96e5a42831cab76, type: 2}
