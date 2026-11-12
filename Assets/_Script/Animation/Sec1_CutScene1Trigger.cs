@@ -3,7 +3,7 @@ using UnityEngine;
 public class Sec1_CutScene1Trigger : MonoBehaviour
 {
     [SerializeField] private Animator animator;
-    [SerializeField] private ArrowMoving arrow;
+    [SerializeField] private GameManager gameManager;
     [SerializeField] private bool endCutSceneTrigger = false;
 
     [Header("ball spawn functionality")]
@@ -54,6 +54,6 @@ public class Sec1_CutScene1Trigger : MonoBehaviour
     {
         ballPrefab.SetActive(false);
         animator.SetTrigger("EndCutScene");
-        arrow.cutSceneOver = true;
+        gameManager.cutSceneOver = true;
     }
 }

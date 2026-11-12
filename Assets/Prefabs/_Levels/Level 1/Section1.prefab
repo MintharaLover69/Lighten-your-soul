@@ -133978,29 +133978,41 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4865143478147191311, guid: c6a00afe5ec404cb4a57566509982228, type: 3}
+      propertyPath: m_SortingLayer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4865143478147191311, guid: c6a00afe5ec404cb4a57566509982228, type: 3}
+      propertyPath: m_SortingLayerID
+      value: 222300083
+      objectReference: {fileID: 0}
     - target: {fileID: 5278673712543725452, guid: c6a00afe5ec404cb4a57566509982228, type: 3}
       propertyPath: m_Name
       value: PF_Fireflies
       objectReference: {fileID: 0}
     - target: {fileID: 5278673712543725452, guid: c6a00afe5ec404cb4a57566509982228, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7477766471060228927, guid: c6a00afe5ec404cb4a57566509982228, type: 3}
       propertyPath: ShapeModule.type
-      value: 0
+      value: 18
       objectReference: {fileID: 0}
     - target: {fileID: 7477766471060228927, guid: c6a00afe5ec404cb4a57566509982228, type: 3}
       propertyPath: ShapeModule.m_Scale.x
-      value: 2.03
+      value: 17.42
       objectReference: {fileID: 0}
     - target: {fileID: 7477766471060228927, guid: c6a00afe5ec404cb4a57566509982228, type: 3}
       propertyPath: ShapeModule.m_Scale.y
-      value: 1.4
+      value: 8.54
       objectReference: {fileID: 0}
     - target: {fileID: 7477766471060228927, guid: c6a00afe5ec404cb4a57566509982228, type: 3}
       propertyPath: ShapeModule.radiusThickness
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8257244824737727066, guid: c6a00afe5ec404cb4a57566509982228, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.34
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

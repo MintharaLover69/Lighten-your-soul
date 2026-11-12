@@ -21,11 +21,20 @@ public class GameManager : MonoBehaviour
     public bool unlockedDashing = false;
     public bool unlockedShield = false;
 
+    [Header("Cut Scene Manager")]
+    public bool cutSceneOver = false;
+    [SerializeField] private GameObject ball;
+    [SerializeField] private GameObject section3CutScene;
+    private bool hasTurnedOn = false;
+
     private void Awake()
     {
         fireWoodText.text = null;
         playerHealth = 3;
         fireWoodCounter = 0;
+        ball.SetActive(false);
+        section3CutScene.SetActive(false);
+        hasTurnedOn = false;
         Unpause();
     }
 
@@ -45,6 +54,14 @@ public class GameManager : MonoBehaviour
                 Unpause();
             }
         }
+
+        if (cutSceneOver & !hasTurnedOn)
+        {
+            hasTurnedOn |= true;
+            ball.SetActive(true);
+            section3CutScene.SetActive(true);
+        }
+
     }
 
     public void Pause()
