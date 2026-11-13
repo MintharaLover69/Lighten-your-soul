@@ -24,7 +24,6 @@ public class PaperSpawner : MonoBehaviour
 
     public void SpawnPaper()
     {
-            Debug.Log("Counter: " + counter +" paper pieces: " + paperPieces);
 
             int randomIndex = Random.Range(0, paperPieces);
 
