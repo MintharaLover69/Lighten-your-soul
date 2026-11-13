@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class MainMenuManger : MonoBehaviour
 {
@@ -12,14 +13,16 @@ public class MainMenuManger : MonoBehaviour
     [Header("Eventsystem Buttons")]
     [SerializeField] private GameObject startFirstBTN, optionsFirstBTN, controlsFirstBTN, levelsFirstBTN;
 
-    [SerializeField] private GameObject optionsCloseBTN, controlsCloseBTN;
+    [SerializeField] private GameObject optionsCloseBTN, controlsCloseBTN, levelsCloseBTN;
 
     private string _sceneToLoad;
+
 
     private void Awake()
     {
         startPage();
     }
+
     public void LoadScene(string sceneToLoad)
     {
         if (_sceneToLoad != "")
@@ -95,6 +98,16 @@ public class MainMenuManger : MonoBehaviour
         optionsPanel.SetActive(false);
         controlsPanel.SetActive(false);
         levelsPanel.SetActive(true);
+    }
+
+    public void closeLevelPage()
+    {
+        eventsystem.SetSelectedGameObject(levelsCloseBTN);
+
+        startPanel.SetActive(true);
+        optionsPanel.SetActive(false);
+        controlsPanel.SetActive(false);
+        levelsPanel.SetActive(false);
     }
 
     public void QuitGame()

@@ -131,6 +131,7 @@ GameObject:
   - component: {fileID: 121441609}
   - component: {fileID: 121441608}
   - component: {fileID: 121441607}
+  - component: {fileID: 121441610}
   m_Layer: 5
   m_Name: 'ControlsBTN '
   m_TagString: Untagged
@@ -188,7 +189,7 @@ MonoBehaviour:
   m_SpriteState:
     m_HighlightedSprite: {fileID: -7805328004384120450, guid: abc8ca153546bb942b97cbc3fab33165, type: 3}
     m_PressedSprite: {fileID: -7805328004384120450, guid: abc8ca153546bb942b97cbc3fab33165, type: 3}
-    m_SelectedSprite: {fileID: -3580338296164758116, guid: abc8ca153546bb942b97cbc3fab33165, type: 3}
+    m_SelectedSprite: {fileID: -7805328004384120450, guid: abc8ca153546bb942b97cbc3fab33165, type: 3}
     m_DisabledSprite: {fileID: -3580338296164758116, guid: abc8ca153546bb942b97cbc3fab33165, type: 3}
   m_AnimationTriggers:
     m_NormalTrigger: Normal
@@ -251,6 +252,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 121441605}
   m_CullTransparentMesh: 1
+--- !u!114 &121441610
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 121441605}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96f92782839b18a45a8156717d009ddd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoverSelect
 --- !u!1 &154029487
 GameObject:
   m_ObjectHideFlags: 0
@@ -400,6 +413,7 @@ GameObject:
   - component: {fileID: 235155545}
   - component: {fileID: 235155544}
   - component: {fileID: 235155543}
+  - component: {fileID: 235155546}
   m_Layer: 5
   m_Name: OptionBTN
   m_TagString: Untagged
@@ -457,7 +471,7 @@ MonoBehaviour:
   m_SpriteState:
     m_HighlightedSprite: {fileID: -2412417133172983006, guid: abc8ca153546bb942b97cbc3fab33165, type: 3}
     m_PressedSprite: {fileID: -2412417133172983006, guid: abc8ca153546bb942b97cbc3fab33165, type: 3}
-    m_SelectedSprite: {fileID: 3278385530433740349, guid: abc8ca153546bb942b97cbc3fab33165, type: 3}
+    m_SelectedSprite: {fileID: -2412417133172983006, guid: abc8ca153546bb942b97cbc3fab33165, type: 3}
     m_DisabledSprite: {fileID: 3278385530433740349, guid: abc8ca153546bb942b97cbc3fab33165, type: 3}
   m_AnimationTriggers:
     m_NormalTrigger: Normal
@@ -520,6 +534,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 235155541}
   m_CullTransparentMesh: 1
+--- !u!114 &235155546
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 235155541}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96f92782839b18a45a8156717d009ddd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoverSelect
 --- !u!1 &243397202
 GameObject:
   m_ObjectHideFlags: 0
@@ -710,6 +736,7 @@ GameObject:
   - component: {fileID: 384693120}
   - component: {fileID: 384693119}
   - component: {fileID: 384693118}
+  - component: {fileID: 384693121}
   m_Layer: 5
   m_Name: QuitBTN
   m_TagString: Untagged
@@ -831,6 +858,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 384693116}
   m_CullTransparentMesh: 1
+--- !u!114 &384693121
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 384693116}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96f92782839b18a45a8156717d009ddd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoverSelect
 --- !u!1 &404753587
 GameObject:
   m_ObjectHideFlags: 0
@@ -1133,6 +1172,7 @@ GameObject:
   - component: {fileID: 494763849}
   - component: {fileID: 494763848}
   - component: {fileID: 494763847}
+  - component: {fileID: 494763850}
   m_Layer: 5
   m_Name: StartBTN
   m_TagString: Untagged
@@ -1190,7 +1230,7 @@ MonoBehaviour:
   m_SpriteState:
     m_HighlightedSprite: {fileID: -6380297459641767941, guid: abc8ca153546bb942b97cbc3fab33165, type: 3}
     m_PressedSprite: {fileID: -6380297459641767941, guid: abc8ca153546bb942b97cbc3fab33165, type: 3}
-    m_SelectedSprite: {fileID: 2638916987213723236, guid: abc8ca153546bb942b97cbc3fab33165, type: 3}
+    m_SelectedSprite: {fileID: -6380297459641767941, guid: abc8ca153546bb942b97cbc3fab33165, type: 3}
     m_DisabledSprite: {fileID: 2638916987213723236, guid: abc8ca153546bb942b97cbc3fab33165, type: 3}
   m_AnimationTriggers:
     m_NormalTrigger: Normal
@@ -1253,6 +1293,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 494763845}
   m_CullTransparentMesh: 1
+--- !u!114 &494763850
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 494763845}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96f92782839b18a45a8156717d009ddd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoverSelect
 --- !u!1 &555678050
 GameObject:
   m_ObjectHideFlags: 0
@@ -1265,6 +1317,7 @@ GameObject:
   - component: {fileID: 555678054}
   - component: {fileID: 555678053}
   - component: {fileID: 555678052}
+  - component: {fileID: 555678055}
   m_Layer: 5
   m_Name: LevelBTN (1)
   m_TagString: Untagged
@@ -1385,6 +1438,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 555678050}
   m_CullTransparentMesh: 1
+--- !u!114 &555678055
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 555678050}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96f92782839b18a45a8156717d009ddd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoverSelect
 --- !u!1 &707162489
 GameObject:
   m_ObjectHideFlags: 0
@@ -1397,6 +1462,7 @@ GameObject:
   - component: {fileID: 707162493}
   - component: {fileID: 707162492}
   - component: {fileID: 707162491}
+  - component: {fileID: 707162494}
   m_Layer: 5
   m_Name: LevelBTN (2)
   m_TagString: Untagged
@@ -1517,6 +1583,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 707162489}
   m_CullTransparentMesh: 1
+--- !u!114 &707162494
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 707162489}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96f92782839b18a45a8156717d009ddd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoverSelect
 --- !u!1 &733668680
 GameObject:
   m_ObjectHideFlags: 0
@@ -1551,12 +1629,13 @@ MonoBehaviour:
   optionsPanel: {fileID: 1140527776}
   controlsPanel: {fileID: 487819472}
   levelsPanel: {fileID: 1657832784}
-  startFirstBTN: {fileID: 885458845}
-  optionsFirstBTN: {fileID: 235155541}
-  controlsFirstBTN: {fileID: 121441605}
-  levelsFirstBTN: {fileID: 1641549967}
-  optionsCloseBTN: {fileID: 2118858958}
+  startFirstBTN: {fileID: 494763845}
+  optionsFirstBTN: {fileID: 1930322313}
+  controlsFirstBTN: {fileID: 2037065406}
+  levelsFirstBTN: {fileID: 1631673656}
+  optionsCloseBTN: {fileID: 235155541}
   controlsCloseBTN: {fileID: 2125527163}
+  levelsCloseBTN: {fileID: 494763845}
 --- !u!4 &733668682
 Transform:
   m_ObjectHideFlags: 0
@@ -2021,6 +2100,7 @@ GameObject:
   - component: {fileID: 1124730823}
   - component: {fileID: 1124730822}
   - component: {fileID: 1124730821}
+  - component: {fileID: 1124730824}
   m_Layer: 5
   m_Name: 'QuitBTN '
   m_TagString: Untagged
@@ -2078,7 +2158,7 @@ MonoBehaviour:
   m_SpriteState:
     m_HighlightedSprite: {fileID: -2386016816990950115, guid: abc8ca153546bb942b97cbc3fab33165, type: 3}
     m_PressedSprite: {fileID: -2386016816990950115, guid: abc8ca153546bb942b97cbc3fab33165, type: 3}
-    m_SelectedSprite: {fileID: 360861206016033640, guid: abc8ca153546bb942b97cbc3fab33165, type: 3}
+    m_SelectedSprite: {fileID: -2386016816990950115, guid: abc8ca153546bb942b97cbc3fab33165, type: 3}
     m_DisabledSprite: {fileID: 360861206016033640, guid: abc8ca153546bb942b97cbc3fab33165, type: 3}
   m_AnimationTriggers:
     m_NormalTrigger: Normal
@@ -2141,6 +2221,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1124730819}
   m_CullTransparentMesh: 1
+--- !u!114 &1124730824
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1124730819}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96f92782839b18a45a8156717d009ddd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoverSelect
 --- !u!1 &1127067117
 GameObject:
   m_ObjectHideFlags: 0
@@ -3194,6 +3286,7 @@ GameObject:
   - component: {fileID: 1631673660}
   - component: {fileID: 1631673659}
   - component: {fileID: 1631673658}
+  - component: {fileID: 1631673661}
   m_Layer: 5
   m_Name: LevelBTN
   m_TagString: Untagged
@@ -3314,6 +3407,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1631673656}
   m_CullTransparentMesh: 1
+--- !u!114 &1631673661
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1631673656}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96f92782839b18a45a8156717d009ddd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoverSelect
 --- !u!1 &1641549967
 GameObject:
   m_ObjectHideFlags: 0
@@ -4174,7 +4279,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76c392e42b5098c458856cdf6ecaaaa1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.EventSystems.EventSystem
-  m_FirstSelected: {fileID: 885458845}
+  m_FirstSelected: {fileID: 0}
   m_sendNavigationEvents: 1
   m_DragThreshold: 10
 --- !u!114 &1901263871
@@ -4235,6 +4340,7 @@ GameObject:
   - component: {fileID: 1930322317}
   - component: {fileID: 1930322316}
   - component: {fileID: 1930322315}
+  - component: {fileID: 1930322318}
   m_Layer: 5
   m_Name: BackButton
   m_TagString: Untagged
@@ -4356,6 +4462,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1930322313}
   m_CullTransparentMesh: 1
+--- !u!114 &1930322318
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1930322313}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96f92782839b18a45a8156717d009ddd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoverSelect
 --- !u!1 &1938157011
 GameObject:
   m_ObjectHideFlags: 0
@@ -4771,6 +4889,7 @@ GameObject:
   - component: {fileID: 2037065410}
   - component: {fileID: 2037065409}
   - component: {fileID: 2037065408}
+  - component: {fileID: 2037065411}
   m_Layer: 5
   m_Name: BackButton
   m_TagString: Untagged
@@ -4892,6 +5011,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2037065406}
   m_CullTransparentMesh: 1
+--- !u!114 &2037065411
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2037065406}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96f92782839b18a45a8156717d009ddd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoverSelect
 --- !u!1 &2059141536
 GameObject:
   m_ObjectHideFlags: 0
