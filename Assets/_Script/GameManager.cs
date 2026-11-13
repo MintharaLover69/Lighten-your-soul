@@ -1,5 +1,4 @@
 using TMPro;
-using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
@@ -122,6 +121,28 @@ public class GameManager : MonoBehaviour
     {
         movementScript.StunnedPlayer();
         TakeDamage();
+    }
+
+    public void UpdateHealth()
+    {
+        if (playerHealth == 3)
+        {
+            heart1.sprite = fullHeart;
+            heart2.sprite = fullHeart;
+            heart3.sprite = fullHeart;
+        }
+        else if (playerHealth == 2)
+        {
+            heart1.sprite = fullHeart;
+            heart2.sprite = fullHeart;
+            heart3.sprite = emptyHeart;
+        }
+        else if (playerHealth == 1)
+        {
+            heart1.sprite = fullHeart;
+            heart2.sprite = emptyHeart;
+            heart3.sprite = emptyHeart;
+        }
     }
 
     public void TakeDamage()

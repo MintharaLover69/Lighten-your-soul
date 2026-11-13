@@ -40,6 +40,7 @@ public class CampFireHeals : MonoBehaviour
             if (gameManager.playerHealth != 3)
             {
                 gameManager.playerHealth += 1;
+                gameManager.UpdateHealth();
             }
         }
         else

@@ -31,12 +31,14 @@ public class Sec1_CutScene1Trigger : MonoBehaviour
         {
             movementScript = player.GetComponent<MovementScript>();
         }
+
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.CompareTag("Player"))
         {
+            movementScript = collision.GetComponent<MovementScript>();
             animator.SetTrigger("Trigger");
             movementScript.Frozen = true;
             Invoke("SpawnBall", 2f);
@@ -45,6 +47,7 @@ public class Sec1_CutScene1Trigger : MonoBehaviour
     
     public void SpawnBall()
     {
+        Debug.Log("Ball has spawned in!");
         ballPrefab.SetActive(true);
         myCollider.enabled = false;
         movementScript.Frozen = false;
