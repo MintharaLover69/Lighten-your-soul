@@ -1,20 +1,32 @@
 using TMPro;
+using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.UI;
 
 public class GameManager : MonoBehaviour
 {
     [SerializeField] RealUIManager Uimanager;
     [SerializeField] MovementScript movementScript;
 
-    [Header("Collectiong Fire Wood")]
-    [SerializeField] private int maxFireWood = 6;
+    [Header("Collecting Items")]
     public int fireWoodCounter = 0;
-    [SerializeField] TMP_Text fireWoodText;
+    [SerializeField] private Image fireWoodImage;
+    [SerializeField] private Sprite fireWood;
+    [SerializeField] private TMP_Text fireWoodText;
+    public int paperCounter;
+    [SerializeField] private Image drawingImage;
+    [SerializeField] private Sprite drawing;
+    [SerializeField] private TMP_Text drawingText;
+
 
     [Header("DeathUI & Damage")]
-    [SerializeField] TMP_Text healthText;
+    [SerializeField] private Image heart1;
+    [SerializeField] private Image heart2;
+    [SerializeField] private Image heart3;
     public int playerHealth = 3;
+    [SerializeField] private Sprite fullHeart;
+    [SerializeField] private Sprite emptyHeart;
 
     [Header("Abilities")]
     public bool unlockedClimbing = false;
@@ -27,8 +39,18 @@ public class GameManager : MonoBehaviour
     [SerializeField] private GameObject section3CutScene;
     private bool hasTurnedOn = false;
 
+
     private void Awake()
     {
+        heart1.sprite = fullHeart;
+        heart2.sprite = fullHeart;
+        heart3.sprite = fullHeart;
+
+        drawingImage.color = new Color(drawingImage.color.r, drawingImage.color.g, drawingImage.color.b, 0f);
+        drawingText.text = null;
+        fireWoodImage.sprite = fireWood;
+        fireWoodText.text = null;
+
         fireWoodText.text = null;
         playerHealth = 3;
         fireWoodCounter = 0;
@@ -80,13 +102,19 @@ public class GameManager : MonoBehaviour
     {
         fireWoodCounter++;
 
-        string UItext = fireWoodCounter.ToString();
-        fireWoodText.text = "Fire Wood: " + UItext;
+        string UIFireText = fireWoodCounter.ToString();
+        fireWoodText.text = UIFireText;
+    }
 
-        if (fireWoodCounter == maxFireWood)
-        {
-            Uimanager.WinScreen();
-        }
+    public void PickUpPaperDrawing()
+    {
+        paperCounter++;
+        Debug.Log("Picked up " + paperCounter + " drawings");
+        drawingImage.color = new Color(drawingImage.color.r, drawingImage.color.g, drawingImage.color.b, 1f);
+        drawingImage.sprite = drawing;
+
+        string UIdrawingText = paperCounter.ToString();
+        drawingText.text = UIdrawingText + "/3";
 
     }
 
@@ -99,13 +127,33 @@ public class GameManager : MonoBehaviour
     public void TakeDamage()
     {
         playerHealth--;
-        string currentHealth = playerHealth.ToString();
-        healthText.text = "Health: " + currentHealth;
+        
+        if (playerHealth == 3)
+        {
+            heart1.sprite = fullHeart;
+            heart2.sprite = fullHeart;
+            heart3.sprite = fullHeart;
+        }
+        else if (playerHealth == 2)
+        {
+            heart1.sprite = fullHeart;
+            heart2.sprite = fullHeart;
+            heart3.sprite = emptyHeart;
+        }
+        else if (playerHealth == 1) 
+        {
+            heart1.sprite = fullHeart;
+            heart2.sprite = emptyHeart;
+            heart3.sprite = emptyHeart;
+        }
 
         if (playerHealth <= 0)
-        {
+            {
+            heart1.sprite = emptyHeart;
+            heart2.sprite = emptyHeart;
+            heart3.sprite = emptyHeart;
             Dead();
-        }
+            }
     }
 
     public void Dead()

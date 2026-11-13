@@ -34,7 +34,7 @@ public class RealUIManager : MonoBehaviour
         optionPanel.SetActive(false);
         deathPanel.SetActive(false);
         winPanel.SetActive(false);
-        gameUIPanel.SetActive(false);
+        gameUIPanel.SetActive(true);
     }
 
     public void PauseGame() // turns on the pause manu when paused

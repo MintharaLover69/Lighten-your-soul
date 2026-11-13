@@ -9,10 +9,10 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3467806677701801551}
-  - component: {fileID: 8017778326707178051}
   - component: {fileID: 5430114740820960636}
   - component: {fileID: 8161876080029901940}
   - component: {fileID: 3182681860578376061}
+  - component: {fileID: 887663472656426519}
   m_Layer: 0
   m_Name: PF_fireWood
   m_TagString: Untagged
@@ -35,30 +35,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &8017778326707178051
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2450920581991126127}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b368e5d3b5046434288e7c2054163143, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::FireWood
-  gameManager: {fileID: 0}
-  fireSprites:
-  - {fileID: -5243059335524282875, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
-  - {fileID: 8919086095370622394, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
-  - {fileID: 547298287534223295, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
-  - {fileID: 2324565461142894128, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
-  - {fileID: 440933815, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
-  - {fileID: 714128166, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
-  - {fileID: 1118834784, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
-  - {fileID: -1960073743, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
-  freq: 1.5
-  amp: 0.3
 --- !u!212 &5430114740820960636
 SpriteRenderer:
   serializedVersion: 2
@@ -207,3 +183,29 @@ MonoBehaviour:
   - {x: 0.5, y: -0.5, z: 0}
   - {x: 0.5, y: 0.5, z: 0}
   - {x: -0.5, y: 0.5, z: 0}
+--- !u!114 &887663472656426519
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2450920581991126127}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8f3d30249af1d742a3a2432752a2487, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PickUpObjects
+  forFireWood: 1
+  forPaperDrawing: 0
+  gameManager: {fileID: 0}
+  sprites:
+  - {fileID: -5243059335524282875, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+  - {fileID: 8919086095370622394, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+  - {fileID: 547298287534223295, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+  - {fileID: 2324565461142894128, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+  - {fileID: 440933815, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+  - {fileID: 714128166, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+  - {fileID: 1118834784, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+  - {fileID: -1960073743, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
+  freq: 1
+  amp: 1
