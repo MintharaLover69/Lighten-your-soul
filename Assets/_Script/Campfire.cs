@@ -10,7 +10,6 @@ public class Campfire : MonoBehaviour
     [SerializeField] private Sprite[] sprites;
     [SerializeField] private GameManager gameManager;
     [SerializeField] private GameObject fireFlies;
-    private bool healingActivated = false;
     private int _unlocks;
     public int Unlocks
     {
@@ -28,33 +27,20 @@ public class Campfire : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.CompareTag("Player") && gameManager.PlayerHealth < 3)
-        {
-            fireFlies.SetActive(true);
-            healingActivated = true;
-        }
+        //Collision filtering is done via layers
+        fireFlies.SetActive(true);
     }
     private void OnTriggerExit2D(Collider2D collision)
     {
-        if (collision.CompareTag("Player"))
-        {
-            fireFlies.SetActive(false);
-            healingActivated = false;
-        }
+        //Collision filtering is done via layers
+        fireFlies.SetActive(true);
     }
-    private void Update()
+    void OnTriggerStay2D(Collider2D collision)
     {
-        if (healingActivated)
+        //Heals the player to full health
+        if (gameManager.PlayerHealth < 3)
         {
-            if (gameManager.PlayerHealth != 3)
-            {
-                gameManager.PlayerHealth += 1;
-            }
-        }
-        else
-        {
-            fireFlies.SetActive(false);
-            healingActivated = false;
+            gameManager.PlayerHealth += 1;
         }
     }
 }
