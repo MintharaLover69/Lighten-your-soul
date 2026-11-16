@@ -23,7 +23,16 @@ public class GameManager : MonoBehaviour
     [SerializeField] private Image heart1;
     [SerializeField] private Image heart2;
     [SerializeField] private Image heart3;
-    public int playerHealth = 3;
+    private int _playerHealth = 3;
+    public int PlayerHealth
+    {
+        get{return _playerHealth;}
+        set
+        {
+            _playerHealth = value;
+            UpdateHealth();
+        }
+    }
     [SerializeField] private Sprite fullHeart;
     [SerializeField] private Sprite emptyHeart;
 
@@ -51,7 +60,7 @@ public class GameManager : MonoBehaviour
         fireWoodText.text = null;
 
         fireWoodText.text = null;
-        playerHealth = 3;
+        _playerHealth = 3;
         fireWoodCounter = 0;
         ball.SetActive(false);
         section3CutScene.SetActive(false);
@@ -125,61 +134,25 @@ public class GameManager : MonoBehaviour
 
     public void UpdateHealth()
     {
-        if (playerHealth == 3)
+        heart1.sprite = _playerHealth >= 1 ? fullHeart : emptyHeart;
+        heart2.sprite = _playerHealth >= 2 ? fullHeart : emptyHeart;
+        heart3.sprite = _playerHealth >= 3 ? fullHeart : emptyHeart;
+
+        if (_playerHealth <= 0)
         {
-            heart1.sprite = fullHeart;
-            heart2.sprite = fullHeart;
-            heart3.sprite = fullHeart;
-        }
-        else if (playerHealth == 2)
-        {
-            heart1.sprite = fullHeart;
-            heart2.sprite = fullHeart;
-            heart3.sprite = emptyHeart;
-        }
-        else if (playerHealth == 1)
-        {
-            heart1.sprite = fullHeart;
-            heart2.sprite = emptyHeart;
-            heart3.sprite = emptyHeart;
+            Dead();
         }
     }
 
     public void TakeDamage()
     {
-        playerHealth--;
-        
-        if (playerHealth == 3)
-        {
-            heart1.sprite = fullHeart;
-            heart2.sprite = fullHeart;
-            heart3.sprite = fullHeart;
-        }
-        else if (playerHealth == 2)
-        {
-            heart1.sprite = fullHeart;
-            heart2.sprite = fullHeart;
-            heart3.sprite = emptyHeart;
-        }
-        else if (playerHealth == 1) 
-        {
-            heart1.sprite = fullHeart;
-            heart2.sprite = emptyHeart;
-            heart3.sprite = emptyHeart;
-        }
+        _playerHealth--;
 
-        if (playerHealth <= 0)
-            {
-            heart1.sprite = emptyHeart;
-            heart2.sprite = emptyHeart;
-            heart3.sprite = emptyHeart;
-            Dead();
-            }
     }
 
     public void Dead()
     {
-        Debug.Log("Player is dead. Health: " + playerHealth);
+        Debug.Log("Player is dead. Health: " + _playerHealth);
         Time.timeScale = 0;
         Uimanager.Death();
     }
