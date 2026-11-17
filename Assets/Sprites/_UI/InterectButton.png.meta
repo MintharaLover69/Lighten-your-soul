@@ -1,10 +1,22 @@
 fileFormatVersion: 2
-guid: ba0ae4a12e0363f418cf33686d9acf15
+guid: d810bc6039581cb4bb3c1c9211113409
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8796121469341295472
-    second: KeyE_0
+      213: -4430030204205406385
+    second: InterectButton_0
+  - first:
+      213: -8145255061382686887
+    second: InterectButton_1
+  - first:
+      213: 724069362952649064
+    second: InterectButton_2
+  - first:
+      213: 4316867535738774523
+    second: InterectButton_3
+  - first:
+      213: -1766319563459792052
+    second: InterectButton_4
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -126,13 +138,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: KeyE_0
+      name: InterectButton_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 500
-        height: 500
+        x: 114
+        y: 111
+        width: 542
+        height: 958
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -141,8 +153,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 073664d5fd9121a70800000000000000
-      internalID: 8796121469341295472
+      spriteID: f47e516200f5582c0800000000000000
+      internalID: -4430030204205406385
       vertices: []
       indices: 
       edges: []
@@ -151,7 +163,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 62e0aed93c49ea24fa8a3bb48373a60b
     internalID: 0
     vertices: []
     indices: 
@@ -161,7 +173,11 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      KeyE_0: 8796121469341295472
+      InterectButton_0: -4430030204205406385
+      InterectButton_1: -8145255061382686887
+      InterectButton_2: 724069362952649064
+      InterectButton_3: 4316867535738774523
+      InterectButton_4: -1766319563459792052
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -1,4 +1,5 @@
 using UnityEngine;
+using static Unity.Burst.Intrinsics.X86.Avx;
 
 public class ShowActionButton : MonoBehaviour
 {
@@ -6,8 +7,12 @@ public class ShowActionButton : MonoBehaviour
     [SerializeField] private SpriteRenderer _renderer;
 
     [SerializeField] private GameManager gameManager;
-    
 
+    [Header("Moving Up&Down")]
+    [SerializeField] private float freq;
+    [SerializeField] private float amp;
+
+    private Vector3 currentPos;
     private bool actionButtonActive = false;
 
     private void Start()
@@ -16,7 +21,6 @@ public class ShowActionButton : MonoBehaviour
 
         _renderer.sprite = null;
     }
-
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
@@ -47,6 +51,8 @@ public class ShowActionButton : MonoBehaviour
         if (actionButtonActive)
         {
             _renderer.sprite = actionButtonE;
+            //transform.position = new Vector3(currentPos.x, Mathf.Sin(Time.time * freq) * amp + currentPos.y, currentPos.z);
+
         }
         else
         {
