@@ -7,6 +7,8 @@ public class GameManager : MonoBehaviour
 {
     [SerializeField] RealUIManager Uimanager;
     [SerializeField] MovementScript movementScript;
+    [SerializeField] private Transform player;
+    [SerializeField] private Transform playerStartPos;
 
     [Header("Collecting Items")]
     public int fireWoodCounter = 0;
@@ -18,12 +20,11 @@ public class GameManager : MonoBehaviour
     [SerializeField] private Sprite drawing;
     [SerializeField] private TMP_Text drawingText;
 
-
     [Header("DeathUI & Damage")]
     [SerializeField] private Image heart1;
     [SerializeField] private Image heart2;
     [SerializeField] private Image heart3;
-    private int _playerHealth = 3;
+    [SerializeField] private int _playerHealth = 3;
     public int PlayerHealth
     {
         get{return _playerHealth;}
@@ -70,6 +71,7 @@ public class GameManager : MonoBehaviour
 
     private void Update()
     {
+
         if (!Uimanager.pausePanel.activeSelf)
         {
             if (Keyboard.current[Key.Escape].wasPressedThisFrame)
@@ -153,7 +155,12 @@ public class GameManager : MonoBehaviour
     public void Dead()
     {
         Debug.Log("Player is dead. Health: " + _playerHealth);
-        Time.timeScale = 0;
         Uimanager.Death();
+    }
+
+    public void Respawn()
+    {
+        _playerHealth = 3;
+        player.position = playerStartPos.position;
     }
 }

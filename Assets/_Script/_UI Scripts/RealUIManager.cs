@@ -1,6 +1,9 @@
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.SceneManagement;
+using System.Collections;
+using UnityEngine.UI;
+using UnityEngine.InputSystem.Controls;
 
 public class RealUIManager : MonoBehaviour
 {
@@ -9,13 +12,14 @@ public class RealUIManager : MonoBehaviour
 
     [Header("EventSystem")]
     [SerializeField] private EventSystem eventsystem;
-    [SerializeField] private GameObject deathFirstBTN, pauseFirstBTN, winFirstBTN, optionsCloseBTN, optionsPauseFirstButton;
+    [SerializeField] private GameObject pauseFirstBTN, winFirstBTN, optionsCloseBTN, optionsPauseFirstButton;
 
     [Header("Panels")]
-    public GameObject deathPanel, pausePanel, optionPanel, winPanel, gameUIPanel;
+    public GameObject pausePanel, optionPanel, winPanel, gameUIPanel, faintedPanel;
 
     private string _levelToOpen;
     private string _sceneToLoad;
+    private Image fadeRender;
 
     private void Awake()
     {
@@ -26,13 +30,13 @@ public class RealUIManager : MonoBehaviour
         NoUI();
     }
 
+
     public void NoUI() // Truns off all UI elements
     {
         eventsystem.SetSelectedGameObject(null);
         
         pausePanel.SetActive(false);
         optionPanel.SetActive(false);
-        deathPanel.SetActive(false);
         winPanel.SetActive(false);
         gameUIPanel.SetActive(true);
     }
@@ -71,9 +75,53 @@ public class RealUIManager : MonoBehaviour
     public void Death() // opens the death panel when player dies.
     {
         NoUI();
-        deathPanel.SetActive(true);
-        eventsystem.SetSelectedGameObject(deathFirstBTN);
+
+        faintedPanel.SetActive(true);
+        fadeRender = faintedPanel.GetComponent<Image>();
+        StartCoroutine(FadeIn());
+
     }
+
+
+    private IEnumerator FadeIn()
+    {
+        Debug.Log("Started");
+        float alphaVal = fadeRender.color.a;
+        Color tmp = fadeRender.color;
+
+        while (fadeRender.color.a < 1)
+        {
+            alphaVal += 0.05f;
+            tmp.a = alphaVal;
+            fadeRender.color = tmp;
+
+            yield return new WaitForSeconds(0.05f); // update interval
+        }
+        gameManager.Respawn();
+        StartCoroutine(FadeOut());
+    }
+
+
+    private IEnumerator FadeOut()
+    {
+        yield return new WaitForSeconds(1.5f);
+
+        float alphaVal = fadeRender.color.a;
+        Color tmp = fadeRender.color;
+
+        while (fadeRender.color.a > 0)
+        {
+            alphaVal -= 0.05f;
+            tmp.a = alphaVal;
+            fadeRender.color = tmp;
+
+            yield return new WaitForSeconds(0.05f); // update interval
+
+        } 
+    }
+
+
+
 
     public void RestartGame()
     {
