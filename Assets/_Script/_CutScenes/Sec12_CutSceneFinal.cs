@@ -8,10 +8,9 @@ public class Sec12_CutSceneFinal : MonoBehaviour
     [SerializeField] private Transform playerSpawnPoint;
     [SerializeField] private GameObject otherCutScene;
     [SerializeField] private GameManager gameManager;
-    private GameObject playerREF;
+    [SerializeField] private GameObject playerREF;
     void Start()
     {
-        playerREF = GameObject.FindGameObjectWithTag("Player");
         gameManager = GameObject.FindGameObjectWithTag("GameManager").GetComponent<GameManager>();
     }
 

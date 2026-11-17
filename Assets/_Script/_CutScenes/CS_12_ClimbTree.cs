@@ -7,12 +7,8 @@ public class CS_12_ClimbTree : MonoBehaviour
     [SerializeField] private Collider2D myCollider;
    
 
-    private GameObject playerREF;
-    void Start()
-    {
-        playerREF = GameObject.FindGameObjectWithTag("Player");
-        
-    }
+    [SerializeField] private GameObject playerREF;
+
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
