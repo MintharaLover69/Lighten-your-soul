@@ -4239,11 +4239,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
   Uimanager: {fileID: 6415370256188050292}
   movementScript: {fileID: 0}
-  fireWoodImageGO: {fileID: 7200490122338782242}
-  firewoodTextGO: {fileID: 9110630255423942852}
-  drawingImageGO: {fileID: 3719352187953324581}
-  drawingTextGO: {fileID: 6200258818262441536}
-  maxFireWood: 900
   fireWoodCounter: 0
   fireWoodImage: {fileID: 8474490809393979351}
   fireWood: {fileID: -5243059335524282875, guid: 175401e22c8732e4e81432c730fff1d7, type: 3}
@@ -4255,9 +4250,8 @@ MonoBehaviour:
   heart1: {fileID: 3795214732722792497}
   heart2: {fileID: 7551035830947762908}
   heart3: {fileID: 5411264326330905137}
-  playerHealth: 3
-  fullHeart: {fileID: 237982848638183616, guid: 52c4b516ca746254cb05aadbf4768d5e, type: 3}
-  emptyHeart: {fileID: 2914027343128339187, guid: 52c4b516ca746254cb05aadbf4768d5e, type: 3}
+  fullHeart: {fileID: 4432793351920879750, guid: 9e15bc22234ab7f48ad6bc48279a20f8, type: 3}
+  emptyHeart: {fileID: 5642012044021194823, guid: 9e15bc22234ab7f48ad6bc48279a20f8, type: 3}
   unlockedClimbing: 0
   unlockedDashing: 0
   unlockedShield: 0
