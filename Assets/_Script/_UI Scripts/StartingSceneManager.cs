@@ -2,9 +2,6 @@ using TMPro;
 using UnityEngine;
 using System.Collections;
 using UnityEngine.SceneManagement;
-using System.Runtime.CompilerServices;
-using UnityEngine.InputSystem.Android;
-using UnityEditor.Experimental.GraphView;
 
 public class StartingSceneManager : MonoBehaviour
 {

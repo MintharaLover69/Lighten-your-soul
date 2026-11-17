@@ -23,6 +23,10 @@ public class Sec3_CutSceneController : MonoBehaviour
     void Start()
     {
         playerREF = GameObject.FindGameObjectWithTag("Player");
+        if(wall == null)
+        {
+            wall = GameObject.FindGameObjectWithTag("Wall");
+        }
     }
 
     private void OnTriggerEnter2D(Collider2D collision)

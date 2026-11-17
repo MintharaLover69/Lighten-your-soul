@@ -70211,12 +70211,6 @@ CompositeCollider2D:
         Y: 90000000
       - X: 1179492224
         Y: 90000000
-    - - X: 1110000000
-        Y: 230000000
-      - X: 1110351616
-        Y: 230000000
-      - X: 1110000000
-        Y: 229648432
     - - X: 1280000000
         Y: 190468752
       - X: 1280000000
@@ -70251,6 +70245,12 @@ CompositeCollider2D:
         Y: 190000000
       - X: 1279492224
         Y: 190000000
+    - - X: 1110000000
+        Y: 230000000
+      - X: 1110351616
+        Y: 230000000
+      - X: 1110000000
+        Y: 229648432
     - - X: 1550000000
         Y: 150468752
       - X: 1550000000
@@ -70490,9 +70490,6 @@ CompositeCollider2D:
       - {x: 106, y: 9.011719}
       - {x: 106.015625, y: 9}
       - {x: 117.94923, y: 9}
-    - - {x: 111, y: 23}
-      - {x: 111.035164, y: 23}
-      - {x: 111, y: 22.964844}
     - - {x: 128, y: 19.046875}
       - {x: 128, y: 20}
       - {x: 128.94922, y: 20}
@@ -70510,6 +70507,9 @@ CompositeCollider2D:
       - {x: 123, y: 19.011719}
       - {x: 123.01563, y: 19}
       - {x: 127.94923, y: 19}
+    - - {x: 111, y: 23}
+      - {x: 111.035164, y: 23}
+      - {x: 111, y: 22.964844}
     - - {x: 155, y: 15.046875}
       - {x: 155, y: 16}
       - {x: 156.94922, y: 16}
@@ -70889,7 +70889,7 @@ GameObject:
   - component: {fileID: 2480455037902096034}
   m_Layer: 0
   m_Name: Wall
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -75923,8 +75923,8 @@ Transform:
   m_GameObject: {fileID: 8811095272987518743}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 68.74747, y: 48.03791, z: 13.562398}
+  m_LocalPosition: {x: -1.1092, y: 0, z: 0}
+  m_LocalScale: {x: 70.96801, y: 48.03791, z: 13.562398}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 607238926351640241}
