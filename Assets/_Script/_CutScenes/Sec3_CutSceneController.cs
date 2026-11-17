@@ -102,7 +102,7 @@ public class Sec3_CutSceneController : MonoBehaviour
         }
         if (shouldDestroyAfterCutScene)
         {
-            Destroy(gameObject);
+            //Destroy(gameObject);
         }
     }
 }
