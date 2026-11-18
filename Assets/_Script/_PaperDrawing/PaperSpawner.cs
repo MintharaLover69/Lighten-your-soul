@@ -25,7 +25,7 @@ public class PaperSpawner : MonoBehaviour
     public void SpawnPaper()
     {
 
-            int randomIndex = Random.Range(0, paperPieces);
+            int randomIndex = Random.Range(0, paperPieces + 1);
 
 
             Transform position = spawnPoints[randomIndex];
