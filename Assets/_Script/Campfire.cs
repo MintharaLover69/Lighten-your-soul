@@ -1,25 +1,15 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 /// <summary>
 /// CampFireHeals.cs functionality was moved here
 /// </summary>
 public class Campfire : MonoBehaviour
 {
-    [SerializeField] private SpriteRenderer spriteRenderer;
     [SerializeField] private GameObject player;
-    [SerializeField] private Sprite[] sprites;
     [SerializeField] private GameManager gameManager;
     [SerializeField] private GameObject fireFlies;
-    private int _unlocks;
-    public int Unlocks
-    {
-        get{return _unlocks;}
-        set
-        {
-            spriteRenderer.sprite = sprites[value];
-            _unlocks = value;
-        }
-    }
+    [SerializeField] private RealUIManager ui;
     private void Start()
     {
         fireFlies.SetActive(false);
@@ -34,9 +24,14 @@ public class Campfire : MonoBehaviour
     {
         //Collision filtering is done via layers
         fireFlies.SetActive(true);
+        ui.NoUI();
     }
     void OnTriggerStay2D(Collider2D collision)
     {
+        if (Keyboard.current[Key.E].isPressed)
+        {
+            ui.FireMenu();
+        } 
         //Heals the player to full health
         if (gameManager.PlayerHealth < 3)
         {

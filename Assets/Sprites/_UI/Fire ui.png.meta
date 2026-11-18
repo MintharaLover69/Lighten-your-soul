@@ -51,7 +51,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 200
+  spritePixelsToUnits: 10
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -129,12 +129,12 @@ TextureImporter:
       name: Fire ui_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 400
-        height: 1365
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 115
+        y: 879
+        width: 714
+        height: 766
+      alignment: 9
+      pivot: {x: 0.50804704, y: 0.53750396}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -151,12 +151,12 @@ TextureImporter:
       name: Fire ui_1
       rect:
         serializedVersion: 2
-        x: 400
-        y: 0
-        width: 400
-        height: 1365
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 123
+        y: 27
+        width: 706
+        height: 755
+      alignment: 9
+      pivot: {x: 0.5062842, y: 0.4265454}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -173,12 +173,12 @@ TextureImporter:
       name: Fire ui_2
       rect:
         serializedVersion: 2
-        x: 800
-        y: 0
-        width: 400
-        height: 1365
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 923
+        y: 32
+        width: 828
+        height: 657
+      alignment: 9
+      pivot: {x: 0.44373783, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -187,6 +187,50 @@ TextureImporter:
       bones: []
       spriteID: c7dd5fb1b09fc9f488717205dd58541f
       internalID: -1400271574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire ui_3
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 33
+        width: 837
+        height: 664
+      alignment: 9
+      pivot: {x: 0.56234276, y: 0.48355195}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efb77c30eb2dd3d46bf7079b06e8ed89
+      internalID: -1298321898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fire ui_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1730
+        width: 530
+        height: 499
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac69546b3aca0ee4ebaa3ce67bdb92a5
+      internalID: 1882603520
       vertices: []
       indices: 
       edges: []
@@ -205,11 +249,13 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":1.0},"gridSpriteSize":{"x":400.0,"y":1365.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":2.0},"gridSpriteSize":{"x":930.0,"y":1115.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Fire ui_0: -1686437498
       Fire ui_1: 526801501
       Fire ui_2: -1400271574
+      Fire ui_3: -1298321898
+      Fire ui_4: 1882603520
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

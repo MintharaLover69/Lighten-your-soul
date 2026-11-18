@@ -58,7 +58,7 @@ public class PickUpObjects : MonoBehaviour
         {
             if (forFireWood)
             {
-                gameManager.FireWood();
+                gameManager.PickUpFirewood();
                 Destroy(gameObject);
             }
 

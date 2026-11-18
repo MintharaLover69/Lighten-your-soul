@@ -12,10 +12,11 @@ public class RealUIManager : MonoBehaviour
 
     [Header("EventSystem")]
     [SerializeField] private EventSystem eventsystem;
-    [SerializeField] private GameObject pauseFirstBTN, winFirstBTN, optionsCloseBTN, optionsPauseFirstButton;
+    [SerializeField] private GameObject pauseFirstBTN, winFirstBTN, optionsCloseBTN, optionsPauseFirstButton, firePanelFirstButton;
 
     [Header("Panels")]
-    public GameObject pausePanel, optionPanel, winPanel, gameUIPanel, faintedPanel;
+
+    public GameObject pausePanel, optionPanel, winPanel, gameUIPanel, faintedPanel, firePanel;
 
     private string _levelToOpen;
     private string _sceneToLoad;
@@ -38,6 +39,7 @@ public class RealUIManager : MonoBehaviour
         pausePanel.SetActive(false);
         optionPanel.SetActive(false);
         winPanel.SetActive(false);
+        firePanel.SetActive(false);
         gameUIPanel.SetActive(true);
     }
 
@@ -46,6 +48,11 @@ public class RealUIManager : MonoBehaviour
         NoUI();
         pausePanel.SetActive(true);
         eventsystem.SetSelectedGameObject(pauseFirstBTN);
+    }
+    public void FireMenu()
+    {
+        firePanel.SetActive(true);
+        eventsystem.SetSelectedGameObject(firePanelFirstButton);
     }
 
     public void OpenOptions() // opens the pause options menu

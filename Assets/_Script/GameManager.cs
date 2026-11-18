@@ -11,7 +11,16 @@ public class GameManager : MonoBehaviour
     [SerializeField] private Transform playerStartPos;
 
     [Header("Collecting Items")]
-    public int fireWoodCounter = 0;
+    public int FireWoodCounter
+    {
+        get { return _firewoodCounter; }
+        set
+        {
+            _firewoodCounter = value;
+            fireWoodText.text = FireWoodCounter.ToString();
+        }
+    }
+    private int _firewoodCounter = 0;
     [SerializeField] private Image fireWoodImage;
     [SerializeField] private Sprite fireWood;
     [SerializeField] private TMP_Text fireWoodText;
@@ -27,7 +36,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] private int _playerHealth = 3;
     public int PlayerHealth
     {
-        get{return _playerHealth;}
+        get { return _playerHealth; }
         set
         {
             _playerHealth = value;
@@ -62,7 +71,7 @@ public class GameManager : MonoBehaviour
 
         fireWoodText.text = null;
         _playerHealth = 3;
-        fireWoodCounter = 0;
+        FireWoodCounter = 0;
         ball.SetActive(false);
         section3CutScene.SetActive(false);
         hasTurnedOn = false;
@@ -108,12 +117,9 @@ public class GameManager : MonoBehaviour
         Uimanager.UnpauseGame();
     }
 
-    public void FireWood()
+    public void PickUpFirewood()
     {
-        fireWoodCounter++;
-
-        string UIFireText = fireWoodCounter.ToString();
-        fireWoodText.text = UIFireText;
+        FireWoodCounter++;
     }
 
     public void PickUpPaperDrawing()
