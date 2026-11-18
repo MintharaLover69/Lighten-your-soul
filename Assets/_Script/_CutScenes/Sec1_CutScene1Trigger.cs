@@ -14,7 +14,7 @@ public class Sec1_CutScene1Trigger : MonoBehaviour
     private Collider2D creatureCollider;
 
     //reference to player
-    private GameObject player;
+    [SerializeField] private GameObject player;
     private MovementScript movementScript;
 
 
@@ -23,15 +23,11 @@ public class Sec1_CutScene1Trigger : MonoBehaviour
         animator = GetComponent<Animator>();
         myCollider = GetComponent<Collider2D>();
         creatureCollider = creature.GetComponent<Collider2D>();
-        //Invoke("testing",10f);
-        //find player by tag and assign to player variable
-        player = GameObject.FindGameObjectWithTag("Player");
         //get MOvementScript component from player
         if (player != null)
         {
             movementScript = player.GetComponent<MovementScript>();
         }
-
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
@@ -42,6 +38,7 @@ public class Sec1_CutScene1Trigger : MonoBehaviour
             animator.SetTrigger("Trigger");
             movementScript.Frozen = true;
             Invoke("SpawnBall", 2f);
+            Debug.Log("Cutscene has started!");
         }
     }
     
