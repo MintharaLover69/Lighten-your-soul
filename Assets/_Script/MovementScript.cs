@@ -80,12 +80,13 @@ public class MovementScript : MonoBehaviour
         moveAction = InputSystem.actions.FindActionMap("Player").FindAction("Move");
         jumpAction = InputSystem.actions.FindActionMap("Player").FindAction("Jump");
         dashAction = InputSystem.actions.FindActionMap("Player").FindAction("Sprint");
-
+/*
 #if !UNITY_EDITOR
         moveAction.RegisterAnalytics(s => s.WithPosition(transform.position));
         jumpAction.RegisterAnalytics(s => s.WithPosition(transform.position));
         dashAction.RegisterAnalytics(s => s.WithPosition(transform.position));
 #endif
+*/
 
         //Get objects from gameManager
 
