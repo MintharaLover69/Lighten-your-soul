@@ -55,6 +55,7 @@ public class GameManager : MonoBehaviour
     [Header("Cut Scene Manager")]
     public bool cutSceneOver = false;
     [SerializeField] private GameObject ball;
+    [SerializeField] private GameObject wall;
     [SerializeField] private GameObject section3CutScene;
     private bool hasTurnedOn = false;
 
@@ -74,6 +75,7 @@ public class GameManager : MonoBehaviour
         _playerHealth = 3;
         FireWoodCounter = 0;
         ball.SetActive(false);
+        wall.SetActive(true); //making sure that the damn wall is active at the start
         section3CutScene.SetActive(false);
         hasTurnedOn = false;
         Unpause();
