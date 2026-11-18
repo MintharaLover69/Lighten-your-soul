@@ -5,7 +5,6 @@ using UnityEngine.SceneManagement;
 
 public class StartingSceneManager : MonoBehaviour
 {
-    [Header("Text We Want")]
     private string textOne = "???: Hello there, welcome to- \n";
     private string textTwo = "???: Hm? Your soul.. it's empty. \n";
     private string textThree = "???: Why don't you try to.. find it? \n";
@@ -27,7 +26,15 @@ public class StartingSceneManager : MonoBehaviour
 
     private void Start()
     {
+        Time.timeScale = 1.0f;
         textBox.text = "";
+        currentText = "";
+        counter = 0;
+
+        coroutineHasStarted = false;
+
+        typingSpeed = 0.04f;
+        waitBetween = 3f;
     }
 
 
@@ -88,6 +95,14 @@ public class StartingSceneManager : MonoBehaviour
 
     public void SkipScene()
     {
-        SceneManager.LoadScene("HenriksenLevel1");
+        StopAllCoroutines();
+
+        textBox.text = "";
+        textBox.text = textOne + textTwo + textThree + textFour;
+
+
+        Invoke("LoadScene", levelLoadWait);
+
+        // SceneManager.LoadScene("HenriksenLevel1");
     }
 }
