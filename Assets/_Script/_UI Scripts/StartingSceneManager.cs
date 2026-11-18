@@ -85,4 +85,9 @@ public class StartingSceneManager : MonoBehaviour
     {
         SceneManager.LoadScene("HenriksenLevel1");
     }
+
+    public void SkipScene()
+    {
+        SceneManager.LoadScene("HenriksenLevel1");
+    }
 }
