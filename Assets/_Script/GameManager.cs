@@ -41,6 +41,7 @@ public class GameManager : MonoBehaviour
         {
             _playerHealth = value;
             UpdateHealth();
+            Debug.Log("Player Health: " + _playerHealth);
         }
     }
     [SerializeField] private Sprite fullHeart;
@@ -138,6 +139,7 @@ public class GameManager : MonoBehaviour
     {
         movementScript.StunnedPlayer();
         TakeDamage();
+        UpdateHealth();
     }
 
     public void UpdateHealth()
