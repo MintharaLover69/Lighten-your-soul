@@ -149,16 +149,17 @@ public class GameManager : MonoBehaviour
         heart1.sprite = _playerHealth >= 1 ? fullHeart : emptyHeart;
         heart2.sprite = _playerHealth >= 2 ? fullHeart : emptyHeart;
         heart3.sprite = _playerHealth >= 3 ? fullHeart : emptyHeart;
-
-        if (_playerHealth <= 0)
-        {
-            Dead();
-        }
     }
 
     public void TakeDamage()
     {
         _playerHealth--;
+
+        if (_playerHealth <= 0)
+        {
+            Dead();
+            movementScript.Frozen = true;
+        }
 
     }
 
@@ -171,6 +172,8 @@ public class GameManager : MonoBehaviour
     public void Respawn()
     {
         _playerHealth = 3;
+        movementScript.Frozen = false;
         player.position = playerStartPos.position;
+        UpdateHealth();
     }
 }

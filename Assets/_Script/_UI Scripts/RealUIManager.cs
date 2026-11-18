@@ -3,7 +3,6 @@ using UnityEngine.EventSystems;
 using UnityEngine.SceneManagement;
 using System.Collections;
 using UnityEngine.UI;
-using UnityEngine.InputSystem.Controls;
 
 public class RealUIManager : MonoBehaviour
 {
@@ -29,6 +28,7 @@ public class RealUIManager : MonoBehaviour
             gameManager = GetComponent<GameManager>();
         }
         NoUI();
+        gameUIPanel.SetActive(true);
     }
 
 
@@ -36,16 +36,17 @@ public class RealUIManager : MonoBehaviour
     {
         eventsystem.SetSelectedGameObject(null);
         
+        
         pausePanel.SetActive(false);
         optionPanel.SetActive(false);
         winPanel.SetActive(false);
         firePanel.SetActive(false);
-        gameUIPanel.SetActive(true);
     }
 
     public void PauseGame() // turns on the pause manu when paused
     {
         NoUI();
+        gameUIPanel.SetActive(false);
         pausePanel.SetActive(true);
         eventsystem.SetSelectedGameObject(pauseFirstBTN);
     }
