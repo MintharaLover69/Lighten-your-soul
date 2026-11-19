@@ -5,21 +5,32 @@ using UnityEngine.UI;
 public class FireMenu : MonoBehaviour
 {
     [SerializeField] private TextMeshProUGUI _firewoodCounter;
-    [SerializeField] private Image _lightHouseStar;
-    [SerializeField] private Image _forestStar;
-    [SerializeField] private Color _disabledColor;
-    [SerializeField] private Color _normalColor = Color.white;
+    [SerializeField] private Button _lightHouseStar;
+    [SerializeField] private Button _forestStar;
+
+    [SerializeField] private Image _lightHouseImage;
+    [SerializeField] private Image _forestImage;
+
     [SerializeField] private GameManager gameManager;
+
+    [SerializeField] private Color _normalColor;
+    [SerializeField] private Color _disabledColor;
 
     [Header("Barriers")]
     [SerializeField] private GameObject forestBarrier;
     [SerializeField] private GameObject lightHouseBarrier;
 
 
+    private bool forestUnlocked = false;
+    private bool lightHouseUnlocked = false;
+
     void Start()
     {
-        _forestStar.color = _disabledColor;
-        _lightHouseStar.color = _disabledColor;
+        forestUnlocked = false;
+        lightHouseUnlocked = false;
+
+        _forestStar.interactable = false;
+        _lightHouseStar.interactable = false;
     }
     void OnEnable()
     {
@@ -27,20 +38,50 @@ public class FireMenu : MonoBehaviour
     }
     public void UnlockForest()
     {
-        if (gameManager.FireWoodCounter >= 5 && _forestStar.color != _normalColor)
+        if (gameManager.FireWoodCounter >= 5)
         {
+            _forestStar.interactable = false;
+            forestUnlocked = true;
             gameManager.FireWoodCounter -= 5;
-            _forestStar.color = _normalColor;
             forestBarrier.SetActive(false);
         }
     }
     public void UnlockLighthouse()
     {
-        if (gameManager.FireWoodCounter >= 15 && _lightHouseStar.color != _normalColor)
+        if (gameManager.FireWoodCounter >= 15)
         {
+            _lightHouseStar.interactable = false;
+            lightHouseUnlocked = true;
             gameManager.FireWoodCounter -= 15;
-            _lightHouseStar.color = _normalColor;
             lightHouseBarrier.SetActive(false);
         }
     }
+
+    private void Update()
+    {
+        if (gameManager.FireWoodCounter >= 5 && !forestUnlocked)
+        {
+            _forestStar.interactable = true;
+            _forestImage.color = _normalColor;
+
+        }
+        else if (!forestUnlocked)
+        {
+            _forestStar.interactable = false;
+            _forestImage.color = _disabledColor;
+        }
+
+        if (gameManager.FireWoodCounter >= 15 && !lightHouseUnlocked)
+        {
+            _lightHouseStar.interactable = true;
+            _lightHouseImage.color = _normalColor;
+        }
+        else if (!lightHouseUnlocked)
+        {
+            _lightHouseStar.interactable = false;
+            _lightHouseImage.color = _disabledColor;
+        }
+
+    }
+
 }
