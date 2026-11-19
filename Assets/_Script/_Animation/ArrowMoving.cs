@@ -8,6 +8,11 @@ public class ArrowMoving : MonoBehaviour
 
     [SerializeField] private Animator animator;
 
+    [Header("Goop Trail")]
+    [SerializeField] private GameObject goopTrail;
+    [SerializeField] private GameObject creature;
+    [SerializeField] private GameObject ballWant;
+
     private int AnimationCount = 0;
 
     private void Start()
@@ -24,7 +29,9 @@ public class ArrowMoving : MonoBehaviour
             animator.SetTrigger("TurnTheArrow");
 
             //Debug.Log("Arrow show move");
-
+            goopTrail.SetActive(true);
+            creature.SetActive(false);
+            ballWant.SetActive(false);
             AnimationCount++;
         }
     }
