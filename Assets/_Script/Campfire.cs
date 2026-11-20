@@ -25,6 +25,7 @@ public class Campfire : MonoBehaviour
         //Collision filtering is done via layers
         fireFlies.SetActive(true);
         ui.NoUI();
+        ui.gameUIPanel.SetActive(true);
     }
     void OnTriggerStay2D(Collider2D collision)
     {
