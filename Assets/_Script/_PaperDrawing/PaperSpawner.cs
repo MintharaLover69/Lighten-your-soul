@@ -4,8 +4,6 @@ using UnityEngine;
 public class PaperSpawner : MonoBehaviour
 {
 
-    [SerializeField] private bool spawnInPaper = true;
-
     [SerializeField] private GameObject paperPrefab;
     
     [SerializeField] private int paperPieces;
@@ -14,26 +12,26 @@ public class PaperSpawner : MonoBehaviour
     public int counter;
 
 
-    private void Update()
+    private void Start()
     {
-        if (counter < paperPieces)
-        {
-            SpawnPaper();
-        }
+        SpawnPaper();
     }
 
     public void SpawnPaper()
     {
-
-            int randomIndex = Random.Range(0, paperPieces + 1);
-
-
+        //Runs a for loop for as many times as there are paper pieces
+        for(int i = 0; i < paperPieces; i++)
+        {
+            Debug.Log(i);
+            //Selects a random spawnpoint from the spawnpoints left
+            int randomIndex = Random.Range(0, spawnPoints.Count);
             Transform position = spawnPoints[randomIndex];
-
-            Instantiate(paperPrefab, position);
+            GameObject paper = Instantiate(paperPrefab, position);
             spawnPoints.Remove(position);
-            counter++;
-            spawnInPaper = true;
-    }
 
+            //Assign the sprite based on loop number
+            SpriteRenderer sr = paper.GetComponent<SpriteRenderer>();
+            sr.sprite = paper.GetComponent<PickUpObjects>().sprites[i];
+        }
+    }
 }

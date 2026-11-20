@@ -14,7 +14,7 @@ public class PickUpObjects : MonoBehaviour
     private GameObject gameMangerGetter;
 
     [Header("Moving Up&Down")]
-    [SerializeField] private Sprite[] sprites;
+    [SerializeField] public Sprite[] sprites;
     [SerializeField] private float freq;
     [SerializeField] private float amp;
 
@@ -41,7 +41,6 @@ public class PickUpObjects : MonoBehaviour
         {
             paperGetter = GameObject.FindGameObjectWithTag("PaperSpawner");
             paperSpawer = paperGetter.GetComponent<PaperSpawner>();
-            GetComponent<SpriteRenderer>().sprite = sprites[paperSpawer.counter - 1];
         }
         
     }
