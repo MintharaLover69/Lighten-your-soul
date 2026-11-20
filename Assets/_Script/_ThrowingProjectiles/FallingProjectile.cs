@@ -10,10 +10,12 @@ public class FallingProjectile : MonoBehaviour
     [SerializeField] private Sprite[] pineconeSprites;
 
 
+    /*
     [Header("Falling")]
     [SerializeField] private float fallSpeed = 5f;
     [SerializeField] private float minWaitTime = 3f;
     [SerializeField] private float maxWaitTime = 7f;
+    */
 
     private Rigidbody2D rb;
 
