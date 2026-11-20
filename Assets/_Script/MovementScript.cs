@@ -80,14 +80,11 @@ public class MovementScript : MonoBehaviour
         moveAction = InputSystem.actions.FindActionMap("Player").FindAction("Move");
         jumpAction = InputSystem.actions.FindActionMap("Player").FindAction("Jump");
         dashAction = InputSystem.actions.FindActionMap("Player").FindAction("Sprint");
-/*
 #if !UNITY_EDITOR
         moveAction.RegisterAnalytics(s => s.WithPosition(transform.position));
         jumpAction.RegisterAnalytics(s => s.WithPosition(transform.position));
         dashAction.RegisterAnalytics(s => s.WithPosition(transform.position));
 #endif
-*/
-
         //Get objects from gameManager
 
         myCollider = GetComponent<Collider2D>();
@@ -353,10 +350,12 @@ public class MovementScript : MonoBehaviour
     }
     void OnDestroy()
     {
+#if(!UNITY_EDITOR)
         moveAction.UnregisterAnalytics();
         jumpAction.UnregisterAnalytics();
         dashAction.UnregisterAnalytics();
     }
+#endif
     float MaxMagnitude(float a, float b)
     {
         if (math.abs(a) > math.abs(b))
