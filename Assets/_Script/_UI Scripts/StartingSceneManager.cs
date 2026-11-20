@@ -5,12 +5,14 @@ using UnityEngine.SceneManagement;
 
 public class StartingSceneManager : MonoBehaviour
 {
-    private string textOne = "???: Hello there, welcome to- \n";
-    private string textTwo = "???: Hm? Your soul.. it's empty. \n";
-    private string textThree = "???: Why don't you try to.. find it? \n";
-    private string textFour = "???: I will give you a piece to begin with, \n try to find other parts of yourself. \n";
+    [SerializeField] private string textOne = "???: Hello there, welcome to- \n";
+    [SerializeField] private string textTwo = "???: Hm? Your soul.. it's empty. \n";
+    [SerializeField] private string textThree = "???: Why don't you try to.. find it? \n";
+    [SerializeField] private string textFour = "???: I will give you a piece to begin with, \n try to find other parts of yourself. \n";
 
     private string currentText;
+
+    [SerializeField] private StoryManager storyManager;
 
     [Header("Text script stuff")]
     [SerializeField] private TMP_Text textBox;
@@ -20,8 +22,8 @@ public class StartingSceneManager : MonoBehaviour
     [SerializeField] private float waitBetween = 3f;
     [SerializeField] private float levelLoadWait = 3f;
 
-    private int counter;
-    private bool coroutineHasStarted = false;
+    public int counter;
+    public bool coroutineHasStarted = false;
     
 
     private void Start()
@@ -31,7 +33,10 @@ public class StartingSceneManager : MonoBehaviour
         currentText = "";
         counter = 0;
 
-        coroutineHasStarted = false;
+        if (storyManager == null)
+        {
+            coroutineHasStarted = false;
+        }
 
         typingSpeed = 0.04f;
         waitBetween = 3f;
@@ -40,11 +45,6 @@ public class StartingSceneManager : MonoBehaviour
 
     private void Update()
     {
-        if (!coroutineHasStarted && counter == 4)
-        {
-            Invoke("LoadScene", levelLoadWait);
-        }
-
         if (!coroutineHasStarted && counter <= 3)
         {
             Debug.Log(counter);
@@ -68,6 +68,18 @@ public class StartingSceneManager : MonoBehaviour
             }
                 StartCoroutine(DisplayLine(currentText));
         }
+        else if (!coroutineHasStarted && counter == 4)
+            {
+                if (storyManager != null)
+                {
+                    Debug.Log(counter);
+                    storyManager.shouldStop = true;
+                }
+                else
+                {
+                    Invoke("LoadScene", levelLoadWait);
+                }
+            }
     }
 
 
@@ -90,7 +102,7 @@ public class StartingSceneManager : MonoBehaviour
 
     void LoadScene()
     {
-        SceneManager.LoadScene("HenriksenLevel1");
+        SceneManager.LoadScene("HenriksenLevel1");        
     }
 
     public void SkipScene()
@@ -102,7 +114,5 @@ public class StartingSceneManager : MonoBehaviour
 
 
         Invoke("LoadScene", levelLoadWait);
-
-        // SceneManager.LoadScene("HenriksenLevel1");
     }
 }

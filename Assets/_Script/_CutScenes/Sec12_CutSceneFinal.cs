@@ -9,6 +9,7 @@ public class Sec12_CutSceneFinal : MonoBehaviour
     [SerializeField] private GameObject otherCutScene;
     [SerializeField] private GameManager gameManager;
     [SerializeField] private GameObject playerREF;
+    [SerializeField] private StoryManager storyManager;
     void Start()
     {
         gameManager = GameObject.FindGameObjectWithTag("GameManager").GetComponent<GameManager>();
@@ -36,6 +37,8 @@ public class Sec12_CutSceneFinal : MonoBehaviour
         playerREF.GetComponent<MovementScript>().Frozen = false;
         myCollider.enabled = false;
         gameManager.unlockedClimbing = true;
+        storyManager.shouldStart = true;
+        storyManager.shouldStop = false;
     }
 }
 
