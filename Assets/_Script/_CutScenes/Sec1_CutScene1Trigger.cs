@@ -4,7 +4,6 @@ public class Sec1_CutScene1Trigger : MonoBehaviour
 {
     [SerializeField] private Animator animator;
     [SerializeField] private GameManager gameManager;
-    [SerializeField] private bool endCutSceneTrigger = false;
 
     [Header("ball spawn functionality")]
     [SerializeField] private GameObject ballPrefab;
