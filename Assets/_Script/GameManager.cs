@@ -95,6 +95,7 @@ public class GameManager : MonoBehaviour
                 else
                 {
                     Uimanager.firePanel.SetActive(false);
+                    Uimanager.gameUIPanel.SetActive(true);
                 }
             }
         }

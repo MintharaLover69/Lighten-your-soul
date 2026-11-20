@@ -36,7 +36,6 @@ public class RealUIManager : MonoBehaviour
     {
         eventsystem.SetSelectedGameObject(null);
         
-        
         pausePanel.SetActive(false);
         optionPanel.SetActive(false);
         winPanel.SetActive(false);
@@ -52,6 +51,7 @@ public class RealUIManager : MonoBehaviour
     }
     public void FireMenu()
     {
+        gameUIPanel.SetActive(false);
         firePanel.SetActive(true);
         eventsystem.SetSelectedGameObject(firePanelFirstButton);
     }

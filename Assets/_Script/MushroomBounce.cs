@@ -29,6 +29,10 @@ public class MushroomBounce : MonoBehaviour
                 // As long as fall sleep is more than 0 this will play, making it so the bounce back may be more or less, depending on what we want.
                 bounceBack = Mathf.Abs(fallSpeed) * bounceBoostMultiplier;
             }
+            else
+            {
+                bounceBack = Mathf.Abs(3 * bounceBoostMultiplier);
+            }
 
             // makes it so the player wont bounce more than maxHeight over the ground.
             if (bounceBack > maxHeight)
