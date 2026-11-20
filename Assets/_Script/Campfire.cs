@@ -31,7 +31,8 @@ public class Campfire : MonoBehaviour
         if (Keyboard.current[Key.E].isPressed)
         {
             ui.FireMenu();
-        } 
+        }
+
         //Heals the player to full health
         if (gameManager.PlayerHealth < 3)
         {

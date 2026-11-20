@@ -33,7 +33,7 @@ public class CutScene_Section1Manager : MonoBehaviour
 
         _lightHouseAnim.playAnim = true;
 
-        Invoke("BackToPlayer", 7f);
+        Invoke("BackToPlayer", 5f);
     }
 
     private void BackToPlayer()
