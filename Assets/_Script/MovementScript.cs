@@ -354,8 +354,8 @@ public class MovementScript : MonoBehaviour
         moveAction.UnregisterAnalytics();
         jumpAction.UnregisterAnalytics();
         dashAction.UnregisterAnalytics();
-    }
 #endif
+    }
     float MaxMagnitude(float a, float b)
     {
         if (math.abs(a) > math.abs(b))
