@@ -4,6 +4,9 @@ using UnityEngine.UI;
 
 public class FireMenu : MonoBehaviour
 {
+    [SerializeField] private CutScene_Section1Manager _section1;
+
+    [Header("Fire Menu")]
     [SerializeField] private TextMeshProUGUI _firewoodCounter;
     [SerializeField] private Button _lightHouseStar;
     [SerializeField] private Button _forestStar;
@@ -43,7 +46,8 @@ public class FireMenu : MonoBehaviour
             _forestStar.interactable = false;
             forestUnlocked = true;
             gameManager.FireWoodCounter -= 5;
-            forestBarrier.SetActive(false);
+
+            _section1.ForestBarrier();
         }
     }
     public void UnlockLighthouse()
@@ -53,7 +57,8 @@ public class FireMenu : MonoBehaviour
             _lightHouseStar.interactable = false;
             lightHouseUnlocked = true;
             gameManager.FireWoodCounter -= 15;
-            lightHouseBarrier.SetActive(false);
+
+            _section1.LightHouseBarrier();
         }
     }
 
