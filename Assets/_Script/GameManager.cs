@@ -88,7 +88,14 @@ public class GameManager : MonoBehaviour
         {
             if (Keyboard.current[Key.Escape].wasPressedThisFrame)
             {
-                Pause();
+                if (!Uimanager.firePanel.activeSelf)
+                {
+                    Pause();
+                }
+                else
+                {
+                    Uimanager.firePanel.SetActive(false);
+                }
             }
         }
         else
