@@ -41,7 +41,6 @@ public class DirectorStarter : MonoBehaviour
         Debug.Log(_director.state);
         if(_director.state == PlayState.Playing && _director.time >= _cut1 && !cut1pause)
         {
-            Debug.Log("Pausing at time: " + _cut1);
             _director.time = _cut1;
             //_director.Pause();
             _director.playableGraph.GetRootPlayable(0).Pause();
@@ -53,7 +52,6 @@ public class DirectorStarter : MonoBehaviour
         {
             _director.playableGraph.GetRootPlayable(0).Play();
             _shouldContinue = false;
-            Debug.Log("resuming" + _director.state);
         }
 
     }
