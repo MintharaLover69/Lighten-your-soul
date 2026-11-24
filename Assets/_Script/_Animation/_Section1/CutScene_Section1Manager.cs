@@ -2,6 +2,8 @@ using UnityEngine;
 
 public class CutScene_Section1Manager : MonoBehaviour
 {
+    public bool forestUnlocked = false;
+
     [SerializeField] private CamMovement _cam;
 
     [SerializeField] private RealUIManager _realUIManager;
@@ -14,6 +16,7 @@ public class CutScene_Section1Manager : MonoBehaviour
 
     public void ForestBarrier()
     {
+        forestUnlocked = true;
         _realUIManager.NoUI();
         _realUIManager.gameUIPanel.SetActive(false);
         _cam.followPlayer = false;

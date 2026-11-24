@@ -20,7 +20,7 @@ public class GameManager : MonoBehaviour
             fireWoodText.text = FireWoodCounter.ToString();
         }
     }
-    private int _firewoodCounter = 0;
+    public int _firewoodCounter = 0;
     [SerializeField] private Image fireWoodImage;
     [SerializeField] private Sprite fireWood;
     [SerializeField] private TMP_Text fireWoodText;
