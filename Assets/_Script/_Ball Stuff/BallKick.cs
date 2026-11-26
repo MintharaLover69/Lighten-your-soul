@@ -31,12 +31,20 @@ public class BallKick : MonoBehaviour
     private void Update()
     {
 
-        if (playerInRaduis && Keyboard.current[Key.E].wasPressedThisFrame && coolDownComplete)
+        if (Keyboard.current[Key.E].wasPressedThisFrame)
+        {
+            KickBall();
+        }
+    }
+
+    public void KickBall()
+    {
+        if (playerInRaduis && coolDownComplete)
         {
             LeftOrRight();
 
             ballRB.AddForce(Vector2.up * kickHeight, ForceMode2D.Impulse);
-            
+
             if (playerRight)
             {
                 ballRB.AddForce(Vector2.left * kickPower, ForceMode2D.Impulse);
@@ -46,8 +54,8 @@ public class BallKick : MonoBehaviour
                 ballRB.AddForce(Vector2.right * kickPower, ForceMode2D.Impulse);
             }
 
-                coolDownComplete = false;
-            StartCoroutine(KickCoolDown(kickCoolDown));    
+            coolDownComplete = false;
+            StartCoroutine(KickCoolDown(kickCoolDown));
         }
     }
 

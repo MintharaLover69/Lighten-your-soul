@@ -10,6 +10,8 @@ public class Campfire : MonoBehaviour
     [SerializeField] private GameManager gameManager;
     [SerializeField] private GameObject fireFlies;
     [SerializeField] private RealUIManager ui;
+
+    private bool _isClose = false;
     private void Start()
     {
         fireFlies.SetActive(false);
@@ -23,15 +25,17 @@ public class Campfire : MonoBehaviour
     private void OnTriggerExit2D(Collider2D collision)
     {
         //Collision filtering is done via layers
-        fireFlies.SetActive(true);
+        fireFlies.SetActive(false);
+        _isClose = false;
         ui.NoUI();
         ui.gameUIPanel.SetActive(true);
     }
     void OnTriggerStay2D(Collider2D collision)
     {
+        _isClose = true;
         if (Keyboard.current[Key.E].isPressed)
         {
-            ui.FireMenu();
+            Interact();
         }
 
         //Heals the player to full health
@@ -39,5 +43,20 @@ public class Campfire : MonoBehaviour
         {
             gameManager.PlayerHealth += 1;
         }
+    }
+
+    public void Interact()
+    {
+        if (_isClose)
+        {
+            if (!ui.firePanel.activeSelf)
+            {
+                ui.FireMenu();
+            }
+            else
+            {
+                ui.NoUI();
+            }
+        } 
     }
 }
