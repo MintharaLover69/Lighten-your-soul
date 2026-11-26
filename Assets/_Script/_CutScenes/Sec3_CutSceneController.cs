@@ -14,7 +14,7 @@ public class Sec3_CutSceneController : MonoBehaviour
     [SerializeField] private Rigidbody2D rbBall;
     [SerializeField] private GameObject ball;
     
-    private GameObject playerREF;
+    [SerializeField] private GameObject playerREF;
     private Collider2D cutSceneCollider;
     private bool canPlayCutScene3 = false;
     private bool playerInRange = false;
@@ -22,7 +22,7 @@ public class Sec3_CutSceneController : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        playerREF = GameObject.FindGameObjectWithTag("Player");
+
         if(wall == null)
         {
             wall = GameObject.FindGameObjectWithTag("Wall");
