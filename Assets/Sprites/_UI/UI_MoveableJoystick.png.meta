@@ -1,22 +1,16 @@
 fileFormatVersion: 2
-guid: bd52559bbbc1d418fb34160d2563d1b6
+guid: 9e44c19259a574cc79eae29d7d52362b
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -6741837854772733432
-    second: UI_JoystickMoveable_0
+      213: 6107874445916205732
+    second: UI_MoveableJoystick_0
   - first:
-      213: 6638602473851064175
-    second: UI_JoystickMoveable_1
+      213: -7038640385615592355
+    second: UI_MoveableJoystick_1
   - first:
-      213: 1301170521773450898
-    second: UI_JoystickMoveable_2
-  - first:
-      213: -5702756364271178871
-    second: UI_JoystickMoveable_3
-  - first:
-      213: -2543478871223864577
-    second: UI_JoystickMoveable_4
+      213: 3866892924771842227
+    second: UI_MoveableJoystick_2
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -108,27 +102,40 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: UI_JoystickMoveable_0
+      name: UI_MoveableJoystick_0
       rect:
         serializedVersion: 2
-        x: 186
-        y: 183
-        width: 641
-        height: 724
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 0
+        y: 0
+        width: 1000
+        height: 1000
+      alignment: 9
+      pivot: {x: 0.5014136, y: 0.5367543}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 80a5dfcd03e2072a0800000000000000
-      internalID: -6741837854772733432
+      spriteID: 4a27589927783c450800000000000000
+      internalID: 6107874445916205732
       vertices: []
       indices: 
       edges: []
@@ -137,7 +144,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: e6d358176e4354e20884cdd4b22b25f5
+    spriteID: fe056d744cd7f41c99848da82cd046c7
     internalID: 0
     vertices: []
     indices: 
@@ -149,7 +156,7 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":1000.0,"y":1000.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      UI_JoystickMoveable_0: -6741837854772733432
+      UI_MoveableJoystick_0: 6107874445916205732
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
