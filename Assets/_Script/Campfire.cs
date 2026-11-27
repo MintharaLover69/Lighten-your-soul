@@ -11,6 +11,7 @@ public class Campfire : MonoBehaviour
     [SerializeField] private GameObject fireFlies;
     [SerializeField] private RealUIManager ui;
 
+
     private bool _isClose = false;
     private void Start()
     {
@@ -49,14 +50,18 @@ public class Campfire : MonoBehaviour
     {
         if (_isClose)
         {
-            if (!ui.firePanel.activeSelf)
-            {
-                ui.FireMenu();
-            }
-            else
-            {
-                ui.NoUI();
-            }
+            ui.FireMenu();
         } 
+    }
+
+    public void CloseFireMenu()
+    {
+        ui.NoUI();
+
+        if (ui.isMobile)
+        {
+            ui.mobilePanel.SetActive(true);
+        }
+        
     }
 }

@@ -16,7 +16,9 @@ public class RealUIManager : MonoBehaviour
     [Header("Panels")]
 
     public GameObject pausePanel, optionPanel, winPanel, gameUIPanel, faintedPanel, firePanel;
+    public GameObject mobilePanel;
 
+    public bool isMobile = false;
     private string _levelToOpen;
     private string _sceneToLoad;
     private Image fadeRender;
@@ -29,6 +31,14 @@ public class RealUIManager : MonoBehaviour
         }
         NoUI();
         gameUIPanel.SetActive(true);
+        if (isMobile)
+        {
+            mobilePanel.SetActive(true);
+        }
+        else
+        {
+            mobilePanel.SetActive(false);
+        }
     }
 
 
@@ -45,12 +55,14 @@ public class RealUIManager : MonoBehaviour
     public void PauseGame() // turns on the pause manu when paused
     {
         NoUI();
+        mobilePanel.SetActive(false);
         gameUIPanel.SetActive(false);
         pausePanel.SetActive(true);
         eventsystem.SetSelectedGameObject(pauseFirstBTN);
     }
     public void FireMenu()
     {
+        mobilePanel.SetActive(false);
         gameUIPanel.SetActive(false);
         firePanel.SetActive(true);
         eventsystem.SetSelectedGameObject(firePanelFirstButton);
@@ -76,6 +88,10 @@ public class RealUIManager : MonoBehaviour
     {
         NoUI();
         gameUIPanel.SetActive(true);
+        if (isMobile)
+        {
+            mobilePanel.SetActive(true);
+        }
 
         eventsystem.SetSelectedGameObject(null);
     }

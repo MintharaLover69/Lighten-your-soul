@@ -22,7 +22,6 @@ public class PaperSpawner : MonoBehaviour
         //Runs a for loop for as many times as there are paper pieces
         for(int i = 0; i < paperPieces; i++)
         {
-            Debug.Log(i);
             //Selects a random spawnpoint from the spawnpoints left
             int randomIndex = Random.Range(0, spawnPoints.Count);
             Transform position = spawnPoints[randomIndex];

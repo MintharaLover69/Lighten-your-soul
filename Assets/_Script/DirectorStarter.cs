@@ -38,7 +38,6 @@ public class DirectorStarter : MonoBehaviour
     
     public void Update()
     {
-        Debug.Log(_director.state);
         if(_director.state == PlayState.Playing && _director.time >= _cut1 && !cut1pause)
         {
             _director.time = _cut1;
