@@ -15,6 +15,8 @@ public class Sec3_CutSceneController : MonoBehaviour
     [SerializeField] private GameObject ball;
     
     [SerializeField] private GameObject playerREF;
+    [SerializeField] private GameObject canopyBlocker;
+    [SerializeField] private GameObject tileBlocker;
     private Collider2D cutSceneCollider;
     private bool canPlayCutScene3 = false;
     private bool playerInRange = false;
@@ -92,6 +94,8 @@ public class Sec3_CutSceneController : MonoBehaviour
     {
         isOver = true;
         playerREF.GetComponent<MovementScript>().Frozen = false;
+        canopyBlocker.GetComponent<Animator>().SetTrigger("Trigger");
+        tileBlocker.GetComponent<Animator>().SetTrigger("Trigger");
         if(wall != null)
         {
             wall.SetActive(false);
