@@ -12,12 +12,14 @@ public class ArrowMoving : MonoBehaviour
     [SerializeField] private GameObject goopTrail;
     [SerializeField] private GameObject creature;
     [SerializeField] private GameObject ballWant;
+    [SerializeField] private GameObject cutscene3;
 
     private int AnimationCount = 0;
 
     private void Start()
     {
         GameManager.FindAnyObjectByType<GameManager>();
+        cutscene3.SetActive(false);
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
@@ -32,6 +34,7 @@ public class ArrowMoving : MonoBehaviour
             goopTrail.SetActive(true);
             creature.SetActive(false);
             ballWant.SetActive(false);
+            cutscene3.SetActive(true);
             AnimationCount++;
         }
     }

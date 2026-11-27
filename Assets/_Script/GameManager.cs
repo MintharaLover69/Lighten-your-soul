@@ -79,6 +79,7 @@ public class GameManager : MonoBehaviour
         section3CutScene.SetActive(false);
         hasTurnedOn = false;
         Unpause();
+
     }
 
     private void Update()
@@ -111,7 +112,6 @@ public class GameManager : MonoBehaviour
         {
             hasTurnedOn |= true;
             ball.SetActive(true);
-            section3CutScene.SetActive(true);
         }
 
     }
