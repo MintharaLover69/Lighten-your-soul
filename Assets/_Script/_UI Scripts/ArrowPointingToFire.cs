@@ -25,6 +25,7 @@ public class ArrowPointingToFire : MonoBehaviour
             arrow.SetActive(true);
             Vector3 v = campFire.position - player.position;
             arrowImage.eulerAngles = new Vector3(0, 0, Mathf.Atan2(v.y, v.x) * Mathf.Rad2Deg);
+            arrowImage.Rotate(0, 0, -90);
         }
         else if (section1Manager.forestUnlocked && !_hasPlayed)
         {
