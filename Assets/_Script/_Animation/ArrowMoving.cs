@@ -13,6 +13,7 @@ public class ArrowMoving : MonoBehaviour
     [SerializeField] private GameObject creature;
     [SerializeField] private GameObject ballWant;
     [SerializeField] private GameObject cutscene3;
+    [SerializeField] private GameObject kidSign;
 
     private int AnimationCount = 0;
 
@@ -20,6 +21,7 @@ public class ArrowMoving : MonoBehaviour
     {
         GameManager.FindAnyObjectByType<GameManager>();
         cutscene3.SetActive(false);
+        kidSign.SetActive(false);
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
@@ -35,6 +37,7 @@ public class ArrowMoving : MonoBehaviour
             creature.SetActive(false);
             ballWant.SetActive(false);
             cutscene3.SetActive(true);
+            kidSign.SetActive(true);
             AnimationCount++;
         }
     }
