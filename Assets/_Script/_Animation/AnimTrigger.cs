@@ -6,7 +6,10 @@ public class AnimTrigger : MonoBehaviour
 
     public void Start()
     {
-        animator = GetComponent<Animator>();
+        if(animator == null)
+        {
+            animator = GetComponent<Animator>();
+        }
     }
 
     void OnTriggerEnter2D(Collider2D other)
