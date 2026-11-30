@@ -82,11 +82,17 @@ public class Sec3_CutSceneController : MonoBehaviour
             ball.SetActive(false);
             animator.SetTrigger("Trigger");
             Invoke("EndCutScene", delayTime);
-            Invoke("playerDelay", 0.5f);
+            Invoke("CanopyFall", 8f);
+            Invoke("playerDelay", 1f);
             if (rbBall != null )
             {
                 rbBall.bodyType = RigidbodyType2D.Static;
             }   
+    }
+
+    private void CanopyFall()
+    {
+        canopyBlocker.GetComponent<Animator>().SetTrigger("Trigger");
     }
 
 
@@ -94,7 +100,7 @@ public class Sec3_CutSceneController : MonoBehaviour
     {
         isOver = true;
         playerREF.GetComponent<MovementScript>().Frozen = false;
-        canopyBlocker.GetComponent<Animator>().SetTrigger("Trigger");
+        
         tileBlocker.GetComponent<Animator>().SetTrigger("Trigger");
         if(wall != null)
         {
