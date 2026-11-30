@@ -1,4 +1,10 @@
+using Polly.Caching;
+using System.Security.Cryptography;
+using UnityEditor.Tilemaps;
 using UnityEngine;
+using UnityEngine.Experimental.GlobalIllumination;
+using UnityEngine.Rendering.Universal;
+using UnityEngine.UIElements;
 
 public class BirdFlying : MonoBehaviour
 {
@@ -20,7 +26,13 @@ public class BirdFlying : MonoBehaviour
     [SerializeField] private Transform pineconeSpawnPoint;
     [SerializeField] private float waitTime = 15f;
 
+    [Header("Light")]
+    [SerializeField] private Transform birdVision;
+
     private bool isDroppingPinecone = false;
+    private bool flipR = false;
+    private bool flipL = false;
+    private int num = 90;
 
     private void Start()
     {
@@ -87,15 +99,36 @@ public class BirdFlying : MonoBehaviour
         if (targetWaypoint.position.x > transform.position.x)
         {
             spriteRenderer.flipX = true; // Face right
+            flip();
         }
         else
         {
             spriteRenderer.flipX = false; // Face left
+            flip();
         }
 
         if (!isDroppingPinecone)
         {
             DropPinecone();
+        }
+    }
+
+    private void flip()
+    {
+        if (spriteRenderer.flipX && !flipR)
+        {
+            flipR = true;
+            flipL = false;
+            
+            birdVision.Rotate(0, 0, num);
+            num = -180;
+        }
+        else if (!spriteRenderer.flipX && !flipL)
+        {
+            flipL = true;
+            flipR = false;
+            birdVision.Rotate(0, 0, 180);
+
         }
     }
 

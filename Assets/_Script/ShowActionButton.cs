@@ -32,7 +32,7 @@ public class ShowActionButton : MonoBehaviour
             }
         }
 
-        if (collision.CompareTag("Fire") || collision.CompareTag("Ball") || collision.CompareTag("Child"))
+        if (collision.CompareTag("Fire") || collision.CompareTag("Ball") || collision.CompareTag("Child") || collision.CompareTag("Drawing"))
         {
             actionButtonActive = true;
         }
@@ -40,7 +40,7 @@ public class ShowActionButton : MonoBehaviour
 
     private void OnTriggerExit2D(Collider2D collision)
     {
-       if (collision.CompareTag("Tree") || collision.CompareTag("Ball") || collision.CompareTag("Fire") || collision.CompareTag("Child"))
+       if (collision.CompareTag("Tree") || collision.CompareTag("Ball") || collision.CompareTag("Fire") || collision.CompareTag("Child") || collision.CompareTag("Drawing"))
         {
             actionButtonActive = false;
         }
