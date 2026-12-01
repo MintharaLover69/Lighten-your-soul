@@ -25,7 +25,6 @@ public class Campfire : MonoBehaviour
 
         if (Keyboard.current[Key.E].wasPressedThisFrame && _isClose)
         {
-            Debug.Log("Opening Fire Menu " + _isOpen);
             Interact();
         }
     }
@@ -59,12 +58,10 @@ public class Campfire : MonoBehaviour
         
         if (_isOpen)
         {
-            Debug.Log("Closing Fire Menu " + _isOpen);
             CloseFireMenu();
         }
         else if (!_isOpen)
         {
-            Debug.Log("Opening Fire Menu " + _isOpen);
             ui.FireMenu();
             _isOpen = true;
         }
