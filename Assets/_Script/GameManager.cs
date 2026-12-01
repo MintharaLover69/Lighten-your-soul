@@ -108,6 +108,12 @@ public class GameManager : MonoBehaviour
             }
         }
 
+        if (Keyboard.current[Key.I].wasPressedThisFrame)
+        {
+            Debug.Log("Cheating detected");
+            FireWoodCounter = 15;
+        }
+
         if (cutSceneOver & !hasTurnedOn)
         {
             hasTurnedOn |= true;
