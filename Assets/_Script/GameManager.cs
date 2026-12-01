@@ -112,6 +112,7 @@ public class GameManager : MonoBehaviour
         {
             Debug.Log("Cheating detected");
             FireWoodCounter = 15;
+            unlockedClimbing = true;
         }
 
         if (cutSceneOver & !hasTurnedOn)
