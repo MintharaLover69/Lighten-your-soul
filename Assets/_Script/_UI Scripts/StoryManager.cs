@@ -10,6 +10,7 @@ public class StoryManager : MonoBehaviour
 
     [SerializeField] private StartingSceneManager _typewriter;
     [SerializeField] private RealUIManager _uiManager;
+    [SerializeField] private MovementScript movement;
 
     [SerializeField] private Image fadeRender;
     [SerializeField] private GameObject storyText;
@@ -42,6 +43,7 @@ public class StoryManager : MonoBehaviour
 
     private IEnumerator FadeIn()
     {
+        movement.Frozen = true;
         Debug.Log("Started");
         float alphaVal = fadeRender.color.a;
         Color tmp = fadeRender.color;
@@ -83,8 +85,6 @@ public class StoryManager : MonoBehaviour
 
         }
         _uiManager.gameUIPanel.SetActive(true);
+        movement.Frozen = false;
     }
-
-
-
 }

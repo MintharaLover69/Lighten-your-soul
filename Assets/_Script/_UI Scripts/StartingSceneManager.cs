@@ -113,6 +113,18 @@ public class StartingSceneManager : MonoBehaviour
         textBox.text = textOne + textTwo + textThree + textFour;
 
 
-        Invoke("LoadScene", levelLoadWait);
+        if (storyManager == null)
+        {
+            Invoke("LoadScene", levelLoadWait);
+        }
+        else
+        {
+            Invoke("StartStory", levelLoadWait);
+        }
+    }
+
+    private void StartStory()
+    {
+        storyManager.shouldStop = true;
     }
 }
