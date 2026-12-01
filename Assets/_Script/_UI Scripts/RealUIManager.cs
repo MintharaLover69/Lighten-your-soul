@@ -1,7 +1,7 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.SceneManagement;
-using System.Collections;
 using UnityEngine.UI;
 
 public class RealUIManager : MonoBehaviour
@@ -40,7 +40,6 @@ public class RealUIManager : MonoBehaviour
             mobilePanel.SetActive(false);
         }
     }
-
 
     public void NoUI() // Truns off all UI elements
     {

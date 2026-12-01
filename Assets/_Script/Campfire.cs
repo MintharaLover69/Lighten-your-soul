@@ -13,9 +13,21 @@ public class Campfire : MonoBehaviour
 
 
     private bool _isClose = false;
+    [SerializeField] private bool _isOpen = false;
     private void Start()
     {
         fireFlies.SetActive(false);
+        _isOpen = false;
+    }
+
+    private void Update()
+    {
+
+        if (Keyboard.current[Key.E].wasPressedThisFrame && _isClose)
+        {
+            Debug.Log("Opening Fire Menu " + _isOpen);
+            Interact();
+        }
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
@@ -34,10 +46,6 @@ public class Campfire : MonoBehaviour
     void OnTriggerStay2D(Collider2D collision)
     {
         _isClose = true;
-        if (Keyboard.current[Key.E].isPressed)
-        {
-            Interact();
-        }
 
         //Heals the player to full health
         if (gameManager.PlayerHealth < 3)
@@ -48,20 +56,35 @@ public class Campfire : MonoBehaviour
 
     public void Interact()
     {
-        if (_isClose)
+        
+        if (_isOpen)
         {
+            Debug.Log("Closing Fire Menu " + _isOpen);
+            CloseFireMenu();
+        }
+        else if (!_isOpen)
+        {
+            Debug.Log("Opening Fire Menu " + _isOpen);
             ui.FireMenu();
-        } 
+            _isOpen = true;
+        }
     }
 
     public void CloseFireMenu()
     {
+        Debug.Log("Closing Fire Menu");
         ui.NoUI();
+        
 
         if (ui.isMobile)
         {
             ui.mobilePanel.SetActive(true);
         }
-        
+        Invoke("TurnOffisOpen", 0.2f);
+    }
+
+    private void TurnOffisOpen()
+    {
+        _isOpen = false;
     }
 }

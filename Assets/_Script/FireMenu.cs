@@ -19,6 +19,13 @@ public class FireMenu : MonoBehaviour
     [SerializeField] private Color _normalColor;
     [SerializeField] private Color _disabledColor;
 
+    [SerializeField] private Button _lightHouseBTN;
+    [SerializeField] private Button _forestBTN;
+
+    [SerializeField] private Sprite _disabledImageFirst; // First disabled image for both buttons
+    [SerializeField] private Sprite _disabledImageSecond; // Second disabled image for both buttons 
+    [SerializeField] private Sprite _selectHover;
+
     [Header("Barriers")]
     [SerializeField] private GameObject forestBarrier;
     [SerializeField] private GameObject lightHouseBarrier;
@@ -34,6 +41,20 @@ public class FireMenu : MonoBehaviour
 
         _forestStar.interactable = false;
         _lightHouseStar.interactable = false;
+
+       _forestBTN.spriteState = new SpriteState
+        {
+           selectedSprite = _selectHover,
+           highlightedSprite = _selectHover,
+           disabledSprite = _disabledImageFirst
+       };
+        _lightHouseBTN.spriteState = new SpriteState
+        {
+            selectedSprite = _selectHover,
+            highlightedSprite = _selectHover,
+            disabledSprite = _disabledImageFirst
+        };
+
     }
     void OnEnable()
     {
@@ -48,6 +69,14 @@ public class FireMenu : MonoBehaviour
             gameManager.FireWoodCounter -= 5;
 
             _section1.ForestBarrier();
+
+            _forestBTN.spriteState = new SpriteState
+            {
+                selectedSprite = _selectHover,
+                highlightedSprite = _selectHover,
+                disabledSprite = _disabledImageSecond
+            };
+
         }
     }
     public void UnlockLighthouse()
@@ -59,6 +88,13 @@ public class FireMenu : MonoBehaviour
             gameManager.FireWoodCounter -= 15;
 
             _section1.LightHouseBarrier();
+
+            _lightHouseBTN.spriteState = new SpriteState
+            {
+                selectedSprite = _selectHover,
+                highlightedSprite = _selectHover,
+                disabledSprite = _disabledImageSecond
+            };
         }
     }
 
