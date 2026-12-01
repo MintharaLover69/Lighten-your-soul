@@ -1,10 +1,4 @@
-using Polly.Caching;
-using System.Security.Cryptography;
-using UnityEditor.Tilemaps;
 using UnityEngine;
-using UnityEngine.Experimental.GlobalIllumination;
-using UnityEngine.Rendering.Universal;
-using UnityEngine.UIElements;
 
 public class BirdFlying : MonoBehaviour
 {
