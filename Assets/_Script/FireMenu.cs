@@ -5,6 +5,7 @@ using UnityEngine.UI;
 public class FireMenu : MonoBehaviour
 {
     [SerializeField] private CutScene_Section1Manager _section1;
+    [SerializeField] private EndAnim _endAnim;
 
     [Header("Fire Menu")]
     [SerializeField] private TextMeshProUGUI _firewoodCounter;
@@ -83,6 +84,7 @@ public class FireMenu : MonoBehaviour
     {
         if (gameManager.FireWoodCounter >= 15)
         {
+            _endAnim.lightHouseUnlocked = true;
             _lightHouseStar.interactable = false;
             lightHouseUnlocked = true;
             gameManager.FireWoodCounter -= 15;

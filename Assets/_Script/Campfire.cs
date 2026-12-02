@@ -6,6 +6,8 @@ using UnityEngine.InputSystem;
 /// </summary>
 public class Campfire : MonoBehaviour
 {
+    [SerializeField] private EndAnim endAnim;
+
     [SerializeField] private GameObject player;
     [SerializeField] private GameManager gameManager;
     [SerializeField] private GameObject fireFlies;
@@ -55,15 +57,21 @@ public class Campfire : MonoBehaviour
 
     public void Interact()
     {
-        
-        if (_isOpen)
-        {
-            CloseFireMenu();
+        if (endAnim.ending)
+        { 
+            endAnim.StartAnim();
         }
-        else if (!_isOpen)
+        else
         {
-            ui.FireMenu();
-            _isOpen = true;
+            if (_isOpen)
+            {
+                CloseFireMenu();
+            }
+            else if (!_isOpen)
+            {
+                ui.FireMenu();
+                _isOpen = true;
+            }
         }
     }
 
