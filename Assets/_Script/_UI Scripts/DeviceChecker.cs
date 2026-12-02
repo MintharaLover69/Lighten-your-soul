@@ -8,7 +8,7 @@ public class DeviceChecker : MonoBehaviour
 
     private bool hasPlayed;
     // Update is called once per frame
-    void Update()
+    void Start()
     {
         //Check if the device running this is a console
         if (SystemInfo.deviceType == DeviceType.Console)
@@ -21,7 +21,8 @@ public class DeviceChecker : MonoBehaviour
         if (SystemInfo.deviceType == DeviceType.Desktop)
         {
             m_DeviceType = "Desktop";
-            ui.isMobile = false;
+            //ui.isMobile = false;
+            ui.isMobile = true;
         }
 
         //Check if the device running this is a handheld

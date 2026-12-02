@@ -31,18 +31,12 @@ public class RealUIManager : MonoBehaviour
         }
         NoUI();
         gameUIPanel.SetActive(true);
-        if (isMobile)
-        {
-            mobilePanel.SetActive(true);
-        }
-        else
-        {
-            mobilePanel.SetActive(false);
-        }
     }
 
     public void NoUI() // Truns off all UI elements
     {
+        mobilePanel.SetActive(true);
+        //mobilePanel.SetActive(isMobile);
         eventsystem.SetSelectedGameObject(null);
         
         pausePanel.SetActive(false);
