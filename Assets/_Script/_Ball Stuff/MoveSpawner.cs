@@ -9,7 +9,9 @@ public class MoveSpawner : MonoBehaviour
     {
         if (collision.CompareTag("Player"))
         {
+            Vector3 pos = collision.transform.position;
             spawner.position = newSpawnPoint.position;
+            collision.transform.position = pos;
         }
     }
 }
