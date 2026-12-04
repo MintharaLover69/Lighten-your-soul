@@ -19,9 +19,6 @@ public class StoryManager : MonoBehaviour
     [SerializeField] private Image fadeRender;
     [SerializeField] private GameObject storyText;
 
-    [SerializeField] private GameObject _treeHouseSkip;
-    [SerializeField] private GameObject _lightHouseSkip;
-
     private bool hasStarted;
     private void Start()
     {
@@ -46,16 +43,6 @@ public class StoryManager : MonoBehaviour
     {
         if (shouldStart && !hasStarted)
         {
-            if (_endAnim != null)
-            {
-                _treeHouseSkip.SetActive(false);
-                _lightHouseSkip.SetActive(true);
-            }
-            else
-            {
-                _treeHouseSkip.SetActive(true);
-                _lightHouseSkip.SetActive(false);
-            }
 
             Debug.Log("Started");
             hasStarted = true;
@@ -117,6 +104,7 @@ public class StoryManager : MonoBehaviour
 
         if (_endAnim != null)
         {
+            Debug.Log("Ending animation started");
             _endAnim.lightHouseAnimDone = true;
             _player.SetActive(true);
             movement.Frozen = false;
