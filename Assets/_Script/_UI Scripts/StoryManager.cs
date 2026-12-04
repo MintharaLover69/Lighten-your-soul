@@ -5,6 +5,10 @@ using TMPro;
 
 public class StoryManager : MonoBehaviour
 {
+    [SerializeField] private EndAnim _endAnim;
+    [SerializeField] private GameObject _player;
+    [SerializeField] private float _waitTime = 4.5f;
+
     public bool shouldStart = false;
     public bool shouldStop = false;
 
@@ -14,6 +18,9 @@ public class StoryManager : MonoBehaviour
 
     [SerializeField] private Image fadeRender;
     [SerializeField] private GameObject storyText;
+
+    [SerializeField] private GameObject _treeHouseSkip;
+    [SerializeField] private GameObject _lightHouseSkip;
 
     private bool hasStarted;
     private void Start()
@@ -25,10 +32,31 @@ public class StoryManager : MonoBehaviour
 
     }
 
+    public void StartingSoon()
+    {
+        Invoke("TurnTrue", _waitTime);
+    }
+
+    private void TurnTrue()
+    {
+        shouldStart = true;
+    }
+
     private void Update()
     {
         if (shouldStart && !hasStarted)
         {
+            if (_endAnim != null)
+            {
+                _treeHouseSkip.SetActive(false);
+                _lightHouseSkip.SetActive(true);
+            }
+            else
+            {
+                _treeHouseSkip.SetActive(true);
+                _lightHouseSkip.SetActive(false);
+            }
+
             Debug.Log("Started");
             hasStarted = true;
             StartCoroutine(FadeIn());
@@ -86,5 +114,12 @@ public class StoryManager : MonoBehaviour
         }
         _uiManager.gameUIPanel.SetActive(true);
         movement.Frozen = false;
+
+        if (_endAnim != null)
+        {
+            _endAnim.lightHouseAnimDone = true;
+            _player.SetActive(true);
+            movement.Frozen = false;
+        }
     }
 }

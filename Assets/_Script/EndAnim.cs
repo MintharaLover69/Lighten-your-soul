@@ -50,7 +50,7 @@ public class EndAnim : MonoBehaviour
 
         _animator.SetTrigger("Ending");
 
-        Invoke("Faint", 4.5f);
+        Invoke("Faint", 2f);
     }
 
     private void Faint()
