@@ -2,8 +2,7 @@ using System.Collections;
 using Unity.Mathematics;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using Xasu;
-using Xasu.HighLevel;
+using UnityEngine.InputSystem.LowLevel;
 
 public class MovementScript : MonoBehaviour
 {
@@ -96,6 +95,21 @@ public class MovementScript : MonoBehaviour
 
         //Get current friction
         myCollider.sharedMaterial.friction = normalFriction;
+    }
+    public void JumpButton()
+    {
+        InputSystem.QueueStateEvent(Keyboard.current, new KeyboardState(Key.Space));
+        InputSystem.QueueStateEvent(Keyboard.current, new KeyboardState());
+    }
+    public void DashButton()
+    {
+        InputSystem.QueueStateEvent(Keyboard.current, new KeyboardState(Key.LeftShift));
+        InputSystem.QueueStateEvent(Keyboard.current, new KeyboardState());
+    }
+    public void InteractButton()
+    {
+        InputSystem.QueueStateEvent(Keyboard.current, new KeyboardState(Key.E));
+        InputSystem.QueueStateEvent(Keyboard.current, new KeyboardState());
     }
 
     void Update()
